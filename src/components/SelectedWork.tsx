@@ -151,7 +151,7 @@ export const SelectedWork: React.FC = () => {
                     </div>
                   </div>
                   <Image
-                    className="block h-auto w-full"
+                    className={wide ? "block h-auto w-full" : "block aspect-[1888/890] h-auto w-full object-cover object-top"}
                     src={project.image}
                     alt={project.imageAlt}
                     sizes={

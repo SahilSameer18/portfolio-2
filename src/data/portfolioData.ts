@@ -42,20 +42,20 @@ export const portfolioData: PortfolioData = {
       problem:
         "Interview prep is scattered across problem lists and notes. The harder part is deciding what to study today.",
       description:
-        "I built a planner that schedules coding practice, CS notes, and reviews around the time you have. The Role Analyzer checks AI-cited evidence against your résumé and calculates a score from the job requirements. You can preview how the report’s recommendations would change your study plan before adding them.",
+        "I built a planner that fits coding practice, CS notes, and reviews around a learner’s schedule. Plan changes preserve completed work and offer a preview before saving. The Role Analyzer checks AI-cited résumé evidence, calculates a score from job requirements, and connects recommendations to study tasks.",
       image: prepstackImage,
-      imageAlt: "PrepStack homepage with links to DSA sheets, roadmaps, and AI projects",
+      imageAlt: "PrepStack homepage in dark mode with its study planner and placement timeline",
       metrics: [
         {
-          value: "5 sheets",
-          label: "DSA problem sets available in the study planner",
+          value: "5.1×",
+          label: "throughput: 24 → 122 requests/sec in a local load test",
         },
         {
-          value: "1 request",
-          label: "for dashboard DSA progress and generated project counts",
+          value: "80%",
+          label: "lower median latency: 3,457 → 679 ms at 100 concurrent requests, local load test",
         },
       ],
-      tags: ["React 19", "Express 5", "MongoDB", "Zod", "Gemini AI", "JWT"],
+      tags: ["React", "Node.js / Express", "MongoDB", "Redis", "Gemini AI", "Zod"],
       wide: true,
       link: "https://prepstack-ss.vercel.app/",
       github: "https://github.com/SahilSameer18/prepstack",
@@ -69,26 +69,25 @@ export const portfolioData: PortfolioData = {
       subtitle: "AI suggestions with rules, approval, and undo",
       problem: "Inbox automation can make a mess when a model misreads an important email.",
       description:
-        "Gemini suggests actions, and a rules engine blocks unsafe changes or asks for approval. BullMQ workers handle Gmail sync and allowed actions in the background. An audit log records previous labels so users can undo changes like archiving.",
+        "Gemini suggests Gmail actions, and a rules engine decides whether to allow, block, or request approval. BullMQ workers process sync and actions with retries and duplicate notification checks. An audit log stores previous labels so users can undo supported changes such as archiving.",
       image: inforgeImage,
       imageAlt:
         "InForge landing page: The AI proposes. The Safety Engine disposes.",
       metrics: [
         {
-          value: "41",
-          label: "test suites covering rules, rollback, queues, and more",
+          value: "~2.3 sec",
+          label: "AI reply draft generation in a recorded live test, Oct 2026",
         },
         {
-          value: "6",
-          label:
-            "background workers: sync, classify, actions, unsubscribe, maintenance and replies",
+          value: "41 suites",
+          label: "automated tests covering rules, rollback, queues, and security",
         },
       ],
       tags: [
-        "Node.js",
-        "PostgreSQL",
-        "Prisma ORM",
-        "Redis + BullMQ",
+        "React",
+        "Node.js / Express",
+        "PostgreSQL / Prisma",
+        "Redis / BullMQ",
         "Gemini AI",
         "Gmail API",
       ],
@@ -106,28 +105,26 @@ export const portfolioData: PortfolioData = {
       problem:
         "Storing and sharing files securely, without the server handling large uploads or exposing raw storage links.",
       description:
-        "A cloud storage platform with a zero-memory, direct-to-cloud upload pipeline, nested folder trees with cycle guards, soft-delete trash recovery, and user-to-user or public-link sharing with instant access revocation, secured by JWT token rotation and Google OAuth 2.0.",
+        "Files upload directly to Cloudinary after the server reserves storage quota. The server verifies the stored asset before confirming the upload, with confirmation safe to retry. Folder restoration preserves separately trashed items, while failed permanent deletions stay available for retry.",
       image: vaultdriveImage,
-      imageAlt: "VaultDrive cloud storage workspace preview",
+      imageAlt: "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
       metrics: [
         {
-          value: "100MB",
-          label: "per-file limit, tested; uploads go straight to cloud storage",
+          value: "100 MB",
+          label: "maximum file upload size",
         },
         {
-          value: "1 lookup",
-          label:
-            "to find a refresh token, by ID instead of scanning all tokens",
+          value: "70 tests",
+          label: "server tests passed in the recorded verification run",
         },
       ],
       tags: [
         "React",
-        "Node.js",
-        "PostgreSQL (Neon)",
-        "Prisma ORM",
+        "Node.js / Express",
+        "PostgreSQL / Prisma",
         "Cloudinary",
         "JWT",
-        "Google OAuth 2.0",
+        "Google OAuth",
       ],
       link: "https://vaultdrive-s.vercel.app/",
       github: "https://github.com/SahilSameer18/vaultDrive",

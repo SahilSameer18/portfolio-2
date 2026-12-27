@@ -39,3 +39,7 @@ Actual app on loopback 3130; design artifact index on loopback 3120. Commands an
 ## Historical records
 
 Earlier Phase 3 planning, A/B/C comparison, A+ correction and paused handoffs remain in [the committed phase record](https://github.com/SahilSameer18/portfolio-2/blob/fb4149926656b33270f63e03d670e14ca545be21/improve/PHASE_3.md), [concept history](design/concepts/comparison.md) and [decisions](DECISIONS.md). D022 superseded the foundation-selection pause; D023 selected V3, D024 authorized actual app work, D025 selected V5. Historical records do not describe current task completion.
+
+## Latest Expertise refinement
+
+D028 restores all eight existing skill categories first and retains the file journey as a compact closed disclosure below. Repeated four-capability paragraphs removed. Lint/build including TypeScript and generated SSR checks pass; no additional browser QA or complete Phase 3 approval is inferred.

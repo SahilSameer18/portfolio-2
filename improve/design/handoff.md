@@ -45,3 +45,7 @@ All links and reading content exist in SSR. Native routes/disclosures/text equiv
 - Blocked inputs: both Signature PNG references. Selected font files and licenses are now installed, including the explicitly requested hero font change (D027); new glyph metrics/CLS and full visual review remain open. Preloaded font bytes are 114,468; total font files 133,108, not a measured wire-budget pass.
 - Other open evidence: valid complete desktop/phone/case/state exports; full runtime/input/zoom/motion matrix; continuous protected hero comparison; project proof/permission limits.
 - Existing application edits remain uncommitted. No optional 3D or new cinematic sequence has been installed, integrated or called verified. No further phase expansion or release is implied by this handoff.
+
+## Expertise update (D028)
+
+Current Skills.tsx renders all eight categories directly from the unchanged portfolio data. The native collapsed FileJourney follows, with its existing interactive nodes and static text equivalent. Two-column desktop / one-column phone skills; no repeated capability paragraphs. Lint/build and generated SSR category/order/default-state checks pass. No new dependency or claim; browser checks not rerun.

@@ -222,3 +222,11 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Hero precedence:** Apply Bodoni to SAHIL/SAMEER and headings, Newsreader to supporting text, Courier to labels. This explicit instruction supersedes the earlier protected Barlow/unchanged-type exception; original portrait and intro animation timing/source remain unchanged. New typography changes glyph geometry and requires fresh visual comparison.
 - **Navigation:** Side dock from 900px width / 520px height with fine pointer and hover; compact for narrow/touch or exceptionally short screens. This replaces the old 1200px/720px rule that put the owner’s laptop dock at the bottom. Show SS with accessible name Sahil Sameer — Home.
 - **Verification:** Lint, type-check and production build pass; 13 functional/static checks pass, including font hashes, WOFF2 headers, OFL notices and actual font responses from both local servers. Full visual/CLS/zoom/motion QA still open. Font files total 133,108 bytes; preloaded subset 114,468 bytes. No complete encoded-transfer budget pass claimed.
+
+
+## D028 - Restore skills-first Expertise with an optional compact example
+
+- **Status:** Owner explicitly approved all eight skill categories, removal of repetitive capability paragraphs and a small expandable file journey below.
+- **Decision:** Render portfolioData.skills directly, preserving every existing technology and category. Two-column desktop list, one-column phone list; 22px category headings and 18px skill names. Remove duplicated four-capability prose and its unused CSS. Keep existing FileJourney controls, source qualification and text equivalent inside a native details element, closed by default. No new package or unrelated changes.
+- **Precedence:** This owner instruction supersedes V3 §3.4’s four-paragraph/large-diagram arrangement; preserve V3/V5 as historical specifications and record this focused refinement here.
+- **Verification:** Lint and production build including TypeScript pass. Actual generated SSR contains eight categories, no removed paragraph links, correct list-before-example order, and a closed native disclosure. Diff checked. Browser interaction/visual checks were not rerun; full Phase 3 approval remains open.

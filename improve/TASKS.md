@@ -12,6 +12,10 @@
 
 For each started task record owner, changed files, checks/results, evidence links, and any approval needed. Use master-plan IDs (A, E, M, T, D, S) when they apply. Links to issues/PRs are optional until the user authorizes those external actions.
 
+## Latest focused result
+
+D028: restored eight existing skills categories with responsive lists; removed repeated capability paragraphs; existing file journey now compact and collapsed below. Lint/build and eight-category SSR/order/default-state checks passed. Browser visual checks remain outside this result.
+
 ## Current authorized action
 
 D024 authorizes actual application implementation now; prior review-only/Gate B start restriction is superseded. Owner: Codex. Functional static homepage/navigation/cases first, preserving original hero. Selected fonts are now locally installed under D027; reference PNGs and remaining design/motion/evidence checks stay open. No deployment/push/commit.

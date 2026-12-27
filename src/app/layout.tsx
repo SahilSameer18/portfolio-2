@@ -5,6 +5,14 @@ import './signature.css';
 import { IS_PRODUCTION, SITE_URL, site } from '../config/site';
 import { JsonLd } from '../components/JsonLd';
 
+const heroName = localFont({
+  src: '../../public/fonts/barlow/barlow-condensed-800-latin.woff2',
+  weight: '800',
+  variable: '--nf-hero-name',
+  display: 'swap',
+  fallback: ['Arial Narrow', 'sans-serif'],
+});
+
 const bodoniModa = localFont({
   src: [
     { path: '../../public/fonts/signature/bodoni-moda-normal-latin.woff2', weight: '500', style: 'normal' },
@@ -95,7 +103,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${bodoniModa.variable} ${newsreader.variable} ${courierPrime.variable}`}
+      className={`${heroName.variable} ${bodoniModa.variable} ${newsreader.variable} ${courierPrime.variable}`}
     >
       <head>
         <script

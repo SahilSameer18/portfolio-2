@@ -1,10 +1,18 @@
 # Current portfolio handoff
 
+## Expertise adjustment — implemented and checked
+
+All eight categories from portfolioData.skills are visible again, in two columns on desktop and one on phone. Repetitive capability paragraphs removed. Existing VaultDrive file journey is a compact native disclosure below the skills, closed by default, with plus/minus indication. No dependencies or new claim/data changes. Lint and production build (including TypeScript) pass; generated SSR checked for all eight categories, reading order and closed disclosure. Browser visual/input checks were not rerun for this focused change.
+
 ## Result
 
 Signature V3 / master V5. Actual homepage and three case routes exist, with the original hero/intro source and portrait preserved. Design deliverables now include a canonical system guide, light/dark component/state boards, 35 three-frame motion cards, six five-shot flagship boundaries, contrast results, verification and handoff. No new creative direction, dependency, commit, push or deployment.
 
 **Phase 3 is not closed.** Both Signature PNGs are missing; final responsive exports/input coverage and continuous hero film are incomplete; complete owner approval is pending. Browser capture retries stopped after Edge became unresponsive. No blocked test is called passed.
+
+## Current adjustment — In progress
+
+Restore exact existing Barlow Condensed 800 for SAHIL/SAMEER only; reduce excessive headings/body/section spacing. Keep intro source unchanged, reuse local assets, check desktop/mobile and update design records. Owner requested a cost-effective focused pass.
 
 ## Latest owner-requested upgrade
 

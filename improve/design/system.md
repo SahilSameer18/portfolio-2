@@ -80,3 +80,7 @@ Local selected-font files and licenses are now available and connected. Browser 
 ## Laptop navigation update (D027)
 
 Fine-pointer/hover screens use the side dock from 900px width and 520px height; exceptionally short/touch/phone screens retain the compact dock. This supersedes the 1200px/720px side threshold that put the dock at the bottom of the owner’s laptop. Side clearance is reserved from 900px. The home destination displays **SS**, with the accessible label “Sahil Sameer — Home.”
+
+## Skills-first Expertise refinement (D028)
+
+The eight existing skills categories are rendered as semantic lists, two columns desktop and one column below 600px. Category headings 22px, technology names 18px, fine separators, 24px row spacing. No repeated capability prose or decorative skill numbering. The existing evidence-qualified file journey sits below inside native details, initially closed; summary minimum 48px, visible plus/minus and theme focus. Expanded content uses compact padding and no forced explanation height. Existing node buttons and complete text equivalent remain intact. This owner-approved arrangement supersedes the earlier large exhibit/four-paragraph layout.

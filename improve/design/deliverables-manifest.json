@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T12:07:46.034Z",
+  "generatedAt": "2026-12-27T12:20:10.581Z",
   "authority": "Signature V3 / master V5",
   "application": "http://localhost:3130",
   "styleSource": "src/app/signature.css",
-  "styleSHA256": "720eade9fbd52b551d918b0cde9a14458ca2c278eb78dec9b14ecb28b13e2aa8",
+  "styleSHA256": "93176f5c5b99726140a913fe1e77467bead3753153d0c9d724f1fdf4b6ff1b28",
   "motionCards": 35,
   "shots": [
     0,

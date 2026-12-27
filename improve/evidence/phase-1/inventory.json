@@ -1,0 +1,375 @@
+{
+  "capturedAt": "2026-12-27T07:26:22.261Z",
+  "branch": "redesign",
+  "commit": "9f3ea0ecf5a59e031362d368dc91de82ac79aedc",
+  "commitSummary": "9f3ea0e added files for proper handling",
+  "workingTreeAtCapture": "M improve/TASKS.md\n?? improve/evidence/\n?? improve/record-baseline.mjs",
+  "appChangesSinceOriginalAudit": "",
+  "environment": {
+    "platform": "win32",
+    "release": "10.0.26100",
+    "arch": "x64",
+    "node": "v24.21.0",
+    "timezone": "Asia/Calcutta"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "versions": {
+    "@tailwindcss/postcss": {
+      "declared": "^4.3.3",
+      "installed": "4.3.3",
+      "locked": "4.3.3"
+    },
+    "@types/node": {
+      "declared": "^24.19.1",
+      "installed": "24.19.1",
+      "locked": "24.19.1"
+    },
+    "@types/react": {
+      "declared": "^19.0.0",
+      "installed": "19.3.0",
+      "locked": "19.3.0"
+    },
+    "@types/react-dom": {
+      "declared": "^19.0.0",
+      "installed": "19.3.0",
+      "locked": "19.3.0"
+    },
+    "eslint": {
+      "declared": "^9.39.5",
+      "installed": "9.39.5",
+      "locked": "9.39.5"
+    },
+    "eslint-config-next": {
+      "declared": "^16.3.8",
+      "installed": "16.3.8",
+      "locked": "16.3.8"
+    },
+    "gsap": {
+      "declared": "^3.12.7",
+      "installed": "3.15.0",
+      "locked": "3.15.0"
+    },
+    "lenis": {
+      "declared": "^1.1.20",
+      "installed": "1.3.26",
+      "locked": "1.3.26"
+    },
+    "next": {
+      "declared": "^16.3.8",
+      "installed": "16.3.8",
+      "locked": "16.3.8"
+    },
+    "postcss": {
+      "declared": "^8.5.28",
+      "installed": "8.5.28",
+      "locked": "8.5.28"
+    },
+    "react": {
+      "declared": "^19.0.0",
+      "installed": "19.3.0",
+      "locked": "19.3.0"
+    },
+    "react-dom": {
+      "declared": "^19.0.0",
+      "installed": "19.3.0",
+      "locked": "19.3.0"
+    },
+    "tailwindcss": {
+      "declared": "^4.3.3",
+      "installed": "4.3.3",
+      "locked": "4.3.3"
+    },
+    "typescript": {
+      "declared": "^5.7.0",
+      "installed": "5.9.3",
+      "locked": "5.9.3"
+    }
+  },
+  "sectionOrder": [
+    "Hero",
+    "SelectedWork",
+    "About",
+    "Skills",
+    "Education",
+    "Contact"
+  ],
+  "anchors": [
+    "main",
+    "home",
+    "work",
+    "about",
+    "skills",
+    "education",
+    "contact"
+  ],
+  "plannedAnchorNotYetImplemented": "experience",
+  "appFiles": [
+    "src/app/apple-icon.tsx",
+    "src/app/globals.css",
+    "src/app/icon.tsx",
+    "src/app/layout.tsx",
+    "src/app/not-found.tsx",
+    "src/app/opengraph-image.tsx",
+    "src/app/page.tsx",
+    "src/app/robots.ts",
+    "src/app/sitemap.ts",
+    "src/app/twitter-image.tsx"
+  ],
+  "motionFiles": [
+    "src/hooks/motion/activeSection.ts",
+    "src/hooks/motion/cursor.ts",
+    "src/hooks/motion/darkMorph.ts",
+    "src/hooks/motion/intro.ts",
+    "src/hooks/motion/magnetic.ts",
+    "src/hooks/motion/progress.ts",
+    "src/hooks/motion/reveals.ts",
+    "src/hooks/motion/selector.ts",
+    "src/hooks/motion/smoothScroll.ts",
+    "src/hooks/usePortfolioMotion.ts"
+  ],
+  "breakpoints": [
+    "@custom-variant tablet (@media (max-width: 900px));",
+    "@custom-variant phone (@media (max-width: 600px));",
+    "@custom-variant desk (@media (min-width: 900px));",
+    "@custom-variant wide (@media (min-width: 1500px));"
+  ],
+  "links": [
+    "https://github.com/SahilSameer18",
+    "https://github.com/SahilSameer18/prepstack",
+    "https://github.com/SahilSameer18/vaultDrive",
+    "https://inforge-s.vercel.app/",
+    "https://prepstack-ss.vercel.app/",
+    "https://sahil-sameer-portfolio.vercel.app",
+    "https://vaultdrive-s.vercel.app/",
+    "https://www.instagram.com/sahilsameer18/",
+    "https://www.linkedin.com/in/sahil-sameer-siddique/"
+  ],
+  "assets": [
+    {
+      "file": "public/assets/inforge.png",
+      "bytes": 76225,
+      "sha256": "f919e9e6e3f8b80a785563506db391b667ce560ad90608e024dde62d7b53e0c9"
+    },
+    {
+      "file": "public/assets/og-photo.jpg",
+      "bytes": 73375,
+      "sha256": "96146f2d77ccd8a1b37c33125d9ce34eaba417b39e698c6a3b08ce8979da7b90"
+    },
+    {
+      "file": "public/assets/prepstack.png",
+      "bytes": 525482,
+      "sha256": "d9a711e2046f8bcb6aea52f29e0ea87fc2a32adc4b22e6283e8864b374259360"
+    },
+    {
+      "file": "public/assets/sahil-about.png",
+      "bytes": 773809,
+      "sha256": "8754ce2c436f154324462ffce042102b4b156a9650ae1b0b0bd3feeb165b5d06"
+    },
+    {
+      "file": "public/assets/sahil-about2.png",
+      "bytes": 305659,
+      "sha256": "e437949cb10074de481f5e235ab184ade7b322e7d7b3666288df2c47cf5eb53d"
+    },
+    {
+      "file": "public/assets/sahil-hero.webp",
+      "bytes": 35760,
+      "sha256": "c43df9e201a92a406e8c5ac4f978cc5ff7e3b7b8aaa3f4d772845d8e1c158b0e"
+    },
+    {
+      "file": "public/assets/sameer-resume.pdf",
+      "bytes": 393265,
+      "sha256": "e7f2b6c5e1c942df593ee594c4ccc4f7b3c75f862d771b60a64ccea5009d8292"
+    },
+    {
+      "file": "public/assets/skillbridgeAI.png",
+      "bytes": 438929,
+      "sha256": "a29d6c2065f8c6b24d136d16b95ec54bd8462e037bcffba2bf17fa70c0dddfca"
+    },
+    {
+      "file": "public/assets/vaultdrive.png",
+      "bytes": 495719,
+      "sha256": "cfbef1a7b70cce8c7cdaf973c79922baa1533a254c3fe2c16d53d55a2d4819f1"
+    },
+    {
+      "file": "public/google96af618381030c41.html",
+      "bytes": 53,
+      "sha256": "f7a71f1f54714fb0a928f0a88bbfc9356adb742e0df601cb2b9f232d43c19f4b"
+    }
+  ],
+  "sourceManifest": [
+    {
+      "file": "src/app/apple-icon.tsx",
+      "sha256": "05ee7a8de6758a3c708a2ae0d2c9d7fe3603296555ea5ce5e5399ed2857a3280"
+    },
+    {
+      "file": "src/app/globals.css",
+      "sha256": "482b0e55cfbb249e32b6db920eaeb2511f79561c48db003126f272a2111fe17e"
+    },
+    {
+      "file": "src/app/icon.tsx",
+      "sha256": "d73cdb70f66902fe9a102540327a4f394308f1787e39aa712b627109c4e1de67"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "sha256": "c5eafa58ba7be941a6d90f064e4ed3522d6150868ce2e6bb8b517017272e07e0"
+    },
+    {
+      "file": "src/app/not-found.tsx",
+      "sha256": "57a20de2396662ddfa54952c81c7beda0007e3163e8d1d3416b3100a11cb2789"
+    },
+    {
+      "file": "src/app/opengraph-image.tsx",
+      "sha256": "9c8dfb3b157ac7aea4eb784f144824b51972b9106b566f478902d638d3307639"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "sha256": "44a518659ca02b0a168df533f1a4cfc97ddfc8d2d48baef8792f1dd137d9d213"
+    },
+    {
+      "file": "src/app/robots.ts",
+      "sha256": "970f41108563c9c93bc3b7acbd10fc1929bc7f3c094ccc92730c7bddaf88fc15"
+    },
+    {
+      "file": "src/app/sitemap.ts",
+      "sha256": "5ecc9ef04dcfa5c2a11da3cbb481b7fbbc0c66a69007a0dc0853a28eca121c5b"
+    },
+    {
+      "file": "src/app/twitter-image.tsx",
+      "sha256": "8d60f3629dc97e533776cc5b17ac934dabb44f02082bcb1e313b3d86f10269ee"
+    },
+    {
+      "file": "src/components/About.tsx",
+      "sha256": "f5e2c4a6d0c88a494cbf2224a13a81cc9119c8ae46d0fc2f39ef56d4d0909c01"
+    },
+    {
+      "file": "src/components/Contact.tsx",
+      "sha256": "0a44cb2325a831fc1de8fb87be1bb9655cea0191f9a78b7238c3c09859ee24ba"
+    },
+    {
+      "file": "src/components/CopyEmailButton.tsx",
+      "sha256": "9d0679ea40cc3b3a8ed100b7bc2b24eee9bb6ab9c4dbb0295395574cc10eb5f7"
+    },
+    {
+      "file": "src/components/Education.tsx",
+      "sha256": "c7afe6f1b7f352702ca3d1d3d56bed2b00cbded7e5c57506726b4adb409176f9"
+    },
+    {
+      "file": "src/components/Hero.tsx",
+      "sha256": "44dab1e2e352df924111390e79a1be69280de740f9449e13f4a6698cf8049be2"
+    },
+    {
+      "file": "src/components/JsonLd.tsx",
+      "sha256": "bb6063749d94aaf1f9594fd44da6820b7e0eca601cc712cffab54116f9dbadcb"
+    },
+    {
+      "file": "src/components/MotionController.tsx",
+      "sha256": "193c0408383acbc93f5e527fbc6a5a875675b8786180ad54d67e744ffb8b4b65"
+    },
+    {
+      "file": "src/components/Navigation.tsx",
+      "sha256": "113d471efa7c4cf296c430e081589aad8823e08f17e399eabe497486d2489c81"
+    },
+    {
+      "file": "src/components/SelectedWork.tsx",
+      "sha256": "a5c7e71d62930111f8cff113230aa414f50f6129d993db53083d6b311922b30f"
+    },
+    {
+      "file": "src/components/Skills.tsx",
+      "sha256": "2f2d8bc5ea3234dd0c9e2c6f9942372ccd7903da2ea12a26611592f87091068a"
+    },
+    {
+      "file": "src/config/colors.ts",
+      "sha256": "61a893235332284aa5f0f44877ddc4456c0fea5cb64e2425eba77795bc26de3f"
+    },
+    {
+      "file": "src/config/site.ts",
+      "sha256": "41bbcb010e39420976cfe4a6c5dbad42d0960d3af302fdb4a788e50fa7e07d47"
+    },
+    {
+      "file": "src/data/portfolioData.ts",
+      "sha256": "19ab3ff7c3e0e8ba47624258970e7dbaefc64965322b3ec99338ba9a46d0c4fe"
+    },
+    {
+      "file": "src/hooks/motion/activeSection.ts",
+      "sha256": "847dcf9ac581ec5aacf9c5f9e40af7b3dce9a38a7dd480df40716b9600bed72e"
+    },
+    {
+      "file": "src/hooks/motion/cursor.ts",
+      "sha256": "d280f4b2095f71ef7b2bd5abb1992391d2d71e56809bd0509314754135e42410"
+    },
+    {
+      "file": "src/hooks/motion/darkMorph.ts",
+      "sha256": "0dbdb95dfb5b4edf5d1c844f2f9f6fb17d891fbea837cc79dcd799c6f5b435d4"
+    },
+    {
+      "file": "src/hooks/motion/intro.ts",
+      "sha256": "110016798e75d85d3a8057a70a5ed50e97ceaf56e1e56d6cd4a76d2877e9e01e"
+    },
+    {
+      "file": "src/hooks/motion/magnetic.ts",
+      "sha256": "08b5d67d61831143c4992b2149c919162cff7ab1da8213dd7099a862f0c556b8"
+    },
+    {
+      "file": "src/hooks/motion/progress.ts",
+      "sha256": "14678cd6a9b6af7f1284d940c855c12656054608a86c2ee9e979fb2cad855397"
+    },
+    {
+      "file": "src/hooks/motion/reveals.ts",
+      "sha256": "980633d5a4fd775a32375de2ff6eb1dd6a84231159306c837244d539379c7284"
+    },
+    {
+      "file": "src/hooks/motion/selector.ts",
+      "sha256": "ea3c2350f5676c70d9465c8f9a116fa0606c705fe3ebf6eda6ecd483050df566"
+    },
+    {
+      "file": "src/hooks/motion/smoothScroll.ts",
+      "sha256": "04f3035ef8fe73ab6b83a389ddd0f0a7a92f6d1633106e2ed2e23ab6c49d78a7"
+    },
+    {
+      "file": "src/hooks/usePortfolioMotion.ts",
+      "sha256": "59d6d889f9c0839124e657f2748108c98ca65c3f7ed05a2f92e2aa19021e611d"
+    },
+    {
+      "file": "src/types/portfolio.ts",
+      "sha256": "0c9104ff5108723717b9c9c82cb51ab9e489a26f80cef1c801d28caa6bacf5b9"
+    }
+  ],
+  "configManifest": [
+    {
+      "file": "package.json",
+      "sha256": "e45b663ea0fc2c3a82c2f420d3e9e69acce0ee5e7443ba5c9ff64cc611830c1b"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "bf51c79a1f0ed4c5aaeabf1d2c9e909ebe5812a46004090750a597f590d1aa4f"
+    },
+    {
+      "file": "next.config.ts",
+      "sha256": "0e4fe6c7aec1983541c89c1d5d457a1968c15fe375949742809b5503f5c202d0"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "cab0d97932545594e50dae3fd6025f20e8f9ed844fc90c99dfc17362a9514dea"
+    },
+    {
+      "file": "eslint.config.mjs",
+      "sha256": "6aa44c17ec1b0f5e996ae68a70ff20dce28c5c2b7fe066f0488366c749bca960"
+    },
+    {
+      "file": "postcss.config.mjs",
+      "sha256": "7b299d3d3b16699ddda397c0b2373b3af4f25f8fc9ccc9b3d9e64ef083bc1c21"
+    }
+  ],
+  "production": {
+    "url": "https://sahil-sameer-portfolio.vercel.app/",
+    "deploymentId": null,
+    "deployedCommit": null,
+    "note": "Public page observed in browser; deployment SHA/ID unavailable. Do not equate production with local SHA."
+  }
+}

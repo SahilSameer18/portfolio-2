@@ -1,0 +1,170 @@
+{
+  "url": "http://127.0.0.1:3100/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "capture": "Sequential browser JPEG samples after reload; timings are wall-clock offsets, not a continuous video or browser navigation timing.",
+  "frames": [
+    {
+      "file": "hero-desktop/frame-000.jpg",
+      "startMs": 0,
+      "endMs": 845
+    },
+    {
+      "file": "hero-desktop/frame-001.jpg",
+      "startMs": 845,
+      "endMs": 1827
+    },
+    {
+      "file": "hero-desktop/frame-002.jpg",
+      "startMs": 1827,
+      "endMs": 2311
+    },
+    {
+      "file": "hero-desktop/frame-003.jpg",
+      "startMs": 2311,
+      "endMs": 3024
+    },
+    {
+      "file": "hero-desktop/frame-004.jpg",
+      "startMs": 3024,
+      "endMs": 3650
+    },
+    {
+      "file": "hero-desktop/frame-005.jpg",
+      "startMs": 3650,
+      "endMs": 4046
+    },
+    {
+      "file": "hero-desktop/frame-006.jpg",
+      "startMs": 4046,
+      "endMs": 4536
+    },
+    {
+      "file": "hero-desktop/frame-007.jpg",
+      "startMs": 4536,
+      "endMs": 5011
+    },
+    {
+      "file": "hero-desktop/frame-008.jpg",
+      "startMs": 5011,
+      "endMs": 5480
+    },
+    {
+      "file": "hero-desktop/frame-009.jpg",
+      "startMs": 5480,
+      "endMs": 5858
+    },
+    {
+      "file": "hero-desktop/frame-010.jpg",
+      "startMs": 5858,
+      "endMs": 6204
+    },
+    {
+      "file": "hero-desktop/frame-011.jpg",
+      "startMs": 6204,
+      "endMs": 6596
+    },
+    {
+      "file": "hero-desktop/frame-012.jpg",
+      "startMs": 6596,
+      "endMs": 7025
+    },
+    {
+      "file": "hero-desktop/frame-013.jpg",
+      "startMs": 7025,
+      "endMs": 7311
+    },
+    {
+      "file": "hero-desktop/frame-014.jpg",
+      "startMs": 7311,
+      "endMs": 7961
+    },
+    {
+      "file": "hero-desktop/frame-015.jpg",
+      "startMs": 7961,
+      "endMs": 8486
+    },
+    {
+      "file": "hero-desktop/frame-016.jpg",
+      "startMs": 8486,
+      "endMs": 8751
+    },
+    {
+      "file": "hero-desktop/frame-017.jpg",
+      "startMs": 8751,
+      "endMs": 9290
+    },
+    {
+      "file": "hero-desktop/frame-018.jpg",
+      "startMs": 9290,
+      "endMs": 9712
+    },
+    {
+      "file": "hero-desktop/frame-019.jpg",
+      "startMs": 9712,
+      "endMs": 9974
+    },
+    {
+      "file": "hero-desktop/frame-020.jpg",
+      "startMs": 9974,
+      "endMs": 10464
+    },
+    {
+      "file": "hero-desktop/frame-021.jpg",
+      "startMs": 10464,
+      "endMs": 10890
+    },
+    {
+      "file": "hero-desktop/frame-022.jpg",
+      "startMs": 10890,
+      "endMs": 11351
+    },
+    {
+      "file": "hero-desktop/frame-023.jpg",
+      "startMs": 11351,
+      "endMs": 11749
+    },
+    {
+      "file": "hero-desktop/frame-024.jpg",
+      "startMs": 11749,
+      "endMs": 12098
+    },
+    {
+      "file": "hero-desktop/frame-025.jpg",
+      "startMs": 12098,
+      "endMs": 12709
+    },
+    {
+      "file": "hero-desktop/frame-026.jpg",
+      "startMs": 12709,
+      "endMs": 12921
+    },
+    {
+      "file": "hero-desktop/frame-027.jpg",
+      "startMs": 12921,
+      "endMs": 13075
+    },
+    {
+      "file": "hero-desktop/frame-028.jpg",
+      "startMs": 13075,
+      "endMs": 13318
+    },
+    {
+      "file": "hero-desktop/frame-029.jpg",
+      "startMs": 13318,
+      "endMs": 13670
+    },
+    {
+      "file": "hero-desktop/frame-030.jpg",
+      "startMs": 13671,
+      "endMs": 13850
+    },
+    {
+      "file": "hero-desktop/frame-031.jpg",
+      "startMs": 13850,
+      "endMs": 14016
+    }
+  ]
+}

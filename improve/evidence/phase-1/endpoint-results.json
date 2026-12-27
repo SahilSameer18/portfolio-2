@@ -1,0 +1,518 @@
+{
+  "method": "HEAD (home SSR inspected with GET)",
+  "results": [
+    {
+      "url": "http://127.0.0.1:3100/",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.703Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/",
+      "elapsedMs": 70,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "s-maxage=31536000",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/robots.txt",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.708Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/robots.txt",
+      "elapsedMs": 32,
+      "headers": {
+        "content-type": "text/plain",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/sitemap.xml",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.710Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/sitemap.xml",
+      "elapsedMs": 33,
+      "headers": {
+        "content-type": "application/xml",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/opengraph-image",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.711Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/opengraph-image",
+      "elapsedMs": 34,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/twitter-image",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.712Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/twitter-image",
+      "elapsedMs": 35,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/icon",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.768Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/icon",
+      "elapsedMs": 55,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/apple-icon",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.771Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/apple-icon",
+      "elapsedMs": 57,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/sameer-resume.pdf",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.778Z",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3100/assets/sameer-resume.pdf",
+      "elapsedMs": 63,
+      "headers": {
+        "content-type": "application/pdf",
+        "cache-control": "public, max-age=0",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "http://127.0.0.1:3100/phase-1-nonexistent-route",
+      "scope": "local",
+      "checkedAt": "2026-12-27T07:31:19.777Z",
+      "status": 404,
+      "finalUrl": "http://127.0.0.1:3100/phase-1-nonexistent-route",
+      "elapsedMs": 62,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:20.166Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/",
+      "elapsedMs": 450,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::tvcsh-1798356679263-d18e82a026bb"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/robots.txt",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:20.610Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/robots.txt",
+      "elapsedMs": 444,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::6gngr-1798356679438-ff3323bc6d66"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/sitemap.xml",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:21.005Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/sitemap.xml",
+      "elapsedMs": 838,
+      "headers": {
+        "content-type": "application/xml",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::xd98m-1798356679686-8a1d552ca837"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/opengraph-image",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:20.585Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/opengraph-image",
+      "elapsedMs": 416,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::z5ndx-1798356679687-153628498f83"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/twitter-image",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:21.038Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/twitter-image",
+      "elapsedMs": 868,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::vck57-1798356679440-e124c9cd3d6c"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/icon",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:20.342Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/icon",
+      "elapsedMs": 171,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::6r85j-1798356679437-d982e0a2712e"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/apple-icon",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:21.963Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/apple-icon",
+      "elapsedMs": 925,
+      "headers": {
+        "content-type": "image/png",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::sdgw4-1798356680531-4b0a460bf7fc"
+      }
+    },
+    {
+      "url": "https://sahil-sameer-portfolio.vercel.app/assets/sameer-resume.pdf",
+      "scope": "production",
+      "checkedAt": "2026-12-27T07:31:21.426Z",
+      "status": 200,
+      "finalUrl": "https://sahil-sameer-portfolio.vercel.app/assets/sameer-resume.pdf",
+      "elapsedMs": 387,
+      "headers": {
+        "content-type": "application/pdf",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-vercel-id": "bom1::n84nm-1798356680302-c79e3b6da24e"
+      }
+    },
+    {
+      "url": "https://github.com/SahilSameer18",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:23.795Z",
+      "status": 200,
+      "finalUrl": "https://github.com/SahilSameer18",
+      "elapsedMs": 2754,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=0, private, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+        "permissions-policy": null,
+        "content-security-policy": "default-src 'none'; base-uri 'self'; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src 'self' uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaws.com *.rel.tunnels.api.visualstudio.com wss://*.rel.tunnels.api.visualstudio.com github.githubassets.com objects-origin.githubusercontent.com copilot-proxy.githubusercontent.com proxy.individual.githubcopilot.com proxy.business.githubcopilot.com proxy.enterprise.githubcopilot.com *.actions.githubusercontent.com wss://*.actions.githubusercontent.com productionresultssa0.blob.core.windows.net productionresultssa1.blob.core.windows.net productionresultssa2.blob.core.windows.net productionresultssa3.blob.core.windows.net productionresultssa4.blob.core.windows.net productionresultssa5.blob.core.windows.net productionresultssa6.blob.core.windows.net productionresultssa7.blob.core.windows.net productionresultssa8.blob.core.windows.net productionresultssa9.blob.core.windows.net productionresultssa10.blob.core.windows.net productionresultssa11.blob.core.windows.net productionresultssa12.blob.core.windows.net productionresultssa13.blob.core.windows.net productionresultssa14.blob.core.windows.net productionresultssa15.blob.core.windows.net productionresultssa16.blob.core.windows.net productionresultssa17.blob.core.windows.net productionresultssa18.blob.core.windows.net productionresultssa19.blob.core.windows.net productionresultssa30.blob.core.windows.net productionresultssa31.blob.core.windows.net productionresultssa32.blob.core.windows.net github-production-repository-image-32fea6.s3.amazonaws.com github-production-release-asset-2e65be.s3.amazonaws.com insights.github.com wss://alive.github.com wss://alive-staging.github.com api.githubcopilot.com api.individual.githubcopilot.com api.business.githubcopilot.com api.enterprise.githubcopilot.com wss://*.wps.githubcopilot.com wss://production-copilot-host.webpubsub.azure.com wss://production-copilot-host-centralus.webpubsub.azure.com wss://production-copilot-host-centralus-02.webpubsub.azure.com wss://production-copilot-host-westus.webpubsub.azure.com wss://production-copilot-host-westus3.webpubsub.azure.com wss://production-copilot-host-eastasia.webpubsub.azure.com wss://production-copilot-host-austriaeast.webpubsub.azure.com api.github.com/cmc_internal/api/; font-src github.githubassets.com; form-action 'self' github.com gist.github.com copilot-workspace.githubnext.com objects-origin.githubusercontent.com; frame-ancestors 'none'; frame-src viewscreen.githubusercontent.com notebooks.githubusercontent.com; img-src 'self' data: blob: github.githubassets.com media.githubusercontent.com camo.githubusercontent.com identicons.github.com avatars.githubusercontent.com private-avatars.githubusercontent.com github-cloud.s3.amazonaws.com objects.githubusercontent.com release-assets.githubusercontent.com secured-user-images.githubusercontent.com user-images.githubusercontent.com private-user-images.githubusercontent.com opengraph.githubassets.com repository-images.githubusercontent.com marketplace-screenshots.githubusercontent.com copilotprodattachments.blob.core.windows.net/github-production-copilot-attachments/ github-production-user-asset-6210df.s3.amazonaws.com customer-stories-feed.github.com spotlights-feed.github.com explore-feed.github.com *.googleusercontent.com objects-origin.githubusercontent.com *.githubusercontent.com; manifest-src 'self'; media-src github.com user-images.githubusercontent.com secured-user-images.githubusercontent.com private-user-images.githubusercontent.com github-production-user-asset-6210df.s3.amazonaws.com gist.github.com github.githubassets.com; script-src github.githubassets.com 'sha256-jo41GxelJ7A0WM4NgCRhxu978/Ern9QNmBLN6XNuOhU='; style-src 'unsafe-inline' github.githubassets.com; upgrade-insecure-requests; worker-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/",
+        "x-frame-options": "deny",
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "https://github.com/SahilSameer18/prepstack",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:23.119Z",
+      "status": 200,
+      "finalUrl": "https://github.com/SahilSameer18/prepstack",
+      "elapsedMs": 2077,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=0, private, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "no-referrer-when-downgrade",
+        "permissions-policy": null,
+        "content-security-policy": "default-src 'none'; base-uri 'self'; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src 'self' uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaws.com *.rel.tunnels.api.visualstudio.com wss://*.rel.tunnels.api.visualstudio.com github.githubassets.com objects-origin.githubusercontent.com copilot-proxy.githubusercontent.com proxy.individual.githubcopilot.com proxy.business.githubcopilot.com proxy.enterprise.githubcopilot.com *.actions.githubusercontent.com wss://*.actions.githubusercontent.com productionresultssa0.blob.core.windows.net productionresultssa1.blob.core.windows.net productionresultssa2.blob.core.windows.net productionresultssa3.blob.core.windows.net productionresultssa4.blob.core.windows.net productionresultssa5.blob.core.windows.net productionresultssa6.blob.core.windows.net productionresultssa7.blob.core.windows.net productionresultssa8.blob.core.windows.net productionresultssa9.blob.core.windows.net productionresultssa10.blob.core.windows.net productionresultssa11.blob.core.windows.net productionresultssa12.blob.core.windows.net productionresultssa13.blob.core.windows.net productionresultssa14.blob.core.windows.net productionresultssa15.blob.core.windows.net productionresultssa16.blob.core.windows.net productionresultssa17.blob.core.windows.net productionresultssa18.blob.core.windows.net productionresultssa19.blob.core.windows.net productionresultssa30.blob.core.windows.net productionresultssa31.blob.core.windows.net productionresultssa32.blob.core.windows.net github-production-repository-image-32fea6.s3.amazonaws.com github-production-release-asset-2e65be.s3.amazonaws.com insights.github.com wss://alive.github.com wss://alive-staging.github.com api.githubcopilot.com api.individual.githubcopilot.com api.business.githubcopilot.com api.enterprise.githubcopilot.com wss://*.wps.githubcopilot.com wss://production-copilot-host.webpubsub.azure.com wss://production-copilot-host-centralus.webpubsub.azure.com wss://production-copilot-host-centralus-02.webpubsub.azure.com wss://production-copilot-host-westus.webpubsub.azure.com wss://production-copilot-host-westus3.webpubsub.azure.com wss://production-copilot-host-eastasia.webpubsub.azure.com wss://production-copilot-host-austriaeast.webpubsub.azure.com api.github.com/cmc_internal/api/; font-src github.githubassets.com; form-action 'self' github.com gist.github.com copilot-workspace.githubnext.com objects-origin.githubusercontent.com; frame-ancestors 'none'; frame-src viewscreen.githubusercontent.com notebooks.githubusercontent.com; img-src 'self' data: blob: github.githubassets.com media.githubusercontent.com camo.githubusercontent.com identicons.github.com avatars.githubusercontent.com private-avatars.githubusercontent.com github-cloud.s3.amazonaws.com objects.githubusercontent.com release-assets.githubusercontent.com secured-user-images.githubusercontent.com user-images.githubusercontent.com private-user-images.githubusercontent.com opengraph.githubassets.com repository-images.githubusercontent.com marketplace-screenshots.githubusercontent.com copilotprodattachments.blob.core.windows.net/github-production-copilot-attachments/ github-production-user-asset-6210df.s3.amazonaws.com customer-stories-feed.github.com spotlights-feed.github.com explore-feed.github.com *.googleusercontent.com objects-origin.githubusercontent.com *.githubusercontent.com; manifest-src 'self'; media-src github.com user-images.githubusercontent.com secured-user-images.githubusercontent.com private-user-images.githubusercontent.com github-production-user-asset-6210df.s3.amazonaws.com gist.github.com github.githubassets.com; script-src github.githubassets.com 'sha256-jo41GxelJ7A0WM4NgCRhxu978/Ern9QNmBLN6XNuOhU='; style-src 'unsafe-inline' github.githubassets.com; upgrade-insecure-requests; worker-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/",
+        "x-frame-options": "deny",
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "https://github.com/SahilSameer18/vaultDrive",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:23.110Z",
+      "status": 200,
+      "finalUrl": "https://github.com/SahilSameer18/vaultDrive",
+      "elapsedMs": 2067,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=0, private, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "no-referrer-when-downgrade",
+        "permissions-policy": null,
+        "content-security-policy": "default-src 'none'; base-uri 'self'; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src 'self' uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaws.com *.rel.tunnels.api.visualstudio.com wss://*.rel.tunnels.api.visualstudio.com github.githubassets.com objects-origin.githubusercontent.com copilot-proxy.githubusercontent.com proxy.individual.githubcopilot.com proxy.business.githubcopilot.com proxy.enterprise.githubcopilot.com *.actions.githubusercontent.com wss://*.actions.githubusercontent.com productionresultssa0.blob.core.windows.net productionresultssa1.blob.core.windows.net productionresultssa2.blob.core.windows.net productionresultssa3.blob.core.windows.net productionresultssa4.blob.core.windows.net productionresultssa5.blob.core.windows.net productionresultssa6.blob.core.windows.net productionresultssa7.blob.core.windows.net productionresultssa8.blob.core.windows.net productionresultssa9.blob.core.windows.net productionresultssa10.blob.core.windows.net productionresultssa11.blob.core.windows.net productionresultssa12.blob.core.windows.net productionresultssa13.blob.core.windows.net productionresultssa14.blob.core.windows.net productionresultssa15.blob.core.windows.net productionresultssa16.blob.core.windows.net productionresultssa17.blob.core.windows.net productionresultssa18.blob.core.windows.net productionresultssa19.blob.core.windows.net productionresultssa30.blob.core.windows.net productionresultssa31.blob.core.windows.net productionresultssa32.blob.core.windows.net github-production-repository-image-32fea6.s3.amazonaws.com github-production-release-asset-2e65be.s3.amazonaws.com insights.github.com wss://alive.github.com wss://alive-staging.github.com api.githubcopilot.com api.individual.githubcopilot.com api.business.githubcopilot.com api.enterprise.githubcopilot.com wss://*.wps.githubcopilot.com wss://production-copilot-host.webpubsub.azure.com wss://production-copilot-host-centralus.webpubsub.azure.com wss://production-copilot-host-centralus-02.webpubsub.azure.com wss://production-copilot-host-westus.webpubsub.azure.com wss://production-copilot-host-westus3.webpubsub.azure.com wss://production-copilot-host-eastasia.webpubsub.azure.com wss://production-copilot-host-austriaeast.webpubsub.azure.com api.github.com/cmc_internal/api/; font-src github.githubassets.com; form-action 'self' github.com gist.github.com copilot-workspace.githubnext.com objects-origin.githubusercontent.com; frame-ancestors 'none'; frame-src viewscreen.githubusercontent.com notebooks.githubusercontent.com; img-src 'self' data: blob: github.githubassets.com media.githubusercontent.com camo.githubusercontent.com identicons.github.com avatars.githubusercontent.com private-avatars.githubusercontent.com github-cloud.s3.amazonaws.com objects.githubusercontent.com release-assets.githubusercontent.com secured-user-images.githubusercontent.com user-images.githubusercontent.com private-user-images.githubusercontent.com opengraph.githubassets.com repository-images.githubusercontent.com marketplace-screenshots.githubusercontent.com copilotprodattachments.blob.core.windows.net/github-production-copilot-attachments/ github-production-user-asset-6210df.s3.amazonaws.com customer-stories-feed.github.com spotlights-feed.github.com explore-feed.github.com *.googleusercontent.com objects-origin.githubusercontent.com *.githubusercontent.com; manifest-src 'self'; media-src github.com user-images.githubusercontent.com secured-user-images.githubusercontent.com private-user-images.githubusercontent.com github-production-user-asset-6210df.s3.amazonaws.com gist.github.com github.githubassets.com; script-src github.githubassets.com 'sha256-jo41GxelJ7A0WM4NgCRhxu978/Ern9QNmBLN6XNuOhU='; style-src 'unsafe-inline' github.githubassets.com; upgrade-insecure-requests; worker-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/",
+        "x-frame-options": "deny",
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "https://inforge-s.vercel.app/",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:25.838Z",
+      "status": 200,
+      "finalUrl": "https://inforge-s.vercel.app/",
+      "elapsedMs": 2043,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "content-security-policy": "default-src 'self'; script-src 'self' 'sha256-2IP2SBpEGTTUeZ4If7wdBChh7WUSVh/W1iWKQpjvp4o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.onrender.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+        "x-frame-options": "DENY",
+        "x-vercel-id": "bom1::gxz2c-1798356684294-081763c07831"
+      }
+    },
+    {
+      "url": "https://prepstack-ss.vercel.app/",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:23.931Z",
+      "status": 200,
+      "finalUrl": "https://prepstack-ss.vercel.app/",
+      "elapsedMs": 134,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null,
+        "content-security-policy": null,
+        "x-frame-options": "SAMEORIGIN",
+        "x-vercel-id": "bom1::r58wr-1798356683029-6df58bb358f3"
+      }
+    },
+    {
+      "url": "https://vaultdrive-s.vercel.app/",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:24.716Z",
+      "status": 200,
+      "finalUrl": "https://vaultdrive-s.vercel.app/",
+      "elapsedMs": 918,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null,
+        "content-security-policy": "default-src 'self'; script-src 'self' https://accounts.google.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; font-src 'self'; img-src 'self' data: blob: https://res.cloudinary.com https://*.googleusercontent.com https://vaultdrive-pjca.onrender.com; media-src 'self' https://res.cloudinary.com https://vaultdrive-pjca.onrender.com; frame-src 'self' https://accounts.google.com https://vaultdrive-pjca.onrender.com; connect-src 'self' https://accounts.google.com https://res.cloudinary.com https://api.cloudinary.com https://vaultdrive-pjca.onrender.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';",
+        "x-frame-options": "DENY",
+        "x-vercel-id": "bom1::whl64-1798356683278-60184f87d7f0"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/sahilsameer18/",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:25.270Z",
+      "status": 200,
+      "finalUrl": "https://www.instagram.com/sahilsameer18/",
+      "elapsedMs": 1471,
+      "headers": {
+        "content-type": "text/html; charset=\"utf-8\"",
+        "cache-control": "private, no-cache, no-store, must-revalidate",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=31536000; preload; includeSubDomains",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": "default-src *.facebook.com *.fbcdn.net *.instagram.com blob:;script-src *.instagram.com static.cdninstagram.com z-p42-static.cdninstagram.com https://instagram.com https://*.www.instagram.com https://*.cdninstagram.com wss://www.instagram.com blob: *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-GWewpdoF' 'self' 'unsafe-eval' https://*.google-analytics.com https://translate.google.com https://apis.google.com https://accounts.google.com;style-src *.instagram.com static.cdninstagram.com z-p42-static.cdninstagram.com https://*.www.instagram.com data: blob: 'unsafe-inline' *.fbcdn.net *.facebook.com https://accounts.google.com;connect-src *.instagram.com wss://edge-chat.instagram.com connect.facebook.net https://instagram.com https://*.www.instagram.com https://*.graph.instagram.com https://*.i.instagram.com https://*.od.instagram.com https://i.threads.net https://i.threads.com https://*.od.threads.net https://*.od.threads.com wss://www.instagram.com blob: *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* ws://localhost:* *.cdninstagram.com wss://*.instagram.com:* 'self' *.ipification.com https://accounts.google.com;font-src *.instagram.com static.cdninstagram.com z-p42-static.cdninstagram.com data: *.fbcdn.net *.intern.facebook.com *.facebook.com https://*.cdninstagram.com https://fonts.gstatic.com;img-src *.instagram.com *.facebook.com *.fbcdn.net data: *.cdninstagram.com *.whatsapp.net blob: https://*.threads.net https://*.threads.com *.fbsbx.com android-webview-video-poster: *.oculuscdn.com *.giphy.com *.tenor.co *.tenor.com www.googleadservices.com *.doubleclick.net *.google.com *.google.co.uk https://www.gstatic.com https://*.google-analytics.com;media-src *.facebook.com *.fbcdn.net *.instagram.com *.cdninstagram.com *.fbsbx.com data: blob: https://*.giphy.com *.tenor.co *.tenor.com;child-src *.facebook.com *.fbcdn.net *.instagram.com data: blob:;frame-src https://instagram.com https://connect.facebook.net *.instagram.com *.facebook.com *.fbsbx.com fbsbx.com data: *.ipification.com www.googleadservices.com *.doubleclick.net *.google.com *.google.co.uk;manifest-src *.facebook.com *.fbcdn.net *.instagram.com data: blob:;object-src *.facebook.com *.fbcdn.net *.instagram.com data: blob:;block-all-mixed-content;upgrade-insecure-requests;",
+        "x-frame-options": "DENY",
+        "x-vercel-id": null
+      }
+    },
+    {
+      "url": "https://www.linkedin.com/in/sahil-sameer-siddique/",
+      "scope": "external-link",
+      "checkedAt": "2026-12-27T07:31:24.109Z",
+      "status": 405,
+      "finalUrl": "https://www.linkedin.com/in/sahil-sameer-siddique/",
+      "elapsedMs": 309,
+      "headers": {
+        "content-type": null,
+        "cache-control": "no-cache, no-store, no-transform",
+        "x-robots-tag": null,
+        "strict-transport-security": "max-age=31536000",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "content-security-policy": "default-src 'none'; connect-src 'self' *.licdn.com *.linkedin.com cdn.linkedin.oribi.io dpm.demdex.net/id lnkd.demdex.net blob: accounts.google.com/gsi/ linkedin.sc.omtrdc.net/b/ss/ v.clarity.ms/collect *.microsoft.com *.adnxs.com *.tealiumiq.com login.microsoftonline.com bat.bing.com lnkd.tt.omtrdc.net/rest/v1/delivery www.google.com google.com adservice.google.com pagead2.googlesyndication.com td.doubleclick.net www.googletagmanager.com www.googleadservices.com ad.doubleclick.net googleads.g.doubleclick.net ade.googlesyndication.com *.fls.doubleclick.net; script-src 'report-sample' 'sha256-th47JTnh6tX15SUn/I+GGmsOSXpa7dh5Skner77gxlY=' 'sha256-SSoodjUD3LGm2FfFCVHGqEb8D4UM3OOigidT2UKDcYg=' 'sha256-cKTgdnmO6+hXd85a9wKg1effVfVzenUAtUCyOKY9bQE=' 'sha256-DwtT8+ZZKpxH9pqZNAmJ3GdbLAh5SsYaXR3omTXPCns=' 'sha256-sV9jZa797T0QWBzcU/CNd4tpBhTnh+TFdLnfjlitl28=' 'sha256-aa/Q8CRBDSqTQbCIyioPhZaz+G+dbPyu7BzsjInEmiU=' 'sha256-THuVhwbXPeTR0HszASqMOnIyxqEgvGyBwSPBKBF/iMc=' 'sha256-zTIusdVJJeXz9+iox2a+pdDglzbpRpFVRzEwvW4AONk=' 'sha256-iC8MPqNLw0FDnsBf4DlSkFLNTwhkI85aouiAEB819ic=' 'sha256-2EqrEvcPzl8c6/TSGVvaVMEe7lg700MAz/te4/3kTYY=' 'sha256-y5uW69VItKj51mcc7UD9qfptDVUqicZL+bItEpvVNDw=' 'sha256-DatsFGoJ8gFkzzxo47Ou76WZ+3QBPOQHtBu9p9b3DhA=' 'sha256-k95cyM8gFgPziZe5VQ2IvJvBUVyd5zFt2CokIUwqdHE=' 'sha256-PyCXNcEkzRWqbiNr087fizmiBBrq9O6GGD8eV3P09Ik=' 'sha256-RFqsjmAF1N5LnfpaHFvPqFlVkeIS/DtTAFor+JjJJVc=' 'sha256-2SQ55Erm3CPCb+k03EpNxU9bdV3XL9TnVTriDs7INZ4=' 'sha256-AVXhAdfnL1A+rSyu/SaAV21tasgVQVBzkdUtS/m7mgM=' 'sha256-S/KSPe186K/1B0JEjbIXcCdpB97krdzX05S+dHnQjUs=' 'sha256-9pXOIwF4N0gPltLd3AI69lkCjSC2H/Eb3sc5zdmUyYU=' 'sha256-jou6v/Nleyzoc+LXktAv1Fp8M807dVVxy7E/yzVljHc=' 'sha256-6E4e/3dSvj/8JZT2S2yR91mspqM6MyOpKl5lrhHsZa8=' 'sha256-JfJ82reKxtqugVbfRGw/O/1x1Lm1I09rHueXSwvbRws=' 'sha256-BbV1i75oYRtLtfDWs7tnA8QLF5EOO1dVHKL0prVd/fQ=' 'sha256-3woF8BZ54TeXM+czaH3aXoaJsVpiamuAKFsXDykAR/Q=' 'sha256-vIfNcKb8ixJg1cfJIoNNYjWcm0lezj1/XpUNFiZyVsU=' 'sha256-cLsHUHFgT/VGX04cZrJ9xgm4HbzTR7ptutkxK+7BlMk=' 'sha256-BwU8jMnQYUhjOpsDVABpfddV/DlP1ZYrFcTumYw7x54=' 'sha256-wz6ika9i3WU3bpUPdhYDZeO/NrDQniDyiscN0LWnyaY=' 'sha256-3RIGhhApBii1KY+aW1xk7kFyoQY8vSVE5DfT7E9SJUc=' static.licdn.com static-exp1.licdn.com static-exp2.licdn.com static-exp3.licdn.com platform.linkedin.com platform-akam.linkedin.com platform-ecst.linkedin.com platform-azur.linkedin.com snap.licdn.com www.google.com/recaptcha/enterprise.js www.gstatic.com/recaptcha/releases/ www.googletagmanager.com/gtag/js www.googletagmanager.com/gtag/destination googleads.g.doubleclick.net/pagead/viewthroughconversion/ merchantpool1.linkedin.com/mdt.js; img-src data: blob: * 'self' *.licdn.com android-webview-video-poster:; font-src data: * 'self' *.licdn.com; style-src 'self' 'unsafe-inline' static.licdn.com static-exp1.licdn.com static-exp2.licdn.com static-exp3.licdn.com; media-src 'self' *.licdn.com *.lynda.com; worker-src 'self' blob: static.licdn.com static-exp1.licdn.com static-exp2.licdn.com static-exp3.licdn.com; frame-src 'self' www.youtube.com/embed/ www.youtube-nocookie.com/embed/ lnkd.demdex.net smartlock.google.com accounts.google.com player.vimeo.com *.linkedin.com www.slideshare.net *.megaphone.fm *.omny.fm *.sounder.fm msit.powerbi.com app.powerbi.com linkedin.github.io *.licdn.com *.adnxs.com acdn.adnxs-simple.com radar.cedexis.com edge-auth.microsoft.com flo.uri.sh play.vidyard.com www.google.com/recaptcha/ aat-acr-web-prod.azurewebsites.net *.fls.doubleclick.net www.googletagmanager.com td.doubleclick.net googleads.g.doubleclick.net li.protechts.net *.xlgmedia.com *.px-cloud.net merchantpool1.linkedin.com; frame-ancestors 'self' *.www.linkedin.com:*; manifest-src 'self'; report-uri https://www.linkedin.com/security/csp?f=gg",
+        "x-frame-options": "sameorigin",
+        "x-vercel-id": null
+      }
+    }
+  ],
+  "ssr": {
+    "note": "HTML response inspection only. No-JavaScript browser runtime is a separate unrun test.",
+    "status": 200,
+    "requiredStrings": {
+      "SAHIL": true,
+      "Backend-Focused Full Stack Developer": true,
+      "PrepStack": true,
+      "InForge": true,
+      "VaultDrive": true,
+      "sahilsameer.dev18@gmail.com": true,
+      "/assets/sameer-resume.pdf": true
+    }
+  }
+}

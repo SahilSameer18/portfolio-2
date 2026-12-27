@@ -1,0 +1,203 @@
+{
+  "note": "Width overrides observed after AX stabilization. Requested and actual widths both recorded; occasional backend rounding means exact requested boundaries are not all established. Hidden overflow can mask clipping.",
+  "checks": [
+    {
+      "requestedWidth": 320,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 320,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 320
+    },
+    {
+      "requestedWidth": 360,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 360,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 360
+    },
+    {
+      "requestedWidth": 375,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 375,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 375
+    },
+    {
+      "requestedWidth": 390,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 390,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 390
+    },
+    {
+      "requestedWidth": 430,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 430,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 430
+    },
+    {
+      "requestedWidth": 480,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 480,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 480
+    },
+    {
+      "requestedWidth": 600,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 600,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": true,
+      "tabletQuery": true,
+      "width": 600
+    },
+    {
+      "requestedWidth": 601,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 602,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": false,
+      "tabletQuery": true,
+      "width": 602
+    },
+    {
+      "requestedWidth": 768,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 768,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": false,
+      "tabletQuery": true,
+      "width": 768
+    },
+    {
+      "requestedWidth": 899,
+      "deskQuery": false,
+      "dockFits": true,
+      "documentWidth": 899,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": false,
+      "tabletQuery": true,
+      "width": 899
+    },
+    {
+      "requestedWidth": 900,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 900,
+      "height": 900,
+      "heroResumeVisible": false,
+      "phoneQuery": false,
+      "tabletQuery": true,
+      "width": 900
+    },
+    {
+      "requestedWidth": 901,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 902,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 902
+    },
+    {
+      "requestedWidth": 1024,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 1024,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 1024
+    },
+    {
+      "requestedWidth": 1280,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 1280,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 1280
+    },
+    {
+      "requestedWidth": 1366,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 1366,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 1366
+    },
+    {
+      "requestedWidth": 1440,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 1440,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 1440
+    },
+    {
+      "requestedWidth": 1920,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 1920,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 1920
+    },
+    {
+      "requestedWidth": 2560,
+      "deskQuery": true,
+      "dockFits": true,
+      "documentWidth": 2560,
+      "height": 900,
+      "heroResumeVisible": true,
+      "phoneQuery": false,
+      "tabletQuery": false,
+      "width": 2560
+    }
+  ]
+}

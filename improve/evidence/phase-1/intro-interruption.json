@@ -1,0 +1,23 @@
+[
+  {
+    "input": "Escape",
+    "hash": "",
+    "introRemaining": true,
+    "scrollY": 0,
+    "skipRemaining": true
+  },
+  {
+    "input": "wheel",
+    "hash": "",
+    "introRemaining": false,
+    "scrollY": 0,
+    "skipRemaining": false
+  },
+  {
+    "input": "work-link",
+    "hash": "#work",
+    "introRemaining": false,
+    "scrollY": 930,
+    "skipRemaining": false
+  }
+]

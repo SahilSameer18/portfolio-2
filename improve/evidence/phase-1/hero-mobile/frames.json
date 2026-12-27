@@ -1,0 +1,110 @@
+{
+  "url": "http://127.0.0.1:3100/",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "capture": "Width/height override only; desktop pointer and OS. Sequential JPEG samples, not continuous video.",
+  "frames": [
+    {
+      "file": "hero-mobile/frame-000.jpg",
+      "startMs": 0,
+      "endMs": 234
+    },
+    {
+      "file": "hero-mobile/frame-001.jpg",
+      "startMs": 234,
+      "endMs": 304
+    },
+    {
+      "file": "hero-mobile/frame-002.jpg",
+      "startMs": 304,
+      "endMs": 407
+    },
+    {
+      "file": "hero-mobile/frame-003.jpg",
+      "startMs": 407,
+      "endMs": 531
+    },
+    {
+      "file": "hero-mobile/frame-004.jpg",
+      "startMs": 531,
+      "endMs": 677
+    },
+    {
+      "file": "hero-mobile/frame-005.jpg",
+      "startMs": 677,
+      "endMs": 819
+    },
+    {
+      "file": "hero-mobile/frame-006.jpg",
+      "startMs": 819,
+      "endMs": 966
+    },
+    {
+      "file": "hero-mobile/frame-007.jpg",
+      "startMs": 966,
+      "endMs": 1246
+    },
+    {
+      "file": "hero-mobile/frame-008.jpg",
+      "startMs": 1246,
+      "endMs": 1754
+    },
+    {
+      "file": "hero-mobile/frame-009.jpg",
+      "startMs": 1754,
+      "endMs": 1877
+    },
+    {
+      "file": "hero-mobile/frame-010.jpg",
+      "startMs": 1877,
+      "endMs": 2006
+    },
+    {
+      "file": "hero-mobile/frame-011.jpg",
+      "startMs": 2006,
+      "endMs": 2105
+    },
+    {
+      "file": "hero-mobile/frame-012.jpg",
+      "startMs": 2105,
+      "endMs": 2194
+    },
+    {
+      "file": "hero-mobile/frame-013.jpg",
+      "startMs": 2194,
+      "endMs": 2293
+    },
+    {
+      "file": "hero-mobile/frame-014.jpg",
+      "startMs": 2293,
+      "endMs": 2465
+    },
+    {
+      "file": "hero-mobile/frame-015.jpg",
+      "startMs": 2465,
+      "endMs": 2600
+    },
+    {
+      "file": "hero-mobile/frame-016.jpg",
+      "startMs": 2600,
+      "endMs": 2712
+    },
+    {
+      "file": "hero-mobile/frame-017.jpg",
+      "startMs": 2712,
+      "endMs": 2799
+    },
+    {
+      "file": "hero-mobile/frame-018.jpg",
+      "startMs": 2799,
+      "endMs": 2887
+    },
+    {
+      "file": "hero-mobile/frame-019.jpg",
+      "startMs": 2887,
+      "endMs": 3024
+    }
+  ]
+}

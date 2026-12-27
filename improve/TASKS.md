@@ -15,7 +15,7 @@ For each started task record owner, changed files, checks/results, evidence link
 
 | Phase | Outcome | Status |
 |---|---|---|
-| 1 | Baseline, verified findings, references, urgent-fix proposal | Not started |
+| 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
 | 2 | Content, evidence preparation, information architecture | Not started |
 | 3 | Visual concepts, layouts, motion storyboards | Not started |
 | 4 | Stable responsive implementation | Not started |
@@ -28,33 +28,33 @@ Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_
 
 ## Phase 1 execution
 
-Owner for unstarted tasks: unassigned. Read Phase 1 and Appendix A/C before execution. The IDs below organize work; they do not replace the original audit register.
+Owner for Phase 1 tasks: Codex (benchmark subtask: research agent). Owner for later unstarted work: unassigned. Read Phase 1 and Appendix A/C before execution. The IDs below organize work; they do not replace the original audit register.
 
 | Task | Work in plain language | Done when | Status | Result / evidence |
 |---|---|---|---|---|
-| P1-01 | Save our exact starting point | Current branch/SHA, installed versions, environment, routes, assets, configuration, and deployment identity or its unavailable status are recorded | Not started | Earlier source SHA is context in STATUS |
-| P1-02 | Open a reliable browser preview | Correct local or deployed version is identified; available capture tools and device limits are recorded | Not started | Prior preview timed out; retry needed |
-| P1-03 | Save the opening we want to protect | Desktop and mobile-layout recordings, normal/slow review, key frames, timings, and source references exist; emulation is labeled (A04) | Not started | Required before intro edits |
-| P1-04 | Save the current page layouts | Every chapter and navigation state has settled screenshots at representative phone/tablet/desktop and short-height sizes; actual conditions recorded | Not started | Full matrix remains a later QA gate |
-| P1-05 | Record code-quality checks | Actual package scripts run; lint/type/build outputs, environment, failures, and workarounds are saved (A56) | Not started | Earlier passes were not saved as baseline logs |
-| P1-06 | Check the main visitor actions | Anchors, Back/Forward, project/resume/contact links, copy success/failure, and current content checks have results; unrun paths are labeled (A22, A29, A66; E10-E11; T02-T07) | Not started | Endpoint reachability and full workflow tests are distinguished |
-| P1-07 | Check reading, keyboard, and small-screen access | Initial keyboard/focus, reduced-motion, no-JS, zoom, overflow, touch-target, and resource-failure checks are recorded with limits (A01, A06, A26-A38, A58, A67, A74) | Not started | No claim of full accessibility conformance |
-| P1-08 | Turn the plan's audit into a usable worklist | A01-A76 each has current evidence classification, priority, owner/status, planned phase, acceptance reference, and evidence/PR fields; D01-D06 and S01-S08 are tracked separately | Not started | Preserve stable IDs; old observations need rechecking |
-| P1-09 | Choose useful design principles from references | Focused benchmark matrix and original moodboard explain what applies; copied assets/layouts are excluded | Not started | Review relevant master-plan references |
-| P1-10 | Prepare the urgent-fix proposal and phase review | Confirmed visitor blockers have concrete proposed scope and checks; missing owner facts listed; baseline, capture, tracker, and reference outputs reviewed | Not started | A separate approved patch may follow; publication requires explicit instruction |
+| P1-01 | Save our exact starting point | Current branch/SHA, installed versions, environment, routes, assets, configuration, and deployment identity or its unavailable status are recorded | Verified | [Inventory](evidence/phase-1/inventory.json); source SHA 9f3ea0e; production deployment SHA unavailable and recorded |
+| P1-02 | Open a reliable browser preview | Correct local or deployed version is identified; available capture tools and device limits are recorded | Verified | Local production browser access works; [baseline](evidence/phase-1/BASELINE.md) |
+| P1-03 | Save the opening we want to protect | Desktop and mobile-layout recordings, normal/slow review, key frames, timings, and source references exist; emulation is labeled (A04) | Blocked | [Sampled references](evidence/phase-1/hero-reference.html) exist; continuous video and complete normal/slow review still required before intro edits |
+| P1-04 | Save the current page layouts | Every chapter and navigation state has settled screenshots at representative phone/tablet/desktop and short-height sizes; actual conditions recorded | Ready for review | 18 chapter captures at three widths, six home layouts, full scroll captures; [baseline](evidence/phase-1/BASELINE.md) |
+| P1-05 | Record code-quality checks | Actual package scripts run; lint/type/build outputs, environment, failures, and workarounds are saved (A56) | Verified | [Lint](evidence/phase-1/lint.log), [types](evidence/phase-1/type-check.log), [build](evidence/phase-1/build.log): exit 0 |
+| P1-06 | Check the main visitor actions | Anchors, Back/Forward, project/resume/contact links, copy success/failure, and current content checks have results; unrun paths are labeled (A22, A29, A66; E10-E11; T02-T07) | Ready for review | [Follow-up](evidence/phase-1/FOLLOWUP.md): denial, repeat timer, actual clipboard mismatch (inconclusive), 404 and resume/company checked; product auth remains later work |
+| P1-07 | Check reading, keyboard, and small-screen access | Initial keyboard/focus, reduced-motion, no-JS, zoom, overflow, touch-target, and resource-failure checks are recorded with limits (A01, A06, A26-A38, A58, A67, A74) | Blocked | [Follow-up](evidence/phase-1/FOLLOWUP.md): 27-step Tab loop exposes three hidden focus targets; real reduced-motion and effective zoom checks still needed |
+| P1-08 | Turn the plan's audit into a usable worklist | A01-A76 each has current evidence classification, priority, owner/status, planned phase, acceptance reference, and evidence/PR fields; D01-D06 and S01-S08 are tracked separately | Verified | [Audit tracker](AUDIT.md): A01-A76 plus D01-D06 and S01-S08, states and evidence classifications |
+| P1-09 | Choose useful design principles from references | Focused benchmark matrix and original moodboard explain what applies; copied assets/layouts are excluded | Ready for review | [Eight-source research](evidence/phase-1/benchmark-review.md), [original board](evidence/phase-1/moodboard.html); owner review pending |
+| P1-10 | Prepare the urgent-fix proposal and phase review | Confirmed visitor blockers have concrete proposed scope and checks; missing owner facts listed; baseline, capture, tracker, and reference outputs reviewed | Ready for review | [Findings, proposed urgent patch, and open checks](evidence/phase-1/BASELINE.md); no application fixes or release action |
 
 P1-01 and P1-05 can proceed independently of browser access. P1-03/P1-04/P1-06/P1-07 depend on the relevant browser/device capability. Source review for P1-08 can proceed while captures are pending, keeping risks distinct from reproduced failures. P1-10 follows the baseline findings and reference work.
 
 ## Phase 1 exit checklist
 
-- [ ] Baseline commit and environment recorded.
+- [x] Baseline commit and environment recorded.
 - [ ] Original desktop and mobile-layout hero reference captured and reviewable.
-- [ ] Page screenshots and core interaction results saved with test conditions.
-- [ ] Prior findings classified accurately; working behavior retained as regression checks.
-- [ ] Audit register mapped to phases with statuses and evidence locations.
-- [ ] Benchmark principles and original moodboard prepared.
-- [ ] Urgent patch scope and facts needing owner confirmation clearly recorded.
-- [ ] Remaining gaps explicitly documented; no missing required capture or test reported as passed.
+- [x] Page screenshots and core interaction results saved with test conditions.
+- [x] Prior findings classified accurately; working behavior retained as regression checks.
+- [x] Audit register mapped to phases with statuses and evidence locations.
+- [x] Benchmark principles and original moodboard prepared.
+- [x] Urgent patch scope and facts needing owner confirmation clearly recorded.
+- [x] Remaining gaps explicitly documented; no missing required capture or test reported as passed.
 - [ ] User receives an easy-worded phase review and the next concrete step.
 
 ## Task result format
@@ -72,3 +72,9 @@ Evidence links:
 Blockers / approval needed:
 Next action:
 ```
+
+## Phase 1 result record
+
+Source: 9f3ea0e, Windows/Node 24, local production build. Files: evidence/phase-1, AUDIT.md, three baseline helper scripts, and tracking updates. No application source or dependencies changed. See [baseline report](evidence/phase-1/BASELINE.md) for commands, conditions, results, limits and urgent-patch proposal. No issue/PR/commit/push/deploy action. Next: resolve continuous recording and remaining baseline test gaps; review urgent scope before fixes. Phase 1 remains In progress.
+
+Follow-up: user chose the local resume as company source (Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026-Present). Clipboard denial, repeated timer, full forward keyboard loop, immediate intro interruption and rendered 404 checks are saved in [FOLLOWUP.md](evidence/phase-1/FOLLOWUP.md). Original opening and app files are unchanged. Remaining Phase 1 inputs are continuous recordings, motion/zoom baseline checks on a suitable test surface, and urgent-patch review.

@@ -1,0 +1,491 @@
+{
+  "note": "Real Tab presses; immediate focus samples can include transient reveals. Includes full loop if skip link repeats.",
+  "steps": [
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#main",
+      "rect": {
+        "bottom": 48,
+        "left": 12,
+        "right": 158,
+        "top": 0
+      },
+      "tag": "A",
+      "text": "Skip to content",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#home",
+      "rect": {
+        "bottom": 164,
+        "left": 31,
+        "right": 57,
+        "top": 136
+      },
+      "tag": "A",
+      "text": "ss.",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#work",
+      "rect": {
+        "bottom": 242,
+        "left": 31,
+        "right": 57,
+        "top": 184
+      },
+      "tag": "A",
+      "text": "Work03",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#about",
+      "rect": {
+        "bottom": 310,
+        "left": 31,
+        "right": 57,
+        "top": 262
+      },
+      "tag": "A",
+      "text": "About",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#skills",
+      "rect": {
+        "bottom": 372,
+        "left": 31,
+        "right": 57,
+        "top": 330
+      },
+      "tag": "A",
+      "text": "Skills",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#education",
+      "rect": {
+        "bottom": 470,
+        "left": 31,
+        "right": 57,
+        "top": 392
+      },
+      "tag": "A",
+      "text": "Education",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#contact",
+      "rect": {
+        "bottom": 584,
+        "left": 31,
+        "right": 57,
+        "top": 490
+      },
+      "tag": "A",
+      "text": "Let's talk ↓",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#work",
+      "rect": {
+        "bottom": 390,
+        "left": 108,
+        "right": 211,
+        "top": 354
+      },
+      "tag": "A",
+      "text": "View work↘",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#contact",
+      "rect": {
+        "bottom": 147,
+        "left": 989,
+        "right": 1179,
+        "top": 103
+      },
+      "tag": "A",
+      "text": "OPEN TO OPPORTUNITIES",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "/assets/sameer-resume.pdf",
+      "rect": {
+        "bottom": 280,
+        "left": 989,
+        "right": 1112,
+        "top": 243
+      },
+      "tag": "A",
+      "text": "View résumé↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "/assets/sameer-resume.pdf",
+      "rect": {
+        "bottom": 393,
+        "left": 873,
+        "right": 1203,
+        "top": 344
+      },
+      "tag": "A",
+      "text": "View résumé↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "https://prepstack-ss.vercel.app/",
+      "rect": {
+        "bottom": 739,
+        "left": 108,
+        "right": 1203,
+        "top": 23
+      },
+      "tag": "A",
+      "text": "prepstack-ss.vercel.appLIVE DEMO ↗",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": true,
+      "href": "https://github.com/SahilSameer18/prepstack",
+      "rect": {
+        "bottom": 394,
+        "left": 745,
+        "right": 819,
+        "top": 350
+      },
+      "tag": "A",
+      "text": "GITHUB ↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": true,
+      "href": "https://inforge-s.vercel.app/",
+      "rect": {
+        "bottom": 720,
+        "left": 108,
+        "right": 638,
+        "top": 400
+      },
+      "tag": "A",
+      "text": "inforge-s.vercel.appLIVE DEMO ↗",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "https://vaultdrive-s.vercel.app/",
+      "rect": {
+        "bottom": 720,
+        "left": 674,
+        "right": 1203,
+        "top": 400
+      },
+      "tag": "A",
+      "text": "vaultdrive-s.vercel.appLIVE DEMO ↗",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": true,
+      "href": "https://github.com/SahilSameer18/vaultDrive",
+      "rect": {
+        "bottom": 395,
+        "left": 781,
+        "right": 855,
+        "top": 349
+      },
+      "tag": "A",
+      "text": "GITHUB ↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "mailto:sahilsameer.dev18@gmail.com",
+      "rect": {
+        "bottom": 508,
+        "left": 108,
+        "right": 1203,
+        "top": 449
+      },
+      "tag": "A",
+      "text": "Building a scalable platform? Let's talk ↗",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "/assets/sameer-resume.pdf",
+      "rect": {
+        "bottom": 390,
+        "left": 652,
+        "right": 785,
+        "top": 354
+      },
+      "tag": "A",
+      "text": "View full résumé↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "mailto:sahilsameer.dev18@gmail.com",
+      "rect": {
+        "bottom": 596,
+        "left": 108,
+        "right": 466,
+        "top": 533
+      },
+      "tag": "A",
+      "text": "sahilsameer.dev18@gmail.com",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": null,
+      "rect": {
+        "bottom": 589,
+        "left": 486,
+        "right": 583,
+        "top": 540
+      },
+      "tag": "BUTTON",
+      "text": "Copy email ↗",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "https://github.com/SahilSameer18",
+      "rect": {
+        "bottom": 588,
+        "left": 857,
+        "right": 918,
+        "top": 541
+      },
+      "tag": "A",
+      "text": "GitHub↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "https://www.linkedin.com/in/sahil-sameer-siddique/",
+      "rect": {
+        "bottom": 588,
+        "left": 942,
+        "right": 1010,
+        "top": 541
+      },
+      "tag": "A",
+      "text": "LinkedIn↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "https://www.instagram.com/sahilsameer18/",
+      "rect": {
+        "bottom": 588,
+        "left": 1034,
+        "right": 1113,
+        "top": 541
+      },
+      "tag": "A",
+      "text": "Instagram↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "/assets/sameer-resume.pdf",
+      "rect": {
+        "bottom": 588,
+        "left": 1137,
+        "right": 1203,
+        "top": 541
+      },
+      "tag": "A",
+      "text": "Résumé↗ (opens in new tab)",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#home",
+      "rect": {
+        "bottom": 711,
+        "left": 1102,
+        "right": 1203,
+        "top": 661
+      },
+      "tag": "A",
+      "text": "BACK TO TOP ↑",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": false,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": null,
+      "rect": {
+        "bottom": 720,
+        "left": 0,
+        "right": 1280,
+        "top": -7498
+      },
+      "tag": "BODY",
+      "text": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Person\",\"@id\":\"https://sahi",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "focusVisible": true,
+      "hash": "#home",
+      "hiddenByOpacity": false,
+      "href": "#main",
+      "rect": {
+        "bottom": 48,
+        "left": 12,
+        "right": 158,
+        "top": 0
+      },
+      "tag": "A",
+      "text": "Skip to content",
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    }
+  ]
+}

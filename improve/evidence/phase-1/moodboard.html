@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Atelier — original research moodboard</title>
+  <style>
+    :root { color-scheme: light; --paper:#eeeae1; --ink:#23231f; --night:#191a17; --terra:#9a4030; --copper:#a2654f; --rose:#d7a68f; --stone:#e3dfd5; --muted:#636057; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 Arial,sans-serif; }
+    main { max-width:1320px; margin:auto; padding:clamp(20px,5vw,72px); }
+    h1,h2,p { margin:0; }
+    h1 { max-width:12ch; margin:30px 0; font:500 clamp(48px,8vw,104px)/.98 Impact,'Arial Narrow',sans-serif; letter-spacing:-.035em; }
+    h2 { margin-bottom:24px; font:normal clamp(30px,4vw,48px)/1.1 Georgia,serif; }
+    p { max-width:66ch; }
+    .label { font:12px/1.6 'Courier New',monospace; letter-spacing:.12em; text-transform:uppercase; }
+    .notice { border-left:3px solid var(--terra); padding-left:16px; max-width:75ch; }
+    section { padding:48px 0; border-top:1px solid var(--copper); }
+    header { padding-bottom:56px; }
+    .swatches { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+    .swatch { height:104px; margin-bottom:12px; border:1px solid var(--muted); background:var(--tone); }
+    .name { font-weight:bold; }
+    .hex { color:var(--muted); font:14px/1.6 'Courier New',monospace; }
+    .split { display:grid; grid-template-columns:1fr 1.15fr; gap:clamp(24px,5vw,64px); }
+    .serif { font:normal clamp(27px,4vw,44px)/1.2 Georgia,serif; }
+    .note { margin-top:18px; color:var(--muted); }
+    .dark { background:var(--night); color:var(--paper); padding:clamp(24px,4vw,48px); }
+    .dark .label { color:var(--rose); }
+    .field { min-height:220px; border:1px solid var(--rose); display:grid; place-items:center; margin:28px 0; padding:24px; text-align:center; }
+    .field p { max-width:32ch; }
+    .rhythm { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); border:1px solid var(--ink); }
+    .chapter { min-height:150px; padding:18px 12px; display:flex; flex-direction:column; justify-content:space-between; }
+    .chapter:nth-child(even) { background:var(--night); color:var(--paper); }
+    .chapter b { font:normal 22px/1.2 Georgia,serif; overflow-wrap:anywhere; }
+    .rules { padding-left:1.2em; max-width:66ch; }
+    .rules li { margin-bottom:12px; }
+    a { color:var(--terra); text-underline-offset:4px; }
+    a:focus-visible { outline:3px solid var(--ink); outline-offset:5px; }
+    footer { border-top:1px solid var(--copper); padding-top:24px; font-size:14px; }
+    @media(max-width:700px) { .split { grid-template-columns:1fr; } .swatches { grid-template-columns:repeat(2,minmax(0,1fr)); } .rhythm { grid-template-columns:repeat(2,minmax(0,1fr)); } .chapter { min-height:120px; } section { padding:32px 0; } }
+    @media print { main { padding:20px; } section { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="label">Phase 1 / original material study / 27 December 2026</p>
+      <h1>The engineering atelier.</h1>
+      <p class="notice">Research moodboard for discussion. This is a palette and hierarchy study, not an approved homepage design. Sahil's existing portrait/name opening remains protected and is deliberately outside this board.</p>
+    </header>
+    <section aria-labelledby="palette">
+      <h2 id="palette">Warm material. Precise detail.</h2>
+      <div class="swatches">
+        <div><div class="swatch" style="--tone:#eeeae1"></div><p class="name">Paper</p><p class="hex">#EEEAE1</p></div>
+        <div><div class="swatch" style="--tone:#23231f"></div><p class="name">Ink</p><p class="hex">#23231F</p></div>
+        <div><div class="swatch" style="--tone:#191a17"></div><p class="name">Night</p><p class="hex">#191A17</p></div>
+        <div><div class="swatch" style="--tone:#9a4030"></div><p class="name">Terracotta</p><p class="hex">#9A4030</p></div>
+        <div><div class="swatch" style="--tone:#a2654f"></div><p class="name">Soft copper</p><p class="hex">#A2654F · decorative rule</p></div>
+        <div><div class="swatch" style="--tone:#d7a68f"></div><p class="name">Rose copper</p><p class="hex">#D7A68F · dark accent</p></div>
+        <div><div class="swatch" style="--tone:#e3dfd5"></div><p class="name">Warm stone</p><p class="hex">#E3DFD5</p></div>
+        <div><div class="swatch" style="--tone:#636057"></div><p class="name">Muted ink</p><p class="hex">#636057</p></div>
+      </div>
+    </section>
+    <section class="split" aria-labelledby="type">
+      <div><p class="label">Typography specimen / system fallbacks</p><h2 id="type">Explain the decision.</h2><p class="serif">Give the work room to speak.</p><p class="note">Display creates emphasis. Serif adds a measured change of voice. Plain explanatory copy carries the technical detail. Final fonts and the protected hero require separate review.</p></div>
+      <div class="dark"><p class="label">Original composition exercise / product evidence</p><div class="field"><p>Reserved for an approved, authentic product screenshot.<br>No interface is invented here.</p></div><p>Problem → responsibility → decision → evidence.</p><p>Use a concise caption to connect what a visitor sees with what the engineer actually did.</p></div>
+    </section>
+    <section aria-labelledby="rhythm">
+      <h2 id="rhythm">Six chapters. A measured rhythm.</h2>
+      <div class="rhythm">
+        <div class="chapter"><span class="label">01 / light</span><b>Arrival</b></div>
+        <div class="chapter"><span class="label">02 / dark</span><b>Creation</b></div>
+        <div class="chapter"><span class="label">03 / light</span><b>Impact</b></div>
+        <div class="chapter"><span class="label">04 / dark</span><b>Intelligence</b></div>
+        <div class="chapter"><span class="label">05 / light</span><b>Person</b></div>
+        <div class="chapter"><span class="label">06 / dark</span><b>Invitation</b></div>
+      </div>
+      <p class="note">This strip describes the plan's sequence. It does not specify chapter heights, viewport pins, navigation, or page layout.</p>
+    </section>
+    <section aria-labelledby="motion">
+      <h2 id="motion">Compose the still frame first.</h2>
+      <ul class="rules">
+        <li>Keep the current portrait/name signature; compare future work with captured reference frames.</li>
+        <li>Use one purposeful emphasis per scene. A copper rule can mark progression without becoming a spectacle.</li>
+        <li>Keep hit areas stationary and reading order clear. Links and content work before motion starts.</li>
+        <li>Give motion-off visitors the same complete information and actions.</li>
+      </ul>
+    </section>
+    <footer><p>Original HTML/CSS study. No external assets, scripts, fonts, or network requests. See the <a href="benchmark-review.md">source review and limitations</a>. Visual review of this board remains pending.</p></footer>
+  </main>
+</body>
+</html>

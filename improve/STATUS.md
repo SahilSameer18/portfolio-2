@@ -2,32 +2,40 @@
 
 ## Current position
 
-- **Stage:** Tracking setup; Phase 1 implementation has not begun.
-- **Branch last checked:** `redesign`, with a clean working tree before these documentation changes.
-- **Application baseline previously checked:** `2974cbe068a13c99d3f120326002bd275bce0b8d`. Recheck and record the current SHA when capturing the baseline.
-- **Current scope:** Maintain project instructions, tasks, status, and decisions. No application redesign or urgent patch is being implemented in this task.
-- **Live site:** No deployment action taken in this session.
+- **Stage:** Phase 1 in progress; initial baseline and urgent-patch proposal ready for review. Phase 1 is not complete.
+- **Branch:** `redesign`.
+- **Baseline commit:** `9f3ea0ecf5a59e031362d368dc91de82ac79aedc`. Application code matches `2974cbe`; newer commits contain documentation.
+- **Current authorization:** User requested Phase 1 execution, end-to-end checks, maintained records and easy-worded updates; then asked for faster execution.
+- **Changes:** Baseline evidence, audit tracker, local helper scripts and tracking records. Application source, dependencies, protected opening and live deployment remain unchanged.
 
-## Known context
+## Results and evidence
 
-- The source and complete V4 master plan have been reviewed in this conversation.
-- ESLint, TypeScript, and production build passed earlier in this conversation. The build needed network access for Google Fonts. Raw output has not been saved as Phase 1 evidence.
-- The previous browser preview attempt timed out. No baseline screenshots, hero recordings, physical-device checks, or complete runtime audit have been captured here.
-- Potential issues identified from source include hidden hero resume access on smaller screens, intro pre-hiding/Lenis stopping, and global ScrollTrigger cleanup. These still need the appropriate baseline verification.
-- Current employment details, availability, resume version, and public-safe employer contributions need owner confirmation before publishing changes. This does not block read-only baseline work.
+Read the [baseline report](evidence/phase-1/BASELINE.md) for tested/untested checks, conditions, reproducible tools and urgent-patch proposal.
 
-## Next action
+- Lint, TypeScript and production build passed; logs saved.
+- Browser works. Saved six home layouts, 18 chapter navigations/captures across three widths, full desktop/phone-sized pages, boundary measurements and opening frame samples.
+- Native section links, sampled Back/Forward, Back to top, direct Work entry and skip-to-main passed the listed checks. Follow-up denial behavior passed; repeated copy feedback resets too early; actual clipboard content remains inconclusive via the browser tool.
+- Confirmed hidden hero resume link at phone/tablet widths and a blank initial opening sample. Further motion concerns remain source risks until reproduced.
+- 25 HTTP checks saved: expected local 404, LinkedIn HEAD 405 inconclusive, other checked endpoints 200. Authenticated product workflows untested.
+- Script-blocked/image-failure fixtures retained core text/native links; these are explicitly limited tests.
+- [Audit register](AUDIT.md) covers 76 original IDs plus separate D/S tasks. [Research](evidence/phase-1/benchmark-review.md) and [original board](evidence/phase-1/moodboard.html) prepared.
 
-When the user asks to begin Phase 1, start **P1-01** in [TASKS.md](TASKS.md): record the actual branch, SHA, dependency versions, environment, routes, and assets. Then establish browser access for P1-02/P1-03 before changing the protected opening.
+## Next concrete action
 
-## Outstanding constraints
+Resolve P1-03 continuous desktop/mobile recording and P1-07 reduced-motion/effective-zoom baseline checks before claiming Phase 1 complete. Review the urgent-patch scope. Company source is resolved from the resume by explicit owner instruction. Current availability remains a content question for later copy.
 
-- **Capture access:** Browser access needs a fresh attempt; the prior timeout is not proof it is still unavailable. Desktop/mobile reference recordings are required before editing the opening.
-- **Real devices:** Android/iOS and manual screen-reader checks have not been arranged or performed. Record actual availability rather than assuming access.
-- **Approvals:** Preserve the opening's creative identity. Commits, pushes, merges, and deployment require explicit user instruction.
+## Open constraints
+
+- Opening reference is timed JPEG samples with normal/quarter-speed controls, not continuous video. Exact choreography and full motion review remain open.
+- Physical iOS/Android, Safari/Firefox/Edge, screen reader, axe, reduced-motion runtime change, effective zoom/reflow and measured performance audit were not completed. A full forward keyboard cycle and three opening-interruption inputs were tested; complete matrix remains later QA.
+- Exact requested widths 601/901 rounded to 602/902 in the browser; saved measurements show this limit.
+- Deployment SHA/ID and current job-search availability remain unverified. Owner selected the resume company facts: Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026-Present. Private employer publication permissions are not inferred.
+- No fixes are published. Commits, pushes, merges and deployments require explicit user instruction.
 
 ## Latest handoff
 
-Tracking documents created at the user's request. The original master plan and application source remain unchanged. See D001-D004 in [DECISIONS.md](DECISIONS.md). No Phase 1 completion claim is made.
+Phase 1 artifacts prepared and records updated. [TASKS.md](TASKS.md) owns task states; [DECISIONS.md](DECISIONS.md) records D005-D010. Application source and dependencies are unchanged. Keep open checks visible and preserve the opening.
 
-Setup validation: all local Markdown links in the five working documents resolve; `git diff --check` passed for the tracked change; Git's ignore check confirms the root AGENTS.md exception. Changes consist of five new Markdown files and the .gitignore exception. Application checks were not repeated for this documentation-only setup. Nothing was committed or pushed.
+Latest policy update: root AGENTS.md and the workspace guide now require end-of-work documentation updates and a 1-2 line commit suggestion after each completed phase or meaningful upgrade. Documentation-only diff checks passed. No commit was made; Phase 1 status is unchanged.
+
+Follow-up handoff: [FOLLOWUP.md](evidence/phase-1/FOLLOWUP.md) records clipboard denial/repeat tests, forward keyboard cycle, opening input, rendered 404, unavailable zoom, and resume/GitHub review. Lint and documentation diff checks passed. One scoped add/commit command block is required in the final reply. No commit or application change was made.

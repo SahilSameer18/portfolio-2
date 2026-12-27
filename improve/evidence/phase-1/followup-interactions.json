@@ -1,0 +1,33 @@
+[
+  {
+    "test": "Clipboard denied by Permissions-Policy",
+    "status": "Could not copy. Please copy it manually."
+  },
+  {
+    "test": "Clipboard success and actual copied value",
+    "status": "Email address copied.",
+    "matchesExpected": false
+  },
+  {
+    "test": "Repeat copy at +1.8s; inspect at +3.3s (second feedback should remain until ~+4.8s)",
+    "button": "Copy email ↗",
+    "status": 0
+  },
+  {
+    "test": "Rendered 404",
+    "heading": "404",
+    "homeLink": "/"
+  },
+  {
+    "test": "Native browser zoom shortcut attempt",
+    "before": {
+      "dpr": 1.25,
+      "width": 1280
+    },
+    "after": {
+      "dpr": 1.25,
+      "width": 1280
+    },
+    "note": "No effective zoom if actual viewport/DPR unchanged; full 200% reflow remains untested."
+  }
+]

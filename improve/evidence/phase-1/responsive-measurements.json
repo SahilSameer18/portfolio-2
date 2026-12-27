@@ -1,0 +1,548 @@
+[
+  {
+    "dock": {
+      "bottom": 830.0000267028809,
+      "height": 39.60000228881836,
+      "top": 790.4000244140625
+    },
+    "documentHeight": 10768,
+    "heroResumeVisible": false,
+    "images": [
+      {
+        "alt": "Sahil Sameer Siddique portrait",
+        "complete": true,
+        "naturalWidth": 351,
+        "renderedWidth": 289,
+        "sizes": "(max-width: 900px) 90vw, 40vw"
+      },
+      {
+        "alt": "PrepStack homepage in dark mode with its study planner and placement timeline",
+        "complete": true,
+        "naturalWidth": 351,
+        "renderedWidth": 299,
+        "sizes": "(max-width: 900px) 90vw, 55vw"
+      },
+      {
+        "alt": "InForge landing page: The AI proposes. The Safety Engine disposes.",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 299,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 299,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "Sahil SAMEER — Backend-Focused Full Stack Developer",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 292,
+        "sizes": "(max-width: 900px) 90vw, 45vw"
+      }
+    ],
+    "navTargets": [
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "ss.",
+        "width": 17
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "Work03",
+        "width": 38
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "About",
+        "width": 32
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "Skills",
+        "width": 26
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "Education",
+        "width": 52
+      },
+      {
+        "before": "\"\"",
+        "height": 19,
+        "text": "Let's talk ↓",
+        "width": 58
+      }
+    ],
+    "overflow": false,
+    "scrollY": 0,
+    "url": "http://127.0.0.1:3100/",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "dock": {
+      "bottom": 1010.0000267028807,
+      "height": 45.60000228881836,
+      "top": 964.4000244140624
+    },
+    "documentHeight": 8426,
+    "heroResumeVisible": false,
+    "images": [
+      {
+        "alt": "Sahil Sameer Siddique portrait",
+        "complete": true,
+        "naturalWidth": 691,
+        "renderedWidth": 369,
+        "sizes": "(max-width: 900px) 90vw, 40vw"
+      },
+      {
+        "alt": "PrepStack homepage in dark mode with its study planner and placement timeline",
+        "complete": true,
+        "naturalWidth": 691,
+        "renderedWidth": 565,
+        "sizes": "(max-width: 900px) 90vw, 55vw"
+      },
+      {
+        "alt": "InForge landing page: The AI proposes. The Safety Engine disposes.",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 272,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 272,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "Sahil SAMEER — Backend-Focused Full Stack Developer",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 252,
+        "sizes": "(max-width: 900px) 90vw, 45vw"
+      }
+    ],
+    "navTargets": [
+      {
+        "before": "\"\"",
+        "height": 24,
+        "text": "ss.",
+        "width": 19
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "Work03",
+        "width": 54
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "About",
+        "width": 47
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "Skills",
+        "width": 42
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "Education",
+        "width": 75
+      },
+      {
+        "before": "\"\"",
+        "height": 20,
+        "text": "Let's talk ↓",
+        "width": 85
+      }
+    ],
+    "overflow": false,
+    "scrollY": 0,
+    "url": "http://127.0.0.1:3100/",
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    }
+  },
+  {
+    "dock": {
+      "bottom": 695.2125244140625,
+      "height": 490.4250183105469,
+      "top": 204.7875061035156
+    },
+    "documentHeight": 8320,
+    "heroResumeVisible": true,
+    "images": [
+      {
+        "alt": "Sahil Sameer Siddique portrait",
+        "complete": true,
+        "naturalWidth": 575,
+        "renderedWidth": 510,
+        "sizes": "(max-width: 900px) 90vw, 40vw"
+      },
+      {
+        "alt": "PrepStack homepage in dark mode with its study planner and placement timeline",
+        "complete": true,
+        "naturalWidth": 792,
+        "renderedWidth": 1043,
+        "sizes": "(max-width: 900px) 90vw, 55vw"
+      },
+      {
+        "alt": "InForge landing page: The AI proposes. The Safety Engine disposes.",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 517,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 517,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "Sahil SAMEER — Backend-Focused Full Stack Developer",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 452,
+        "sizes": "(max-width: 900px) 90vw, 45vw"
+      }
+    ],
+    "navTargets": [
+      {
+        "before": "none",
+        "height": 28,
+        "text": "ss.",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 59,
+        "text": "Work03",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 48,
+        "text": "About",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 42,
+        "text": "Skills",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 77,
+        "text": "Education",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 95,
+        "text": "Let's talk ↓",
+        "width": 26
+      }
+    ],
+    "overflow": false,
+    "scrollY": 0,
+    "url": "http://127.0.0.1:3100/",
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    }
+  },
+  {
+    "dock": {
+      "bottom": 545.2125205993652,
+      "height": 490.4250183105469,
+      "top": 54.78750228881836
+    },
+    "documentHeight": 8261,
+    "heroResumeVisible": true,
+    "images": [
+      {
+        "alt": "Sahil Sameer Siddique portrait",
+        "complete": true,
+        "naturalWidth": 546,
+        "renderedWidth": 482,
+        "sizes": "(max-width: 900px) 90vw, 40vw"
+      },
+      {
+        "alt": "PrepStack homepage in dark mode with its study planner and placement timeline",
+        "complete": true,
+        "naturalWidth": 751,
+        "renderedWidth": 985,
+        "sizes": "(max-width: 900px) 90vw, 55vw"
+      },
+      {
+        "alt": "InForge landing page: The AI proposes. The Safety Engine disposes.",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 487,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 487,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "Sahil SAMEER — Backend-Focused Full Stack Developer",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 426,
+        "sizes": "(max-width: 900px) 90vw, 45vw"
+      }
+    ],
+    "navTargets": [
+      {
+        "before": "none",
+        "height": 28,
+        "text": "ss.",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 59,
+        "text": "Work03",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 48,
+        "text": "About",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 42,
+        "text": "Skills",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 77,
+        "text": "Education",
+        "width": 26
+      },
+      {
+        "before": "none",
+        "height": 95,
+        "text": "Let's talk ↓",
+        "width": 26
+      }
+    ],
+    "overflow": false,
+    "scrollY": 0,
+    "url": "http://127.0.0.1:3100/",
+    "viewport": {
+      "height": 600,
+      "width": 1366
+    }
+  },
+  {
+    "dock": {
+      "bottom": 554.0000267028809,
+      "height": 39.60000228881836,
+      "top": 514.4000244140625
+    },
+    "documentHeight": 11584,
+    "heroResumeVisible": false,
+    "images": [
+      {
+        "alt": "Sahil Sameer Siddique portrait",
+        "complete": true,
+        "naturalWidth": 287,
+        "renderedWidth": 237,
+        "sizes": "(max-width: 900px) 90vw, 40vw"
+      },
+      {
+        "alt": "PrepStack homepage in dark mode with its study planner and placement timeline",
+        "complete": true,
+        "naturalWidth": 288,
+        "renderedWidth": 245,
+        "sizes": "(max-width: 900px) 90vw, 55vw"
+      },
+      {
+        "alt": "InForge landing page: The AI proposes. The Safety Engine disposes.",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 245,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 245,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "Sahil SAMEER — Backend-Focused Full Stack Developer",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 236,
+        "sizes": "(max-width: 900px) 90vw, 45vw"
+      }
+    ],
+    "navTargets": [
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "ss.",
+        "width": 17
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "Work03",
+        "width": 38
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "About",
+        "width": 32
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "Skills",
+        "width": 26
+      },
+      {
+        "before": "\"\"",
+        "height": 21,
+        "text": "Education",
+        "width": 52
+      },
+      {
+        "before": "\"\"",
+        "height": 19,
+        "text": "Let's talk ↓",
+        "width": 58
+      }
+    ],
+    "overflow": false,
+    "scrollY": 0,
+    "url": "http://127.0.0.1:3100/",
+    "viewport": {
+      "height": 568,
+      "width": 320
+    }
+  },
+  {
+    "dock": {
+      "bottom": 706.0000267028809,
+      "height": 45.60000228881836,
+      "top": 660.4000244140625
+    },
+    "documentHeight": 8746,
+    "heroResumeVisible": false,
+    "images": [
+      {
+        "alt": "Sahil Sameer Siddique portrait",
+        "complete": true,
+        "naturalWidth": 809,
+        "renderedWidth": 395,
+        "sizes": "(max-width: 900px) 90vw, 40vw"
+      },
+      {
+        "alt": "PrepStack homepage in dark mode with its study planner and placement timeline",
+        "complete": true,
+        "naturalWidth": 809,
+        "renderedWidth": 617,
+        "sizes": "(max-width: 900px) 90vw, 55vw"
+      },
+      {
+        "alt": "InForge landing page: The AI proposes. The Safety Engine disposes.",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 299,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 299,
+        "sizes": "(max-width: 600px) 90vw, (max-width: 900px) 42vw, 36vw"
+      },
+      {
+        "alt": "Sahil SAMEER — Backend-Focused Full Stack Developer",
+        "complete": false,
+        "naturalWidth": 0,
+        "renderedWidth": 277,
+        "sizes": "(max-width: 900px) 90vw, 45vw"
+      }
+    ],
+    "navTargets": [
+      {
+        "before": "\"\"",
+        "height": 24,
+        "text": "ss.",
+        "width": 19
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "Work03",
+        "width": 54
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "About",
+        "width": 47
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "Skills",
+        "width": 42
+      },
+      {
+        "before": "\"\"",
+        "height": 22,
+        "text": "Education",
+        "width": 75
+      },
+      {
+        "before": "\"\"",
+        "height": 20,
+        "text": "Let's talk ↓",
+        "width": 85
+      }
+    ],
+    "overflow": false,
+    "scrollY": 0,
+    "url": "http://127.0.0.1:3100/",
+    "viewport": {
+      "height": 720,
+      "width": 900
+    }
+  }
+]

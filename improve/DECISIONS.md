@@ -28,8 +28,56 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 
 ## D004 - Set up tracking before starting Phase 1
 
-- **Status:** Current scope.
+- **Status:** Completed scope; superseded for current work by D005.
 - **Source:** User asked to plan Phase 1, then requested tracking files. Earlier, the user clarified that asking whether to start was only a question.
 - **Decision:** This task creates the working records; it does not begin application implementation, install packages, or mark Phase 1 complete.
 - **Why:** Keep actions aligned with the user's request and make the next work easy to follow.
 - **Consequence:** STATUS names P1-01 as the next action when Phase 1 execution is requested. Documentation changes are left uncommitted for review.
+
+## D005 - Begin Phase 1 baseline execution
+
+- **Status:** Accepted; work in progress.
+- **Source:** User explicitly requested Phase 1, tracking updates and easy explanations, then requested end-to-end checks and faster execution.
+- **Decision:** Record the current version, baseline checks, browser evidence, audit tracker, benchmark notes and concrete urgent-patch proposal. Continue to distinguish tested behavior from open checks.
+- **Why:** Establish reliable references before redesign changes and preserve working behavior.
+- **Consequence:** Baseline source is 9f3ea0e; app code matches 2974cbe. P1 results are linked from TASKS and the baseline report. No commit, push, merge or deployment authorization is implied.
+
+## D006 - Keep capture limitations explicit
+
+- **Status:** Current constraint; continuous reference remains outstanding.
+- **Source:** Browser capture API supplied sequential JPEGs; no continuous video capture was available through the used browser surface.
+- **Decision:** Preserve timestamped desktop/phone-sized frames and a normal/quarter-speed viewer as partial reference. Keep the continuous-recording requirement open before intro edits.
+- **Why:** Sparse samples do not establish exact choreography or smoothness.
+- **Consequence:** P1-03 remains Blocked; the opening is unchanged. Width overrides are labeled as desktop-browser layouts, not physical-device evidence.
+
+## D007 - Use local baseline tools without new dependencies
+
+- **Status:** Implemented for baseline checks.
+- **Source:** Phase 1 requires reproducible baseline and failure checks; available browser surface did not expose JavaScript disabling.
+- **Decision:** Use existing Node/Python for inventory, HTTP checks, local script-blocked/image-failure previews, and artifact viewing. Keep tools under improve, outside the application.
+- **Why:** Collect useful repeatable evidence without adding runtime packages or changing the site.
+- **Consequence:** CSP script blocking is labeled as a fixture rather than a complete JS-disabled browser test. Public HTTP checks required network approval after sandbox EACCES; the authorized retry succeeded. No authenticated project flows or private employer systems were accessed.
+
+## D008 - Close work with updated records and commit suggestions
+
+- **Status:** Accepted; ongoing working rule.
+- **Source:** User requested documentation updates at the end of work and a production-style commit message of 1-2 lines after each phase or meaningful upgrade.
+- **Decision:** Update affected records before the final reply; provide a concise Conventional Commit suggestion at phase completion or a meaningful upgrade.
+- **Why:** Preserve context and make each completed change easy to review and commit.
+- **Consequence:** Commit messages describe actual completed scope. Phase 1 remains open, so its baseline message must not claim phase completion. Providing a message does not grant permission to commit or push.
+
+## D009 - Supply one complete commit command block
+
+- **Status:** Accepted; clarifies D008.
+- **Source:** User asked why two commit messages were supplied and requested full git add/commit commands.
+- **Decision:** Give one scoped git add command and one git commit -m command with a single Conventional Commit subject. Never present two subjects as one message.
+- **Why:** Make the handoff directly usable and avoid ambiguity.
+- **Consequence:** Commands remain suggestions unless the user explicitly asks the agent to execute them. The baseline subject does not claim Phase 1 completion.
+
+## D010 - Use the resume for company information
+
+- **Status:** Accepted; content source selected, no app edits yet.
+- **Source:** User said to check resume/GitHub, then explicitly said to follow the resume for the company part.
+- **Decision:** Use Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026-Present, and the public resume contribution scope for later experience copy. This replaces the master plan's Mobiyantra employer assumption.
+- **Why:** The local resume is the owner's chosen source and resolves the employer mismatch.
+- **Consequence:** Do not reuse a Mobiyantra-specific route, logo or company narrative without revisiting the content design. Resume statements remain owner claims; no independent employer verification is implied. Private source/screens/records remain excluded. Current job-search availability is still unconfirmed.

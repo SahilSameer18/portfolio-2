@@ -1,0 +1,33 @@
+[
+  {
+    "test": "Back from contact",
+    "url": "http://127.0.0.1:3100/#education",
+    "active": "#education"
+  },
+  {
+    "test": "Forward to contact",
+    "url": "http://127.0.0.1:3100/#contact",
+    "active": "#contact"
+  },
+  {
+    "test": "Copy feedback",
+    "status": "Email address copied."
+  },
+  {
+    "test": "Back to top",
+    "url": "http://127.0.0.1:3100/#home",
+    "state": {
+      "active": "#home",
+      "scrollY": 0
+    }
+  },
+  {
+    "test": "Direct work anchor",
+    "state": {
+      "active": "#work",
+      "hash": "#work",
+      "intro": false,
+      "scrollY": 1242.4000244140625
+    }
+  }
+]

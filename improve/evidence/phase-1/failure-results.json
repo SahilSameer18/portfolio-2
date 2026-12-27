@@ -1,0 +1,28 @@
+[
+  {
+    "copyButtonPresent": true,
+    "emailLink": "mailto:sahilsameer.dev18@gmail.com",
+    "h1": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+    "heroOpacity": "1",
+    "introClass": false,
+    "mode": "Scripts blocked by local CSP fixture; not actual browser JS-off setting",
+    "url": "http://127.0.0.1:3102/"
+  },
+  {
+    "emailVisible": true,
+    "hash": "#contact",
+    "mode": "Scripts blocked native contact anchor",
+    "scrollY": 9924
+  },
+  {
+    "heroImage": {
+      "alt": "Sahil Sameer Siddique portrait",
+      "complete": true,
+      "naturalWidth": 0
+    },
+    "heroText": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+    "mode": "Images intentionally return 503",
+    "url": "http://127.0.0.1:3103/#home",
+    "workLink": "#work"
+  }
+]

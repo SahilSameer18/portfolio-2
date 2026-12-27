@@ -1,0 +1,17 @@
+{
+  "discardedAttempt": "A same-document hash navigation retained prior focus; that attempt did not establish initial Tab order and was retested after reload.",
+  "checks": [
+    {
+      "href": "#main",
+      "outline": "solid",
+      "tag": "A",
+      "test": "Tab after fresh reload with body as keyboard starting point",
+      "text": "Skip to content"
+    },
+    {
+      "focusedId": "main",
+      "hash": "#main",
+      "test": "Activate focused skip link"
+    }
+  ]
+}

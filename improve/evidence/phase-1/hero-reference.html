@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Original opening — sampled reference</title>
+<style>
+  body{margin:0;padding:24px;background:#eeeae1;color:#23231f;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto}h1{font:400 36px Georgia,serif}button,select,input{font:inherit;min-height:44px}button,select{padding:8px 14px}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:24px 0}img{display:block;max-width:100%;max-height:75vh;margin:auto;border:1px solid #636057}input{width:100%}:focus-visible{outline:3px solid #9a4030;outline-offset:3px}.note{max-width:80ch}output{font-variant-numeric:tabular-nums}
+</style>
+<main>
+<h1>The original opening</h1>
+<p class="note">Desktop and phone-sized browser captures from the unchanged local production build. These are timestamped JPEG samples, <strong>not continuous video</strong>. Desktop sampling is sparse; this reference cannot establish frame rate or exact choreography. Phone size is a viewport override, not a physical phone.</p>
+<nav aria-label="Reference playback">
+  <label>Layout <select id="layout"><option value="desktop">Desktop · 1440 × 900</option><option value="mobile">Phone size · 390 × 844</option></select></label>
+  <button id="play" type="button">Play samples</button>
+  <label>Speed <select id="speed"><option value="1">Normal sample timing</option><option value="0.25">¼ speed</option></select></label>
+  <output id="position" aria-live="off"></output>
+</nav>
+<label for="frame">Choose a captured frame</label><input id="frame" type="range" value="0" min="0" max="0">
+<img id="image" alt="Captured frame of the original portfolio opening">
+<p id="status" role="status">Loading reference samples…</p>
+<p>Source commit: <code>9f3ea0ecf5a59e031362d368dc91de82ac79aedc</code>. See <a href="BASELINE.md">baseline report</a> and the frame manifests for capture limits. No animation or app code was changed for these captures.</p>
+</main>
+<script>
+const layout=document.querySelector('#layout'),play=document.querySelector('#play'),speed=document.querySelector('#speed'),slider=document.querySelector('#frame'),image=document.querySelector('#image'),position=document.querySelector('#position'),status=document.querySelector('#status');
+let frames=[],timer;
+function stop(){clearTimeout(timer);timer=undefined;play.textContent='Play samples'}
+function show(index){slider.value=index;image.src=frames[index].file;position.textContent=`Frame ${index+1}/${frames.length} · sample request ${frames[index].startMs}–${frames[index].endMs} ms`}
+async function load(){stop();try{const response=await fetch(`hero-${layout.value}/frames.json`);if(!response.ok)throw new Error('Missing manifest');frames=(await response.json()).frames;slider.max=frames.length-1;await Promise.all(frames.map(frame=>{const preload=new Image();preload.src=frame.file;return preload.decode().catch(()=>{})}));show(0);status.textContent='Samples ready. Playback starts only when requested.'}catch{status.textContent='Could not load frames. Serve this folder locally; see BASELINE.md.'}}
+function advance(){const current=Number(slider.value);if(current>=frames.length-1){stop();return}const delay=Math.max(20,frames[current+1].startMs-frames[current].startMs)/Number(speed.value);timer=setTimeout(()=>{show(current+1);advance()},delay)}
+play.addEventListener('click',()=>{if(timer){stop();return}if(!frames.length)return;if(Number(slider.value)===frames.length-1)show(0);play.textContent='Pause samples';advance()});
+layout.addEventListener('change',load);slider.addEventListener('input',()=>{stop();show(Number(slider.value))});speed.addEventListener('change',stop);window.addEventListener('pagehide',stop);load();
+</script>
+</html>

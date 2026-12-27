@@ -1,0 +1,185 @@
+[
+  {
+    "active": "#home",
+    "hash": "#home",
+    "scrollY": 0,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#work",
+    "hash": "#work",
+    "scrollY": 982,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#about",
+    "hash": "#about",
+    "scrollY": 4040,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#skills",
+    "hash": "#skills",
+    "scrollY": 5046,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "visibleUnrevealed": [
+      "strength",
+      "skill-row"
+    ]
+  },
+  {
+    "active": "#education",
+    "hash": "#education",
+    "scrollY": 6594,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#contact",
+    "hash": "#contact",
+    "scrollY": 7420,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#home",
+    "hash": "#home",
+    "scrollY": 0,
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#work",
+    "hash": "#work",
+    "scrollY": 882,
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#about",
+    "hash": "#about",
+    "scrollY": 3739,
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#skills",
+    "hash": "#skills",
+    "scrollY": 4782,
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#education",
+    "hash": "#education",
+    "scrollY": 6600,
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#contact",
+    "hash": "#contact",
+    "scrollY": 7402,
+    "viewport": {
+      "height": 1024,
+      "width": 768
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#home",
+    "hash": "#home",
+    "scrollY": 0,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#work",
+    "hash": "#work",
+    "scrollY": 1242,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#about",
+    "hash": "#about",
+    "scrollY": 5165,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#skills",
+    "hash": "#skills",
+    "scrollY": 6582,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#education",
+    "hash": "#education",
+    "scrollY": 8810,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleUnrevealed": []
+  },
+  {
+    "active": "#contact",
+    "hash": "#contact",
+    "scrollY": 9924,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleUnrevealed": []
+  }
+]

@@ -1,0 +1,29 @@
+# Portfolio 3.0 workspace
+
+Start here when returning to the redesign. This folder holds the plan and a small, maintained record of the work.
+
+| File | Question it answers |
+|---|---|
+| [STATUS.md](STATUS.md) | Where are we, what is blocked, and what is the next action? |
+| [TASKS.md](TASKS.md) | What needs doing, what is underway, and how will we know it is finished? |
+| [DECISIONS.md](DECISIONS.md) | What did we choose, why, and was it accepted or only proposed? |
+| [Master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md) | What are the full design, engineering, evidence, and release requirements? |
+| [Root AGENTS.md](../AGENTS.md) | How should an agent work in this repository? |
+
+## How we maintain this
+
+1. Read STATUS and the active tasks before resuming work.
+2. Read the relevant master-plan phase and the decisions that affect the task.
+3. Update the task when work starts, then attach the result and evidence when checked.
+4. Record a decision when it changes design, behavior, scope, dependencies, content policy, or release strategy. Routine edits do not need separate decisions.
+5. Update STATUS before handing off so the next session can continue without relying on chat history.
+
+The master plan owns the specification; TASKS owns task state; STATUS owns the current handoff; DECISIONS owns rationale. Keep these responsibilities separate. Current user instructions override older records; update affected records when direction changes.
+
+## Evidence as work happens
+
+Create `improve/evidence/phase-1/` when baseline checks begin. Store useful logs, screenshots, and recordings with descriptive filenames. Record the source commit, viewport, browser/device, conditions, command or procedure, and outcome beside the evidence. Keep private information out of captures. Large recordings may be stored outside Git with a documented accessible location.
+
+Historical results from chat are context, not saved baseline evidence. Mark unavailable tests honestly. A browser screenshot does not prove physical-device behavior, and source inspection does not prove a runtime failure.
+
+Future phases can get separate task files when their details are ready. Link them from TASKS rather than creating empty documents now.

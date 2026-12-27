@@ -1,0 +1,27 @@
+# Portfolio redesign working instructions
+
+## Start and resume
+
+1. Read [improve/README.md](improve/README.md), [STATUS.md](improve/STATUS.md), and the active tasks in [TASKS.md](improve/TASKS.md).
+2. Check the actual Git branch and working tree. Redesign work belongs on `redesign`; preserve unrelated changes. Report a branch mismatch before changing application code.
+3. Before implementation, read the full [master plan](improve/PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). For later work, revisit the relevant phase, specifications, audit IDs, and tests. Consult [DECISIONS.md](improve/DECISIONS.md) for choices and their reasons.
+4. Follow the user's current scope. A question or planning discussion is not permission to begin implementation. Complete authorized work without repeatedly asking about routine details.
+
+## Project guardrails
+
+- Preserve the existing portrait/name opening, its recognizable choreography, and finished composition. Capture desktop/mobile references before modifying it; obtain explicit approval for creative changes.
+- Follow the six-chapter ivory/charcoal/copper direction in the master plan. Keep content usable without animation, JavaScript enhancements, or WebGL.
+- Inspect existing code and reuse working patterns. Make focused changes; introduce components and dependencies only when justified. Explain a new dependency before adding it.
+- Verify employment details, project claims, metrics, and public permissions before publishing them. Keep secrets and confidential data out of code, documentation, screenshots, and logs.
+- Preserve native navigation, keyboard access, reduced-motion behavior, responsive layouts, and loading/error/fallback states where applicable.
+- Ask before destructive actions. Do not commit, push, merge, or deploy without explicit user instructions.
+
+## Progress and verification
+
+- Explain work in easy wording: what we will do, what we found, and what comes next. Keep updates concise.
+- Before working, mark the task `In progress`. Before handing off, update task results and STATUS with the next concrete action and any blocker.
+- Record consequential choices and reasons in DECISIONS. Distinguish proposed choices from accepted ones; later user instructions take precedence over recorded decisions.
+- Keep full requirements in the master plan; link to them rather than copying the specification into tracking files.
+- Separate source risks, reproduced failures, historical reports, and untested behavior. Mark a task `Verified` only when its acceptance checks have run and evidence is linked.
+- Run relevant checks from package.json, review the diff, and report what passed, failed, or was not run. Preserve raw logs/screenshots when they are needed to support a result.
+- Update only records affected by the work. Documentation setup does not mean Phase 1 or any design feature is complete.

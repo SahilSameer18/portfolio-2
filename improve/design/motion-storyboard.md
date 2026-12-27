@@ -35,9 +35,9 @@ Start → midpoint → end: Original start: continuous reference pending → Ori
 
 - **Baseline/reference:** Original Hero.tsx / intro.ts, saved static baseline and Phase 1 sampled references. Continuous original start/midpoint recording remains missing.
 - **Trigger:** Existing intro conditions, exactly as source; no creative retiming.
-- **Property:** Original Barlow name characters and baseline
+- **Property:** Owner-authorized Bodoni Moda name font; existing character timing and baseline relationship
 - **Timing/range:** Original name timing: settle + .11s / .38s, .5s, stagger .035s
-- **Ownership:** Original Barlow name characters and baseline. Section-scoped owner; layout, mask and inner transform are separate. Never animate a focused outer control.
+- **Ownership:** Owner-authorized Bodoni Moda name font; existing character timing and baseline relationship. Section-scoped owner; layout, mask and inner transform are separate. Never animate a focused outer control.
 - **Input/focus:** Native wheel/touch/keyboard/anchor always usable. Focus finishes a pending reveal. Reverse scroll resolves the same progress; rapid interaction cancels/replaces owned work. Escape closes menus and settles intro through its protected path.
 - **Desktop:** Full enhancement only if viewport, height, fine pointer, hover and motion preference allow; fit/zoom can force static mode.
 - **Touch:** Native reading order; disable pointer depth/cursor/magnet; state feedback remains immediate.

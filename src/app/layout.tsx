@@ -1,29 +1,38 @@
 import type { Metadata, Viewport } from 'next';
-import { Barlow_Condensed, Italiana, DM_Sans } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import './signature.css';
 import { IS_PRODUCTION, SITE_URL, site } from '../config/site';
 import { JsonLd } from '../components/JsonLd';
 
-const barlowCondensed = Barlow_Condensed({
-  weight: ['600', '700', '800'],
-  subsets: ['latin'],
-  variable: '--nf-display',
+const bodoniModa = localFont({
+  src: [
+    { path: '../../public/fonts/signature/bodoni-moda-normal-latin.woff2', weight: '500', style: 'normal' },
+    { path: '../../public/fonts/signature/bodoni-moda-italic-latin.woff2', weight: '500', style: 'italic' },
+  ],
+  variable: '--nf-signature-display',
   display: 'swap',
+  fallback: ['Georgia', 'serif'],
+  adjustFontFallback: 'Times New Roman',
 });
 
-const italiana = Italiana({
-  weight: ['400'],
-  subsets: ['latin'],
-  variable: '--nf-serif',
+const newsreader = localFont({
+  src: '../../public/fonts/signature/newsreader-normal-latin.woff2',
+  weight: '400 600',
+  variable: '--nf-signature-reading',
   display: 'swap',
+  fallback: ['Georgia', 'serif'],
+  adjustFontFallback: 'Times New Roman',
 });
 
-const dmSans = DM_Sans({
-  weight: ['400', '500', '600'],
-  subsets: ['latin'],
-  variable: '--nf-sans',
+const courierPrime = localFont({
+  src: '../../public/fonts/signature/courier-prime-normal-latin.woff2',
+  weight: '400',
+  variable: '--nf-signature-meta',
   display: 'swap',
+  preload: false,
+  fallback: ['Courier New', 'monospace'],
+  adjustFontFallback: false,
 });
 
 export const metadata: Metadata = {
@@ -86,7 +95,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${barlowCondensed.variable} ${italiana.variable} ${dmSans.variable}`}
+      className={`${bodoniModa.variable} ${newsreader.variable} ${courierPrime.variable}`}
     >
       <head>
         <script

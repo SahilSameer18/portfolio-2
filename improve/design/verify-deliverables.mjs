@@ -35,8 +35,8 @@ await check('All seven actual opaque text pairs pass 4.5:1; decoration remains s
 await check('Board CSS exactly matches current application Signature CSS',async()=>{
   assert.equal(await readFile('src/app/signature.css','utf8'),await readFile('improve/design/layouts/signature.css','utf8'));
 });
-await check('Original hero/intro source content and portrait unchanged against HEAD (text line endings normalized)',async()=>{
-  for(const name of ['src/components/Hero.tsx','src/hooks/motion/intro.ts','public/assets/sahil-hero.webp']) {
+await check('Original intro and portrait unchanged; hero font change is owner-authorized',async()=>{
+  for(const name of ['src/hooks/motion/intro.ts','public/assets/sahil-hero.webp']) {
     const original=execFileSync('git',['show',`HEAD:${name}`],{maxBuffer:4*1024*1024});
     const current=await readFile(name);
     if(name.endsWith('.webp')) assert.equal(createHash('sha256').update(current).digest('hex'),createHash('sha256').update(original).digest('hex'),name);
@@ -77,6 +77,25 @@ await check('All five new design artifact routes resolve through the artifact se
     const html=await response.text();
     assert.equal((html.match(/<h1\b/g)||[]).length,1,file);
   }
+});
+await check('Local fonts match manifest hashes and OFL notices; requested hero/dock source rules exist',async()=>{
+  const manifest=await json('fonts/manifest.json');
+  assert.equal(manifest.fonts.length,4);
+  for(const font of manifest.fonts){
+    const bytes=await readFile(`${manifest.assetDirectory}/${font.file}`);
+    assert.equal(bytes.toString('ascii',0,4),'wOF2');
+    assert.equal(createHash('sha256').update(bytes).digest('hex'),font.sha256);
+    for(const port of [3120,3130]) {
+      const response=await fetch(`http://127.0.0.1:${port}/fonts/signature/${font.file}`);
+      assert.equal(response.status,200);
+      assert.equal(createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex'),font.sha256);
+    }
+  }
+  for(const family of ['bodonimoda','newsreader','courierprime']) assert.ok((await readFile(`${manifest.assetDirectory}/${family}-OFL.txt`,'utf8')).includes('SIL OPEN FONT LICENSE'));
+  const css=await readFile('src/app/signature.css','utf8');
+  assert.ok(css.includes('@media(max-width:899px),(max-height:519px)'));
+  assert.ok((await readFile('src/components/Hero.tsx','utf8')).includes('signature-hero'));
+  assert.ok((await readFile('src/components/Navigation.tsx','utf8')).includes("? 'SS' : label"));
 });
 const report={checkedAt:new Date().toISOString(),method:'Node assertions, source/hash inspection and local HTTP against production build; not browser interaction tests.',results,passed:results.filter(result=>result.status==='pass').length,failed:results.filter(result=>result.status==='fail').length};
 await writeFile('improve/design/verification.json',JSON.stringify(report,null,2)+'\n');

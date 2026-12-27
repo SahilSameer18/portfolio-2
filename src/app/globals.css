@@ -22,9 +22,9 @@
   --color-line: #c8c2b6;
   --color-muted: #636057;
 
-  --font-display: var(--nf-display), 'Arial Narrow', sans-serif;
-  --font-serif: var(--nf-serif), Georgia, serif;
-  --font-sans: var(--nf-sans), Arial, sans-serif;
+  --font-display: var(--nf-signature-display), Georgia, serif;
+  --font-serif: var(--nf-signature-display), Georgia, serif;
+  --font-sans: var(--nf-signature-reading), Georgia, serif;
 
   --ease-expo: cubic-bezier(.16, 1, .3, 1);
 

@@ -1,0 +1,46 @@
+{
+  "fetchedAt": "2026-12-27T12:04:46.906Z",
+  "cssURL": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Newsreader:opsz,wght@18,400..600&family=Courier+Prime&display=swap",
+  "scope": "Signature application including hero typography, per owner instruction. Intro timing and portrait unchanged.",
+  "fonts": [
+    {
+      "family": "Bodoni Moda",
+      "style": "italic",
+      "weight": "500",
+      "source": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLkfbNxSXgM.woff2",
+      "file": "bodoni-moda-italic-latin.woff2",
+      "bytes": 30876,
+      "sha256": "bde8aa143c1edf7fdd3030888495163045172959f9754b7ef236a48fa2b81281"
+    },
+    {
+      "family": "Bodoni Moda",
+      "style": "normal",
+      "weight": "500",
+      "source": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTH7PxzY382XsXX63LUYL6GYFksw-NIrKp-nvr1KOxQ.woff2",
+      "file": "bodoni-moda-normal-latin.woff2",
+      "bytes": 27516,
+      "sha256": "41175c92e861b84384a4753ad373c1d59af4420028106ed2b5829198e24782df"
+    },
+    {
+      "family": "Courier Prime",
+      "style": "normal",
+      "weight": "400",
+      "source": "https://fonts.gstatic.com/s/courierprime/v11/u-450q2lgwslOqpF_6gQ8kELawFpWg.woff2",
+      "file": "courier-prime-normal-latin.woff2",
+      "bytes": 18640,
+      "sha256": "f09844e1f4fe9e67df2cc77474519e68756d559b4648278b9dd4f03c8ac9c31f"
+    },
+    {
+      "family": "Newsreader",
+      "style": "normal",
+      "weight": "400 600",
+      "source": "https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBt4BAbNJYQ.woff2",
+      "file": "newsreader-normal-latin.woff2",
+      "bytes": 56076,
+      "sha256": "3db49a404d92bf356d331856a68ca21086f9944259c2181473070dbfb859fa05"
+    }
+  ],
+  "assetDirectory": "public/fonts/signature",
+  "combinedBytes": 133108,
+  "preloadedBytes": 114468
+}

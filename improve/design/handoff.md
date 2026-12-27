@@ -1,6 +1,6 @@
 # Signature Edition visual handoff
 
-**State:** Deliverable package prepared; Phase 3 remains open for blocked visual inputs, complete browser exports/testing and owner approval. [V3](../PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md) controls remaining creative detail; [V5](../PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md) is the owner-confirmed master. Earlier A+/A/B/C files remain history. No new direction, package, commit, push or deployment.
+**State:** Deliverable package prepared; Phase 3 remains open for missing reference images, updated font-metric review, complete browser exports/testing and owner approval. [V3](../PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md) controls remaining creative detail; [V5](../PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md) is the owner-confirmed master. Earlier A+/A/B/C files remain history. No new direction, package, commit, push or deployment.
 
 ## Open the work
 
@@ -20,7 +20,7 @@ These board files document required Phase 3 states and motion; the homepage/case
 |---|---|
 | Six sections and seven anchors | `src/app/page.tsx`; Education nested in About; actual HTTP structure checked |
 | Tokens, responsive type, surfaces, grid, layers, controls | [System specification](system.md); `src/app/signature.css`; generated snapshot hash in [manifest](deliverables-manifest.json) |
-| Original hero | `src/components/Hero.tsx`, `src/hooks/motion/intro.ts`, original portrait unchanged against HEAD; film still open |
+| Original hero | Hero typography updated under D027; `src/hooks/motion/intro.ts` and original portrait unchanged against HEAD; film still open |
 | Navigation | `src/components/Navigation.tsx`, `src/hooks/motion/activeSection.ts`; all anchors, native compact More, section-aware theme/current, independent Education, focus guard |
 | Product imagery | Public PrepStack 1434×896 and InForge/VaultDrive 1920×1200 WebPs; intrinsic proportions, full-image link, source-qualified captions. Public landing imagery is not authenticated proof |
 | About photograph | Existing 1086×1322 personal photograph; natural aspect ratio, distinct from hero. No generated likeness |
@@ -29,19 +29,19 @@ These board files document required Phase 3 states and motion; the homepage/case
 | 35 motion cards | [Readable specification](motion-storyboard.md), [JSON](motion-cards.json), [three-frame board](layouts/storyboards.html). Start/mid original-hero footage remains missing; cards explicitly say so |
 | Five shots / six progress boundaries | [Storyboard](layouts/flagship.html), [data](flagship-shots.json); authentic poster at every boundary, no generated workflow screen |
 | Resource targets and failure modes | Each motion card plus flagship board; one optional pin/Canvas, eligible desktop only, static poster equivalent, cleanup/T25–T40 |
-| Verification | [Design-quality record](quality-review.md), [12 functional/static checks](verification.json), [opaque contrast](contrast.json) |
+| Verification | [Design-quality record](quality-review.md), [13 functional/static checks](verification.json), [opaque contrast](contrast.json) |
 | Exports | [Capture manifest](layouts/captures/manifest.json); initial export only, final responsive set incomplete |
 
 ## Responsive and state contract
 
-Desktop 1440×900 and phone 390×844 are the main review targets; 320×568, 768×1024, 1366×768, navigation boundaries 900/1199/1200 and 719/720 heights require actual captures. Side dock only with ≥1200 width, ≥720 height and fine hover; compact five actions otherwise. Phone uses title/benefit/actions before media, native stacked workflow and no compulsory pin/3D. About/Education remain one light chapter. Exact reference-board heights are not CSS requirements.
+Desktop 1440×900 and phone 390×844 are the main review targets; 320×568, 768×1024, 1366×768, navigation boundaries 900/1199/1200 and 719/720 heights require actual captures. Side dock only with ≥900 width, ≥520 height and fine hover; compact five actions otherwise. Phone uses title/benefit/actions before media, native stacked workflow and no compulsory pin/3D. About/Education remain one light chapter. Exact reference-board heights are not CSS requirements.
 
 All links and reading content exist in SSR. Native routes/disclosures/text equivalents are the baseline; actual disabled-JavaScript testing is still open. Immediate focus and stable click bounds are specified; see quality record for tests actually run. Copy outcomes, media/scene loading and failure, route error/retry and 404 have dedicated state definitions; speculative accounts/forms are excluded.
 
 ## Review and approval
 
-- Selected foundation: D022. Signature V3 direction/execution: D023. Actual application authorization: D024. V5 master: D025.
+- Selected foundation: D022. Signature V3 direction/execution: D023. Actual application authorization: D024. V5 master: D025. Font/hero/laptop SS navigation updates: D027.
 - **Complete design approval: pending.** No final visual sign-off inferred from “build it,” successful build, source preservation or the existence of these artifacts.
-- Blocked inputs: both Signature PNG references and actual licensed selected font files. Existing fallback rendering is explicitly disclosed; no font budget or exact-type comparison pass.
+- Blocked inputs: both Signature PNG references. Selected font files and licenses are now installed, including the explicitly requested hero font change (D027); new glyph metrics/CLS and full visual review remain open. Preloaded font bytes are 114,468; total font files 133,108, not a measured wire-budget pass.
 - Other open evidence: valid complete desktop/phone/case/state exports; full runtime/input/zoom/motion matrix; continuous protected hero comparison; project proof/permission limits.
 - Existing application edits remain uncommitted. No optional 3D or new cinematic sequence has been installed, integrated or called verified. No further phase expansion or release is implied by this handoff.

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T11:53:00.089Z",
+  "checkedAt": "2026-12-27T12:09:09.372Z",
   "method": "Node assertions, source/hash inspection and local HTTP against production build; not browser interaction tests.",
   "results": [
     {
@@ -19,7 +19,7 @@
       "status": "pass"
     },
     {
-      "name": "Original hero/intro source content and portrait unchanged against HEAD (text line endings normalized)",
+      "name": "Original intro and portrait unchanged; hero font change is owner-authorized",
       "status": "pass"
     },
     {
@@ -49,8 +49,12 @@
     {
       "name": "All five new design artifact routes resolve through the artifact server",
       "status": "pass"
+    },
+    {
+      "name": "Local fonts match manifest hashes and OFL notices; requested hero/dock source rules exist",
+      "status": "pass"
     }
   ],
-  "passed": 12,
+  "passed": 13,
   "failed": 0
 }

@@ -4,14 +4,18 @@
 
 Signature V3 / master V5. Actual homepage and three case routes exist, with the original hero/intro source and portrait preserved. Design deliverables now include a canonical system guide, light/dark component/state boards, 35 three-frame motion cards, six five-shot flagship boundaries, contrast results, verification and handoff. No new creative direction, dependency, commit, push or deployment.
 
-**Phase 3 is not closed.** Selected font files and both Signature PNGs are missing; final responsive exports/input coverage and continuous hero film are incomplete; complete owner approval is pending. Browser capture retries stopped after Edge became unresponsive. No blocked test is called passed.
+**Phase 3 is not closed.** Both Signature PNGs are missing; final responsive exports/input coverage and continuous hero film are incomplete; complete owner approval is pending. Browser capture retries stopped after Edge became unresponsive. No blocked test is called passed.
+
+## Latest owner-requested upgrade
+
+Downloaded and connected licensed Bodoni Moda, Newsreader and Courier Prime using next/font/local, including hero typography. Laptop side dock restored from 900px/520px with fine pointer; Home now displays SS with its accessible name. All font hashes/OFL notices and HTTP font responses checked. No package added. New font wraps/CLS and full visual review remain pending.
 
 ## Verified results
 
 - `npm run lint`, `npm run type-check`, `npm run build`: exit 0.
-- `node improve/design/verify-deliverables.mjs`: 12 functional/static checks passed, zero failed.
+- `node improve/design/verify-deliverables.mjs`: 13 functional/static checks passed, zero failed.
 - Seven measured opaque normal-text color pairs pass 4.5:1; decorative separator is not a control boundary.
-- Original hero/intro source matches HEAD after normalizing Windows line endings; original portrait bytes unchanged.
+- Original intro source and portrait bytes unchanged. Owner-authorized hero typography now uses the same self-hosted Signature font system (D027).
 - Actual HTTP: six ordered chapters, seven anchors, three case routes, one H1 per page, evidence/source/next/back, 404 and résumé response checked.
 
 [Handoff](design/handoff.md) · [Actual task states](PHASE_3.md) · [Quality and limitations](design/quality-review.md) · [Verification](design/verification.json).

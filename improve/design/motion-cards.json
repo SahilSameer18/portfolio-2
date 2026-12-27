@@ -34,7 +34,7 @@
     "chapter": "Hero",
     "decision": "Protected",
     "kind": "name",
-    "property": "Original Barlow name characters and baseline",
+    "property": "Owner-authorized Bodoni Moda name font; existing character timing and baseline relationship",
     "timing": "Original name timing: settle + .11s / .38s, .5s, stagger .035s",
     "requirement": "Protected original face/timing; single accessible name; preserve layout; no new split effect unless needed to preserve original",
     "tests": "T01/T09/T10",
@@ -45,7 +45,7 @@
       "Original midpoint: continuous reference pending",
       "Original settled composition: static baseline available"
     ],
-    "ownership": "Original Barlow name characters and baseline. Section-scoped owner; layout, mask and inner transform are separate. Never animate a focused outer control.",
+    "ownership": "Owner-authorized Bodoni Moda name font; existing character timing and baseline relationship. Section-scoped owner; layout, mask and inner transform are separate. Never animate a focused outer control.",
     "interruption": "Native wheel/touch/keyboard/anchor always usable. Focus finishes a pending reveal. Reverse scroll resolves the same progress; rapid interaction cancels/replaces owned work. Escape closes menus and settles intro through its protected path.",
     "desktop": "Full enhancement only if viewport, height, fine pointer, hover and motion preference allow; fit/zoom can force static mode.",
     "touch": "Native reading order; disable pointer depth/cursor/magnet; state feedback remains immediate.",

@@ -1,7 +1,7 @@
 # Phase 3 — Signature Edition design delivery
 
 **Authority:** [V3 specification](PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md), [V5 master](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md), D022–D026.
-**Current result:** Remaining system/state/motion/flagship documentation and actual homepage/case layouts exist. **Phase 3 is not closed:** exact fonts, reference comparison, final responsive exports/runtime coverage, protected-hero film and owner approval remain open.
+**Current result:** Remaining system/state/motion/flagship documentation and actual homepage/case layouts exist. **Phase 3 is not closed:** reference comparison, final responsive exports/runtime coverage, protected-hero film and owner approval remain open.
 
 Owner: Codex. No new direction/research, dependency, commit, push or deployment. D024 authorized actual app edits; this does not retroactively pass design/evidence gates or authorize further phase expansion.
 
@@ -13,12 +13,12 @@ Owner: Codex. No new direction/research, dependency, commit, push or deployment.
 | P3-01 | Verified historical inputs | Existing content/evidence/reference inventory retained; missing new Signature PNGs explicitly recorded |
 | P3-02 | Ready for review, historical | Original 27 A/B/C frames preserved; no regeneration |
 | P3-03 | Foundation selection Verified; corrections partial | A+ approved D022, Signature selected D023; twelve corrections reviewed in quality record; no second selection gate |
-| P3-04 | In progress — selected font files blocked | Canonical system.md, actual CSS snapshot, light/dark component guide and measured contrast created; exact fonts/licenses/version/size specimens unavailable after declined download |
+| P3-04 | In progress — visual font review pending | Canonical system.md, actual CSS snapshot, light/dark component guide and measured contrast created; actual fonts/licenses/provenance downloaded and connected under D027; new font-metric review pending |
 | P3-05 | In progress — final exports incomplete | Actual six-chapter homepage, seven anchors, gallery, dossier, 2D exhibit, About/Education and Contact built; final desktop/phone/tablet/narrow/short/reference comparison not complete |
 | P3-06 | In progress — full state/input/export verification open | Three actual SSR case routes, next/back/source, decision/evidence content, native disclosures, diagram, copy/image-error/404/route-retry states; full responsive exports and keyboard/denied-copy coverage incomplete |
 | P3-07 | Ready for review with protected-reference gap | 35 individual cards, three-frame strips, timing, ownership, interruption, touch/reduced/static/failure, cleanup, budgets and T IDs. M01/M02 original start/midpoint footage still missing; no running-animation pass |
 | P3-08 | Ready for review, public-poster design | Five-shot story at six boundaries, authentic poster, normal-flow fallback, conditional desktop pin/renderer budgets and cleanup; authenticated feature stills remain evidence-gated |
-| P3-09 | Partial verification | Lint/type/build pass; 12 functional/static checks pass, seven normal-text color pairs pass; limited Edge observations and anchor-focus fix; final browser matrix incomplete |
+| P3-09 | Partial verification | Lint/type/build pass; 13 functional/static checks pass, seven normal-text color pairs pass; limited Edge observations and anchor-focus fix; final browser matrix incomplete |
 | P3-10 | Handoff prepared; approval pending | Linked system/home/cases/states/motion/flagship sources, manifest, verification and blockers. Owner has not approved the complete design |
 
 ## Open the result
@@ -30,9 +30,9 @@ Actual app on loopback 3130; design artifact index on loopback 3120. Commands an
 ## Gates still open
 
 - Both Signature desktop/mobile PNG references are missing; no invented comparison.
-- Bodoni Moda / Newsreader / Courier Prime actual licensed font files are unavailable; no alternate download after denial. Current nonhero rendering uses disclosed system fallbacks.
+- Local licensed Bodoni Moda / Newsreader / Courier Prime are installed after new explicit download authorization (D027), including hero typography. Updated font metrics and visual approval remain open.
 - Valid full responsive exports and the complete keyboard/motion/zoom/no-JS/resource-failure matrix remain incomplete. Edge became unresponsive during export; repeated retries stopped.
-- Continuous original hero recording and incomplete Phase 1 checks remain open. Hero/intro source and portrait preservation checked; no retiming or replacement.
+- Continuous original hero recording and incomplete Phase 1 checks remain open. Intro source and portrait preservation checked; hero typography changed explicitly under D027, without retiming.
 - E01–E11 and authenticated product captures remain evidence-qualified. Render troubleshooting set aside at owner direction.
 - Complete owner design approval and later production/performance/release gates are not passed by this package.
 

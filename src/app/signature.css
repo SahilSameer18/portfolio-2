@@ -1,14 +1,14 @@
-/* Signature Edition. Scoped outside the protected original hero. */
+/* Signature Edition, including owner-authorized hero typography. */
 :root {
   --signature-paper:#eeeae1;
   --signature-night:#151612;
   --signature-ink:#23231f;
   --signature-copper:#99402f;
   --signature-rose:#d8ad94;
-  /* Selected licensed files are pending; system fallbacks are intentional and disclosed. */
-  --signature-display:'Bodoni Moda',Georgia,'Times New Roman',serif;
-  --signature-reading:'Newsreader',Georgia,'Times New Roman',serif;
-  --signature-meta:'Courier Prime','Courier New',monospace;
+  /* Local licensed fonts; original intro timing and portrait are unchanged. */
+  --signature-display:var(--nf-signature-display,'Bodoni Moda'),Georgia,'Times New Roman',serif;
+  --signature-reading:var(--nf-signature-reading,'Newsreader'),Georgia,'Times New Roman',serif;
+  --signature-meta:var(--nf-signature-meta,'Courier Prime'),'Courier New',monospace;
   --signature-max:1440px;
   --signature-gutter:clamp(20px,5.3vw,76px);
   --signature-space:112px;
@@ -140,8 +140,8 @@ body[data-nav-theme='dark'] { --dock-bg:var(--signature-night); --dock-fg:var(--
 .signature-dock :focus-visible,.compact-dock :focus-visible { outline:2px solid var(--dock-accent); outline-offset:-3px; }
 .menu-current { display:none; }
 .compact-dock:has(.more-links [aria-current]) .menu-current { display:inline; }
-@media(min-width:1200px) and (min-height:720px) and (hover:hover) and (pointer:fine) { .chapter { padding-left:max(104px,calc((100vw - var(--signature-max))/2)); } }
-@media(max-width:1199px),(max-height:719px),(hover:none),(pointer:coarse) {
+@media(min-width:900px) and (min-height:520px) and (hover:hover) and (pointer:fine) { .chapter { padding-left:max(104px,calc((100vw - var(--signature-max))/2)); } }
+@media(max-width:899px),(max-height:519px),(hover:none),(pointer:coarse) {
   :root { --dock-clearance:calc(88px + env(safe-area-inset-bottom,0px)); }
   .signature-dock { display:none; }
   .compact-dock { display:flex; position:fixed; left:12px; right:12px; bottom:max(12px,env(safe-area-inset-bottom,0px)); justify-content:space-around; align-items:center; padding:4px; }
@@ -245,3 +245,10 @@ body[data-nav-theme='dark'] { --dock-bg:var(--signature-night); --dock-fg:var(--
  .case-flow li+li::before { content:'↓ '; }
  .case-reading-grid+.case-reading-grid { margin-top:48px; padding-top:40px; }
 }
+
+/* Owner requested the Signature font system inside the hero as well. */
+.signature-hero { font-family:var(--signature-reading); font-optical-sizing:auto; }
+.signature-hero [data-motion='hero-title'],.signature-hero [data-motion='hero-surname'] { font-family:var(--signature-display); font-weight:500; font-synthesis:none; }
+.signature-hero h2 { font-family:var(--signature-display); font-weight:500; }
+.signature-hero [data-motion='hero-top'],.signature-hero [data-motion='hero-bottom'],.signature-hero [data-motion='hero-caption'],.signature-hero [data-motion='hero-intro']>span { font-family:var(--signature-meta); font-weight:400; }
+.signature-dock>.monogram-link { writing-mode:horizontal-tb; font-family:var(--signature-display); font-size:24px; letter-spacing:-.06em; min-height:48px; }

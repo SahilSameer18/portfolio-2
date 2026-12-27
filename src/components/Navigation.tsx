@@ -56,7 +56,7 @@ export function Navigation() {
         details.addEventListener('click', onSelect);
         return () => { cleanupActive(); document.removeEventListener('keydown', onKeyDown); document.removeEventListener('pointerdown', onOutside); document.removeEventListener('focusin', onFocus); details.removeEventListener('click', onSelect); };
     }, [pathname]);
-    const chapterLink = ([id, label]: typeof chapters[number]) => <a key={id} href={`/#${id}`} data-section={id}>{label}</a>;
+    const chapterLink = ([id, label]: typeof chapters[number]) => <a key={id} href={`/#${id}`} data-section={id} className={id === 'home' ? 'monogram-link' : undefined} aria-label={id === 'home' ? 'Sahil Sameer — Home' : undefined}>{id === 'home' ? 'SS' : label}</a>;
     return <>
     <a className="signature-skip" href="#main">Skip to content</a>
     <nav className="signature-dock" aria-label="Main navigation" data-motion="dock">{chapters.map(chapterLink)}</nav>

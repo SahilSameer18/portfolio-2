@@ -14,7 +14,7 @@ For each started task record owner, changed files, checks/results, evidence link
 
 ## Current authorized action
 
-D024 authorizes actual application implementation now; prior review-only/Gate B start restriction is superseded. Owner: Codex. Functional static homepage/navigation/cases first, preserving original hero. Exact fonts/reference PNGs and remaining design/motion/evidence checks stay open. No deployment/push/commit.
+D024 authorizes actual application implementation now; prior review-only/Gate B start restriction is superseded. Owner: Codex. Functional static homepage/navigation/cases first, preserving original hero. Selected fonts are now locally installed under D027; reference PNGs and remaining design/motion/evidence checks stay open. No deployment/push/commit.
 
 ## Roadmap
 
@@ -31,7 +31,7 @@ D024 authorizes actual application implementation now; prior review-only/Gate B 
 
 Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 3: [canonical task state](PHASE_3.md) and [handoff](design/handoff.md). System/state boards, 35 cards and six flagship boundaries are created; actual homepage/cases exist. Exact fonts and Signature PNG comparison, final responsive/input exports, hero film and owner approval remain open. Verification: lint/type/build pass and 12 functional/static checks pass. Do not mark Phase 3 complete or advance further from the existence of these files.
+Phase 3: [canonical task state](PHASE_3.md) and [handoff](design/handoff.md). System/state boards, 35 cards and six flagship boundaries are created; actual homepage/cases exist. Signature PNG comparison and updated font-metric review, final responsive/input exports, hero film and owner approval remain open. Verification: lint/type/build pass and 13 functional/static checks pass. Do not mark Phase 3 complete or advance further from the existence of these files.
 
 Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 

@@ -8,14 +8,17 @@ The actual application's canonical styles are [signature.css](../../src/app/sign
 
 ## Type and font availability
 
-| Role | Selected face | Weight / target | Current local rendering |
-|---|---|---|---|
-| Original hero | Existing Barlow Condensed / original supporting faces | Exact existing metrics and source | Original Next font setup preserved |
-| Display | Bodoni Moda | 500, real italic for emphasis, optical sizing auto | Georgia / Times fallback; selected file unavailable |
-| Reading / controls | Newsreader | 400–450 reading, 500–600 controls | Georgia / Times fallback; selected file unavailable |
-| Metadata | Courier Prime | 400 | Courier New fallback; selected file unavailable |
+Owner explicitly authorized the Signature font system in the hero as well (D027), superseding the original Barlow exception. The portrait and intro timing source remain unchanged; new glyph metrics need updated visual comparison.
 
-The official font download was declined. No download was retried through another channel, no font package was added, and no exact-font sample or font budget pass is claimed. Family source/version/axes/WOFF2 bytes and license files remain **blocked until actual licensed files are supplied or a new download is authorized**. Expected upstream references, not locally verified asset licenses: [Bodoni Moda](https://github.com/google/fonts/tree/main/ofl/bodonimoda), [Newsreader](https://github.com/productiontype/Newsreader), [Courier Prime](https://github.com/quoteunquoteapps/CourierPrime). Retain copyright/OFL notices alongside any eventual files; hash and record the exact fetched revision. The explicit maintenance downloader is not called by build or application runtime.
+| Role | Local face | Weight / optical size | Loading |
+|---|---|---|---|
+| Hero name, display and project titles | Bodoni Moda | Real 500 roman and italic; optical sizing auto | next/font/local, self-hosted WOFF2 |
+| Hero/supporting copy, paragraphs and controls | Newsreader | Variable 400–600, optical size fixed at V3's reference 18 | next/font/local, self-hosted WOFF2 |
+| Hero labels, dates and metadata | Courier Prime | Real 400 | next/font/local, no preload |
+
+Files and full SIL Open Font License 1.1 notices are in public/fonts/signature. [Provenance manifest](fonts/manifest.json) records official Google Fonts URLs, distribution versions (Bodoni v28, Newsreader v26, Courier Prime v11), selected weights and SHA-256 for every binary. The saved METADATA.pb files record upstream metadata; gstatic distribution versions are not asserted to be OpenType name-table versions.
+
+Four WOFF2 files total **133,108 bytes (130.0 KiB)**; the three preloaded reading/display files total **114,468 bytes (111.8 KiB)**. Courier Prime adds 18,640 bytes when used. These are file sizes, not measured wire/CLS/CWV results; the whole above-fold font budget is not declared passed from preload size alone. Fixing Newsreader's optical size at 18 reduced its file from 132,000 to 56,076 bytes while retaining the full required weight range. No runtime font service or new package is needed. The maintenance downloader is explicit and is not run by build.
 
 | Scale | Desktop | Phone | Leading |
 |---|---|---|---|
@@ -28,7 +31,7 @@ The official font download was declined. No download was retried through another
 | Controls | 18px | 18px, compact dock 13px | 1.3–1.4 |
 | Metadata / captions | 13 / 14px | 13 / 14px | 1.5 |
 
-Measures cap at 65ch (technical notes up to 72ch). Normal letter spacing for reading, display approximately −.025em. Art-directed breaks yield to natural wrapping. No text is baked into a production bitmap. Original hero typography and animation source are untouched; full visual equivalence still needs filmed comparison. Fallback fonts require another wrap/CLS/readability pass when replaced.
+Measures cap at 65ch (technical notes up to 72ch). Normal letter spacing for reading, display approximately −.025em. Art-directed breaks yield to natural wrapping. No text is baked into a production bitmap. Hero typography was changed at owner request; intro timing and portrait are unchanged. Updated wraps, glyph fit and CLS/readability still need browser review.
 
 ## Color and hierarchy
 
@@ -49,7 +52,7 @@ Warm stage light (#554237 / #302923 / #191A17), floor and #95715B seam stay arou
 
 - Alignment: 12/8/4 design columns. Main content cap 1440px; desktop fluid inset 48–76px, additional side-dock clearance where eligible; tablet 32px, phone 20px. Content-specific 7/5 and 5/7 compositions reflow rather than compress.
 - Spacing scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px; chapter rhythm 112/80/64px. Intro/stage spacing 32–80px; supporting exhibits separated 80–128px. No mandatory chapter viewport height or board-height imitation.
-- Non-overlapping layout ranges: phone <600, tablet 600–899, compact 900–1199, desktop ≥1200. Width alone never establishes device/pointer eligibility. Dock also becomes compact below 720px height, coarse pointer or no hover.
+- Non-overlapping layout ranges: phone <600, tablet 600–899, side navigation from 900px with fine pointer/hover and sufficient height; compact below 900px. Width alone never establishes device/pointer eligibility. Dock also becomes compact below 520px height, coarse pointer or no hover.
 - PrepStack: full spread after title/benefit/actions; authentic 1434×896 public poster; screen approximately 82% desktop / 89% phone. Supporting projects use distinct 5/7 and 7/5 spreads, with text/actions before media on phone. Caption and full-image access stay separate.
 - Portrait: original hero unchanged; secondary About photograph 1086×1322, natural proportion. No generated likeness or unapproved hero crop. Education remains on the same light canvas.
 - Layers: normal content/image 0–1, relative stage media 1, dock 50, skip 100. Existing hero intro-lift 60 and original cursor 80 retained; test their interaction rather than claim it resolved from source.
@@ -72,4 +75,8 @@ Motion targets, ownership, interruption and touch/reduced/static alternatives ar
 
 ## Remaining acceptance limits
 
-Exact selected-font rendering, both Signature PNG comparisons and continuous hero film are unavailable. Browser captures, keyboard/input checks and physical-device/cross-browser/performance coverage are tracked in [design quality](quality-review.md); the existence of this guide does not pass them or approve the complete design.
+Local selected-font files and licenses are now available and connected. Browser font-metric review, both Signature PNG comparisons and continuous hero film remain open. Browser captures, keyboard/input checks and physical-device/cross-browser/performance coverage are tracked in [design quality](quality-review.md); the existence of this guide does not pass them or approve the complete design.
+
+## Laptop navigation update (D027)
+
+Fine-pointer/hover screens use the side dock from 900px width and 520px height; exceptionally short/touch/phone screens retain the compact dock. This supersedes the 1200px/720px side threshold that put the dock at the bottom of the owner’s laptop. Side clearance is reserved from 900px. The home destination displays **SS**, with the accessible label “Sahil Sameer — Home.”

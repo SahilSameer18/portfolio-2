@@ -20,7 +20,7 @@ export const Hero: React.FC = () => {
 
   return (
     <section
-      className="m-auto max-w-[1800px] pb-0 pl-[4%] pr-[4%] pt-7 desk:pl-[max(4%,108px)] phone:px-[6%] phone:pt-[22px]"
+      className="signature-hero m-auto max-w-[1800px] pb-0 pl-[4%] pr-[4%] pt-7 desk:pl-[max(4%,108px)] phone:px-[6%] phone:pt-[22px]"
       id="home"
       aria-labelledby="hero-title"
     >

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T11:47:17.364Z",
+  "generatedAt": "2026-12-27T12:07:46.034Z",
   "authority": "Signature V3 / master V5",
   "application": "http://localhost:3130",
   "styleSource": "src/app/signature.css",
-  "styleSHA256": "b6b74a107d4fe7cab5276fca86470b86b9469874395d810ddaed09dc197754db",
+  "styleSHA256": "720eade9fbd52b551d918b0cde9a14458ca2c278eb78dec9b14ecb28b13e2aa8",
   "motionCards": 35,
   "shots": [
     0,
@@ -13,7 +13,7 @@
     85,
     100
   ],
-  "fontStatus": "Selected actual files unavailable; system fallbacks, not approved font specimens.",
+  "fontStatus": "Local licensed WOFF2: Bodoni Moda roman/italic 500, Newsreader 400–600 at optical size 18, Courier Prime 400. See fonts/manifest.json; visual approval pending.",
   "referenceStatus": "Both Signature PNGs missing; comparison not performed.",
   "pages": [
     "layouts/index.html",

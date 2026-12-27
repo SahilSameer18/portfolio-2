@@ -213,3 +213,12 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Verification:** Lint/type/build exit 0; 12 functional/static checks pass; seven normal-text contrast pairs pass. Original hero/intro content and portrait preserved. A section-focus scrolling bug found during browser work was corrected; exhaustive runtime retest remains open.
 - **Limits:** Exact licensed font files and both Signature PNGs absent; original continuous hero references and complete responsive/input exports incomplete. Edge became unresponsive during export; stop repeated capture retries rather than report a pass. Storyboards are static design strips, not a running motion/performance test.
 - **Consequence:** Phase 3 stays open for these gates and explicit complete owner approval. No new packages, optional 3D integration, commit/push or deployment.
+
+
+## D027 - Apply local Signature fonts including hero and restore laptop SS side dock
+
+- **Status:** Explicit owner requests: “you do this” for the download, restore laptop navigation to the side and replace Home with SS, then “fix the hero font as well ... in the hero section”.
+- **Decision:** Newly authorized official font download supersedes the previous declined request. Self-host Bodoni Moda roman/italic 500, Newsreader 400–600 at optical size 18 and Courier Prime 400. Retain downloaded OFL notices, source metadata and SHA-256. Load via existing next/font/local, with Courier not preloaded. No new package or runtime font service.
+- **Hero precedence:** Apply Bodoni to SAHIL/SAMEER and headings, Newsreader to supporting text, Courier to labels. This explicit instruction supersedes the earlier protected Barlow/unchanged-type exception; original portrait and intro animation timing/source remain unchanged. New typography changes glyph geometry and requires fresh visual comparison.
+- **Navigation:** Side dock from 900px width / 520px height with fine pointer and hover; compact for narrow/touch or exceptionally short screens. This replaces the old 1200px/720px rule that put the owner’s laptop dock at the bottom. Show SS with accessible name Sahil Sameer — Home.
+- **Verification:** Lint, type-check and production build pass; 13 functional/static checks pass, including font hashes, WOFF2 headers, OFL notices and actual font responses from both local servers. Full visual/CLS/zoom/motion QA still open. Font files total 133,108 bytes; preloaded subset 114,468 bytes. No complete encoded-transfer budget pass claimed.

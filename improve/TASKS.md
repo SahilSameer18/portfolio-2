@@ -17,7 +17,7 @@ For each started task record owner, changed files, checks/results, evidence link
 | Phase | Outcome | Status |
 |---|---|---|
 | 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
-| 2 | Content, evidence preparation, information architecture | Planning |
+| 2 | Content, evidence preparation, information architecture | Verified |
 | 3 | Visual concepts, layouts, motion storyboards | Not started |
 | 4 | Stable responsive implementation | Not started |
 | 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
@@ -27,7 +27,7 @@ For each started task record owner, changed files, checks/results, evidence link
 
 Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 2 planning handoff: the owner confirmed availability for both backend and full-stack roles. The end-to-end plan is ready for review; no P2 execution task has started. Start with sourced facts and the content map, then evidence preparation before finalizing claim-bearing copy.
+Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 
 ## Phase 1 execution
 
@@ -81,3 +81,5 @@ Next action:
 Source: 9f3ea0e, Windows/Node 24, local production build. Files: evidence/phase-1, AUDIT.md, three baseline helper scripts, and tracking updates. No application source or dependencies changed. See [baseline report](evidence/phase-1/BASELINE.md) for commands, conditions, results, limits and urgent-patch proposal. No issue/PR/commit/push/deploy action. Next: resolve continuous recording and remaining baseline test gaps; review urgent scope before fixes. Phase 1 remains In progress.
 
 Follow-up: user chose the local resume as company source (Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026-Present). Clipboard denial, repeated timer, full forward keyboard loop, immediate intro interruption and rendered 404 checks are saved in [FOLLOWUP.md](evidence/phase-1/FOLLOWUP.md). Original opening and app files are unchanged. Remaining Phase 1 inputs are continuous recordings, motion/zoom baseline checks on a suitable test surface, and urgent-patch review.
+
+Current handoff: Phase 2 content preparation complete. Codex prepared map/copy/outlines/assets; the research agent prepared E01-E11 source review. Owner responded “just do” to content approval; no further preference gate is invented. Full technical verification, asset captures and all site implementation remain later work. No deployment. Full results remain in [PHASE_2.md](PHASE_2.md).

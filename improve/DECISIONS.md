@@ -105,3 +105,27 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Record availability for both backend and full-stack roles. Expand the plan into facts, structure, evidence, copy, case outlines, assets, owner review and handoff; do not begin content execution or site changes in this task.
 - **Why:** Availability is now answered; a clear sequence prevents repeated questions and keeps the current planning request separate from implementation.
 - **Consequence:** Follow the master plan's tone without another style questionnaire. Omit unknown joining/location/work-arrangement details. Owner review is still required for the final content package, and existing opening-capture gates remain visible.
+
+## D014 - Execute content preparation without changing the site
+
+- **Status:** Authorized and prepared to owner-review stage.
+- **Source:** Owner explicitly requested starting Phase 2, following the master plan, maintaining docs and using easy explanations.
+- **Decision:** Produce the facts/content map, evidence ledger, homepage copy, three case outlines and asset brief under improve/content. Keep site implementation and opening changes outside this phase.
+- **Why:** The master plan requires credible content and structure before polished design.
+- **Consequence:** All five artifacts exist; owner approval is pending. Joining details, new personal biography and unsupported metrics are omitted. No packages, app changes, commits or deployment.
+
+## D015 - Match draft detail to evidence actually reviewed
+
+- **Status:** Applied to the review draft, pending owner content approval.
+- **Source:** Public-source research, selected resume and E01-E11 ledger.
+- **Decision:** Use conservative source-supported PrepStack/VaultDrive descriptions; keep InForge at resume-level AI-assisted Gmail triage until detailed implementation evidence is reviewed. Treat its public repository as available after discovery through the owner's public profile. Exclude performance, latency, sync-threshold and test-count claims from page text until appropriate verification.
+- **Why:** Reading documentation/code and reproducing a result are different evidence types. A final raw-source fetch was rejected and was not retried.
+- **Consequence:** The old code-on-request assumption is superseded in the proposal, without changing the current site. Repository links and content still undergo owner review. Employer text stays within the chosen resume scope; two supported contribution rows replace the earlier proposed four-row count in this draft rather than inventing extra work.
+
+## D016 - Proceed with the proposed working content package
+
+- **Status:** Owner-authorized; content preparation complete.
+- **Source:** In response to the concrete homepage-copy/content-map approval question, including resume-based experience wording, the owner replied “just do”.
+- **Decision:** Proceed using the proposed working content, page order/navigation and resume-based experience scope. Close content-preparation tasks after validation; do not repeat the same preference questionnaire.
+- **Why:** The user authorized moving ahead with a concrete reviewable package, while unverified claims are already excluded or qualified.
+- **Consequence:** Phase 2 is complete as preparation, not site implementation, publication, independent fact audit or project runtime verification. Future corrections remain possible. Phase 1 opening-capture/motion/zoom and later technical/media/privacy/QA gates stay visible. No automatic Phase 3 implementation or deployment begins.

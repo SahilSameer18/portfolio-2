@@ -46,15 +46,15 @@ Owner: Codex for Phase 1 review. Implementation owner remains unassigned until a
 | A38 | P0 | 1 | Not started | Partially tested: Six viewport overrides and chapter captures; actual touch, iOS and Android untested. | [Evidence](evidence/phase-1/responsive-measurements.json) |
 | A39 | P1 | 6 | Not started | Measured; review pending: Natural and rendered image widths recorded at six sizes; DPR quality needs review. | [Evidence](evidence/phase-1/responsive-measurements.json) |
 | A40 | P1 | 4 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
-| A41 | P0 | 2 | Not started | Confirmed absent; source chosen: Use resume: Wazirz SM Pvt. Ltd., Full Stack Intern, Oct 2026-Present. No Experience section yet. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
-| A42 | P1 | 2 | Not started | Planned change: Current About and Education separated by Skills; target combines them. | [Evidence](../src/app/page.tsx) |
-| A43 | P0 | 2 | Not started | Resume inspected; availability unknown: Owner selected resume for company facts; current availability not established by PDF. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
-| A44 | P1 | 6 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
-| A45 | P1 | 6 | Not started | Confirmed absent: No work detail routes in the current build. | [Evidence](evidence/phase-1/build.log) |
-| A46 | P0 | 2 | Not started | Verification pending: Existing metrics are content, not newly reproduced proof. E01-E11 remain pending. | [Evidence](../src/data/portfolioData.ts) |
-| A47 | P1 | 6 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
-| A48 | P2 | 2 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
-| A49 | P1 | 2 | Not started | Source reviewed: Generic scale/architecture copy repeats; no copy edits made. | [Evidence](../src/components/SelectedWork.tsx) |
+| A41 | P0 | 2 | Not started | Content draft ready: Resume-based experience wording prepared; section is not implemented. | [Evidence](content/copy.md) |
+| A42 | P1 | 2 | Not started | Structure draft ready: Six chapters/seven anchors mapped; About/Education share light canvas in proposal. | [Evidence](content/content-map.md) |
+| A43 | P0 | 2 | Not started | Owner availability confirmed: Open to both roles; chosen resume facts in draft; PDF policy/contact currency review remains. | [Evidence](content/content-map.md) |
+| A44 | P1 | 6 | Not started | Flagship content brief ready: PrepStack proposed as flagship; media/scene implementation remains later work. | [Evidence](content/assets.md) |
+| A45 | P1 | 6 | Not started | Outlines ready, routes absent: Three case outlines prepared, not published or implemented pages. | [Evidence](content/case-study-outlines.md) |
+| A46 | P0 | 2 | Not started | Evidence preparation ready: E01-E11 ledger complete; numerical claims omitted; no benchmark/project tests reproduced. | [Evidence](content/evidence.md) |
+| A47 | P1 | 6 | Not started | Capability draft ready: Evidence-linked groups drafted; no proficiency percentages or new personal rank inferred. | [Evidence](content/copy.md) |
+| A48 | P2 | 2 | Not started | Editorial proposal: Degree-first homepage, school detail remains in resume; working content authorized; app implementation pending. | [Evidence](content/content-map.md) |
+| A49 | P1 | 2 | Not started | Copy draft ready: Plain, specific draft replaces repeated generic lines in proposal only; app text unchanged. | [Evidence](content/copy.md) |
 | A50 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A51 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A52 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
@@ -68,20 +68,20 @@ Owner: Codex for Phase 1 review. Implementation owner remains unassigned until a
 | A60 | P0 | 7 | Not started | Confirmed absent: No CI workflow in starting commit. | [Evidence](evidence/phase-1/inventory.json) |
 | A61 | P1 | 7 | Not started | Source reviewed: Sitemap date remains 2026-10-03; update policy pending. | [Evidence](../src/app/sitemap.ts) |
 | A62 | P1 | 7 | Not started | Confirmed source dependency: OG generator fetches Google font; current build passed online. | [Evidence](../src/app/opengraph-image.tsx) |
-| A63 | P1 | 6 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
+| A63 | P1 | 6 | Not started | Case content planned: Three case routes/content outlines exist; metadata implementation remains later. | [Evidence](content/case-study-outlines.md) |
 | A64 | P0 | 7 | Not started | Owner decision needed: PDF header checked; indexing policy needs owner choice, not an automatic privacy fix. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A65 | P1 | 7 | Not started | Headers recorded: Response headers saved; absence is not an exploit finding. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A66 | P0 | 1 | Not started | Partially tested: HTTP results and native anchors tested; project auth workflows not tested. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A67 | P0 | 4 | Not started | Partially tested: Required content appears in raw HTML; actual JS-off/resource-failure browser tests unrun. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A68 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A69 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
-| A70 | P0 | 2 | Not started | Public resume scope only: Owner approved resume company facts; no private employer source/screens accessed or approved. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
+| A70 | P0 | 2 | Not started | Resume scope retained: No private employer records/source/screens accessed; working public-safe content authorized; no private employer access. | [Evidence](content/copy.md) |
 | A71 | P1 | 7 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A72 | P1 | 1 | Not started | Partially complete: Existing redesign branch verified; preview protection/rollback remain later release work. | [Evidence](evidence/phase-1/inventory.json) |
 | A73 | P2 | 8 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A74 | P0 | 4 | Not started | Partially tested: Skip link focus confirmed; redesigned More menu not yet implemented. | [Evidence](evidence/phase-1/keyboard-results.json) |
 | A75 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
-| A76 | P1 | 6 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
+| A76 | P1 | 6 | Not started | Claim ledger prepared: Sources, review dates, limits and next checks recorded; full verification/maintenance remains. | [Evidence](content/evidence.md) |
 
 ## New implementation tasks, separate from original audit findings
 

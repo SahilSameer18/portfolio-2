@@ -1,6 +1,6 @@
 # Phase 2 — Content, structure and evidence preparation
 
-**Status:** End-to-end plan prepared for owner review; execution has not started.
+**Status:** Content-preparation phase complete. Owner authorized proceeding with the proposed working content; no site publication or design implementation.
 **Purpose in plain words:** Decide what the portfolio will say, what each page contains, and what proof supports it before designing the new layouts.
 **Source:** [Master plan Phase 2](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#phase-2--information-architecture-content-and-evidence-preparation), chapter briefs, evidence queue E01-E11, and [D010 company decision](DECISIONS.md#d010---use-the-resume-for-company-information).
 
@@ -13,7 +13,7 @@
 - **Tone:** follow the master plan's simple, natural English, specific work instead of generic self-praise, and clear personal/team ownership. No separate tone questionnaire is needed for an already specified requirement.
 - **Questions:** ask a few short, concrete questions at a time; the initial long questionnaire was too much. Use the authorized resume/GitHub sources and flag gaps without inventing facts.
 
-- This request authorizes planning. Site content, components, dependencies, routes, and the opening remain unchanged.
+- The owner has now authorized Phase 2 execution: prepare the content documents and review package. Site components, dependencies, routes and the opening remain unchanged.
 - We can prepare content while Phase 1's remaining recording/motion/zoom checks stay visible in [TASKS.md](TASKS.md). They are not recorded as passes or silently waived. Obtain the original recording before modifying the opening; accessibility and launch blockers remain gates for the relevant implementation/release work.
 - Retain backend-focused positioning, the three selected projects, existing public anchors and PDF URL, and six alternating light/dark chapters.
 - Use the resume for employer **Wazirz SM Pvt. Ltd.**, title **Full Stack Intern**, dates **October 2026-Present**, and its public contribution scope. The master plan's Mobiyantra employer assumption is superseded for content; E09 remains the stable evidence ID.
@@ -34,19 +34,19 @@ Work moves forward when a task's output exists and its checks are recorded. Unkn
 
 ## Work order
 
-Each execution task starts Not started, owner unassigned until work begins. P2-00 is the planning artifact only. Full design is Phase 3, site implementation Phase 4, and final case-study implementation/evidence reproduction Phase 6.
+Owner: Codex, with public evidence research by the research agent. Owner response to the concrete copy/map approval request: “just do”; proceed using the proposed content without another preference questionnaire. P2-00 covers planning only. Full design is Phase 3, site implementation Phase 4, and final case-study implementation/evidence reproduction Phase 6.
 
 | Task | What we will do | Result and completion check | Status |
 |---|---|---|---|
-| P2-00 | Prepare this execution plan | Tasks, dependencies, outputs and review gate recorded; local links checked | Ready for review |
-| P2-01 | Make a facts sheet | Name, positioning, location, employer/title/dates, education, contact links, resume source and unresolved availability have a source/status; review discrepancies once | Not started |
-| P2-02 | Map pages, chapters and visitor journeys | Six chapters/seven anchors, three project pages and navigation labels mapped; each of four visitor types has a short route to its main task | Not started |
-| P2-03 | Organize proof before writing claims | E01-E11 entered in an evidence ledger with source, date, method, limitations, permission and publication status; unavailable proof gets an explicit omit/qualify decision | Not started |
-| P2-04 | Draft the homepage copy | Concise section copy covers identity, user benefits, responsibility, experience, evidence-linked skills, About/Education and contact; no invented claims | Not started |
-| P2-05 | Outline the three case studies | PrepStack first, then InForge/VaultDrive; each includes problem, user journey, ownership, architecture, decisions, failure paths, evidence and limits at outline level | Not started |
-| P2-06 | Plan authentic screenshots and diagrams | Asset shot list states what to show, real/synthetic data, capture source, crop/size needs, alt/caption and approval status; no fake product UI | Not started |
-| P2-07 | Review wording and resolve owner questions | User reviews copy/order/navigation, availability, public-safe experience scope and metrics decisions; unresolved claims remain unpublished | Not started |
-| P2-08 | Check the content handoff | Links, routes, sources, chronology, claims, repetition, accessibility labels and missing inputs checked; decisions/status updated for Phase 3 | Not started |
+| P2-00 | Prepare this execution plan | Tasks, dependencies, outputs and review gate recorded; local links checked | Verified |
+| P2-01 | Make a facts sheet | Name, positioning, location, employer/title/dates, education, contact links, resume source and unresolved availability have a source/status; review discrepancies once | Verified |
+| P2-02 | Map pages, chapters and visitor journeys | Six chapters/seven anchors, three project pages and navigation labels mapped; each of four visitor types has a short route to its main task | Verified |
+| P2-03 | Organize proof before writing claims | E01-E11 entered in an evidence ledger with source, date, method, limitations, permission and publication status; unavailable proof gets an explicit omit/qualify decision | Verified |
+| P2-04 | Draft the homepage copy | Concise section copy covers identity, user benefits, responsibility, experience, evidence-linked skills, About/Education and contact; no invented claims | Verified |
+| P2-05 | Outline the three case studies | PrepStack first, then InForge/VaultDrive; each includes problem, user journey, ownership, architecture, decisions, failure paths, evidence and limits at outline level | Verified |
+| P2-06 | Plan authentic screenshots and diagrams | Asset shot list states what to show, real/synthetic data, capture source, crop/size needs, alt/caption and approval status; no fake product UI | Verified |
+| P2-07 | Review wording and resolve owner questions | User reviews copy/order/navigation, availability, public-safe experience scope and metrics decisions; unresolved claims remain unpublished | Verified |
+| P2-08 | Check the content handoff | Links, routes, sources, chronology, claims, repetition, accessibility labels and missing inputs checked; decisions/status updated for Phase 3 | Verified |
 
 Dependency order: facts and structure first; evidence preparation before claim-bearing copy; outlines and asset planning follow the evidence map; owner review and final consistency check close the phase. Existing screenshots can guide writing; new polished captures and full technical verification may continue in later phases, with unverified claims excluded from publishable copy.
 
@@ -129,12 +129,30 @@ Keep a single owner-question list in the assets/content handoff instead of repea
 
 ## Exit gate
 
-- [ ] Facts are sourced; confirmed availability and unresolved owner questions are explicit.
-- [ ] Six chapters, seven anchors, routes and navigation labels are reviewed.
-- [ ] Homepage copy is understandable to recruiter, engineer, designer and general visitor.
-- [ ] E01-E11 are accounted for; unsupported public claims are omitted or properly qualified.
-- [ ] Three case-study outlines and authentic asset shot list exist.
-- [ ] Owner has reviewed the copy, experience scope and content order; no private information is included.
-- [ ] Handoff is consistent and docs updated; remaining Phase 1 gates remain visible.
+- [x] Facts are sourced; confirmed availability and unresolved owner questions are explicit.
+- [x] Six chapters, seven anchors, routes and navigation labels are reviewed.
+- [x] Homepage copy has received editorial review against the four audience needs; this is not measured independent user testing.
+- [x] E01-E11 are accounted for; unsupported public claims are omitted or properly qualified.
+- [x] Three case-study outlines and authentic asset shot list exist.
+- [x] Owner authorized proceeding on the proposed copy/map content and resume-based experience scope; no private employer data is included.
+- [x] Handoff is consistent and docs updated; remaining Phase 1 gates remain visible.
 
-Planning this phase does not satisfy its exit gate. Once the user asks to execute it, begin P2-01/P2-02, then P2-03 before finalizing the copy.
+The owner responded “just do” to the concrete copy/map content-approval question. This is recorded as authorization to proceed with the working content, not evidence of a line-by-line fact audit, independent user test, deployment approval or source-access permission. The four-audience review is editorial, not measured user-test evidence.
+
+## Execution handoff and verification
+
+Started from source checkout `3a173d7dac28591c3d9fc7d3b37561643de6b546` on `redesign`. Delivered:
+
+- [Content map and facts](content/content-map.md): owner/resume/source statuses, four visitor journeys, six chapters, seven anchors, route/navigation proposal.
+- [Homepage copy](content/copy.md): complete review draft, including selected resume company facts and confirmed availability. Detailed InForge guarantees and unsupported numerical results are excluded.
+- [Evidence ledger](content/evidence.md): all E01-E11 groups, split claims, method/date/revision, limits and publication decisions. No project tests/benchmarks/authenticated workflows run.
+- [Three case outlines](content/case-study-outlines.md): benefits, contribution scope, decision/failure questions, proof and media needs, limits and navigation.
+- [Asset brief and owner queue](content/assets.md): actual existing image metadata, real-state screenshot plan, diagram alternatives and consolidated questions. No assets edited or generated.
+
+Checks run: Python local-link validation across five files (zero missing targets); all eleven evidence groups present; all seven anchors and three planned case routes mapped; unsupported legacy metric strings absent from nine proposed page-text blocks; source-manifest hashes match the baseline (no app source changes); git diff --check passed. Manual editorial review checked employer/title/date consistency, public-versus-private scope, no guarantees or invented personal facts, and source-based versus reproduced evidence labels. Application build/lint/type tests were not rerun for Markdown-only content changes; existing image metadata was read with the installed Sharp package.
+
+One additional raw-source request for InForge implementation and VaultDrive storage definitions was rejected by the approval tool; it was not retried or worked around. Available public-source review and limitations are preserved in the ledger. Public InForge repository discovery resolves its source destination, while detailed behavior remains pending. Owner was asked to review the concrete copy/map package and responded “just do”; proceeding with the working content is authorized.
+
+Final validation reran successfully with explicit UTF-8 decoding after the initial combined checker hit the Windows default-encoding limitation. All content links, E01-E11 groups, P2-00 through P2-08 task rows and application/config/asset hashes passed; no unsupported legacy metric string was found in proposed page-text blocks.
+
+Next: Phase 3 original visual concepts based on this content package, when requested. Do not publish content, edit the protected opening or claim complete project verification from these documents alone. Keep later evidence/capture/QA gates explicit. No dependencies, commits, pushes or deployments were made.

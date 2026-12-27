@@ -6,7 +6,12 @@ Start here when returning to the redesign. This folder holds the plan and a smal
 |---|---|
 | [STATUS.md](STATUS.md) | Where are we, what is blocked, and what is the next action? |
 | [TASKS.md](TASKS.md) | What needs doing, what is underway, and how will we know it is finished? |
-| [PHASE_2.md](PHASE_2.md) | How will content, page structure and evidence preparation be carried out? |
+| [PHASE_2.md](PHASE_2.md) | What is the content work status, output and review gate? |
+| [Homepage copy](content/copy.md) | What text is proposed for the six chapters? |
+| [Content map](content/content-map.md) | What facts, audiences, anchors and routes support the draft? |
+| [Evidence ledger](content/evidence.md) | Which project claims are supported, limited or excluded? |
+| [Case outlines](content/case-study-outlines.md) | What will the three project pages explain? |
+| [Asset brief](content/assets.md) | What real screenshots/diagrams are needed and what decisions remain? |
 | [AUDIT.md](AUDIT.md) | What is the current state of each original audit item? |
 | [Baseline report](evidence/phase-1/BASELINE.md) | What ran, what did we find, and what remains untested? |
 | [DECISIONS.md](DECISIONS.md) | What did we choose, why, and was it accepted or only proposed? |

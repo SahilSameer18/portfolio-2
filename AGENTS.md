@@ -6,6 +6,7 @@
 2. Check the actual Git branch and working tree. Redesign work belongs on `redesign`; preserve unrelated changes. Report a branch mismatch before changing application code.
 3. Before implementation, read the full [master plan](improve/PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). For later work, revisit the relevant phase, specifications, audit IDs, and tests. Consult [DECISIONS.md](improve/DECISIONS.md) for choices and their reasons.
 4. Follow the user's current scope. A question or planning discussion is not permission to begin implementation. Complete authorized work without repeatedly asking about routine details.
+5. Before every project task or next-step recommendation, check the relevant master-plan phase/specification and current task status. Use the plan and recorded owner decisions to resolve questions first; ask the user only for missing facts or choices. Call out conflicts explicitly rather than silently choosing a different direction.
 
 ## Project guardrails
 

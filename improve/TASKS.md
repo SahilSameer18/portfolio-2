@@ -3,6 +3,7 @@
 ## Status rules
 
 - **Not started:** Work has not begun.
+- **Planning:** Execution plan is being prepared or reviewed; implementation has not begun.
 - **In progress:** Actively being worked on; record the owner.
 - **Blocked:** Record the missing requirement and what will unblock it.
 - **Ready for review:** A concrete result exists and is awaiting review.
@@ -16,7 +17,7 @@ For each started task record owner, changed files, checks/results, evidence link
 | Phase | Outcome | Status |
 |---|---|---|
 | 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
-| 2 | Content, evidence preparation, information architecture | Not started |
+| 2 | Content, evidence preparation, information architecture | Planning |
 | 3 | Visual concepts, layouts, motion storyboards | Not started |
 | 4 | Stable responsive implementation | Not started |
 | 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
@@ -24,7 +25,9 @@ For each started task record owner, changed files, checks/results, evidence link
 | 7 | Performance, accessibility, SEO, complete QA | Not started |
 | 8 | Reviewed preview, approved release, maintenance | Not started |
 
-Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Later phase tasks will be expanded when their inputs are ready.
+Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
+
+Phase 2 planning handoff: the owner confirmed availability for both backend and full-stack roles. The end-to-end plan is ready for review; no P2 execution task has started. Start with sourced facts and the content map, then evidence preparation before finalizing claim-bearing copy.
 
 ## Phase 1 execution
 

@@ -81,3 +81,27 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Use Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026-Present, and the public resume contribution scope for later experience copy. This replaces the master plan's Mobiyantra employer assumption.
 - **Why:** The local resume is the owner's chosen source and resolves the employer mismatch.
 - **Consequence:** Do not reuse a Mobiyantra-specific route, logo or company narrative without revisiting the content design. Resume statements remain owner claims; no independent employer verification is implied. Private source/screens/records remain excluded. Current job-search availability is still unconfirmed.
+
+## D011 - Plan content while preserving open baseline gates
+
+- **Status:** Planning authorized; execution not started.
+- **Source:** User requested Phase 2 planning and considered Phase 1 done.
+- **Decision:** Prepare the Phase 2 task plan now, keeping Phase 1 recording/motion/zoom checks and confirmed defects visible. Do not mark unrun tests passed or edit the opening before its capture gate is met.
+- **Why:** Text, evidence preparation and page structure can be planned independently of motion implementation.
+- **Consequence:** Phase 2 roadmap state is Planning. PHASE_2.md owns its detailed tasks. Company facts use D010; no site content, new route, dependency, commit or deployment is authorized by this planning request.
+
+## D012 - Check the master plan before each project task
+
+- **Status:** Accepted; ongoing working rule.
+- **Source:** Owner explicitly requested checking the master plan every time.
+- **Decision:** Consult the relevant master-plan requirements and current task status before project work or next-step guidance. Resolve existing plan/owner decisions before asking another question.
+- **Why:** Keep execution aligned with the agreed direction and avoid redundant questions.
+- **Consequence:** Root AGENTS.md contains the rule. Next content work is P2-01 facts and P2-02 structure, then P2-03 evidence preparation; planning alone does not authorize implementation.
+
+## D013 - Confirm availability and finish the content execution plan
+
+- **Status:** Availability confirmed; planning-only scope.
+- **Source:** Owner said “open to both” in response to backend/full-stack opportunity availability, then requested the end-to-end Phase 2 plan.
+- **Decision:** Record availability for both backend and full-stack roles. Expand the plan into facts, structure, evidence, copy, case outlines, assets, owner review and handoff; do not begin content execution or site changes in this task.
+- **Why:** Availability is now answered; a clear sequence prevents repeated questions and keeps the current planning request separate from implementation.
+- **Consequence:** Follow the master plan's tone without another style questionnaire. Omit unknown joining/location/work-arrangement details. Owner review is still required for the final content package, and existing opening-capture gates remain visible.

@@ -2,13 +2,13 @@
 
 Source: [master plan Appendix A](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register). Keep original requirements and acceptance wording there; this file owns current state. This is a local issue tracker; no remote issues or PRs have been created.
 
-Owner: Codex for Phase 1 review. Implementation owner remains unassigned until a task starts. Issue/PR: not created for every row unless linked later. Acceptance: corresponding A-ID in the source register. Evidence is historical unless a row explicitly says it was inspected or tested in this session. An observed working subcheck does not complete a larger redesign requirement. Source risks are not reproduced user-facing failures.
+Owner: Codex for Phase 1 review and Phase 4 implementation. Later unstarted work remains unassigned. Issue/PR: not created for every row unless linked later. Acceptance: corresponding A-ID in the source register. Evidence is historical unless a row explicitly says it was inspected or tested in this session. An observed working subcheck does not complete a larger redesign requirement. Source risks are not reproduced user-facing failures.
 
 ## Evidence and resolution rules
 
 **Baseline observation** records a visual/geometry result under stated conditions. **Source finding** records inspected code without asserting a runtime failure. **Reproduced issue** requires saved steps/results. **Proposed fix** has scope/tests but no code applied. **Implemented fix** requires a diff. **Tested resolution** additionally requires relevant passing checks at the changed revision. These labels must not be interchanged.
 
-Corrective review at `22b42d8`: no application defect is marked resolved. A56 records a successful historical local baseline, not redesign/CI completion. A01/A06/A29/A55 have saved runtime evidence; A26 has confirmed inclusive-query overlap, without proof that every 900px layout is visually broken. P3 concept defects are documented in [comparison](design/concepts/comparison.md), not substituted for original A-ID acceptance criteria. All A01–A76, D01–D06 and S01–S08 remain below; the linked V4 register retains their acceptance criteria unchanged.
+Historical corrective review at `22b42d8`: no application defect was marked resolved. A56 records a successful historical local baseline, not redesign/CI completion. A01/A06/A29/A55 have saved runtime evidence; A26 has confirmed inclusive-query overlap, without proof that every 900px layout is visually broken. P3 concept defects are documented in [comparison](design/concepts/comparison.md), not substituted for original A-ID acceptance criteria. All A01–A76, D01–D06 and S01–S08 remain below; the linked V4 register retains their acceptance criteria unchanged.
 
 | ID | Priority | Primary phase | Implementation state | Current evidence classification and result | Reference |
 |---|---|---|---|---|---|
@@ -37,23 +37,23 @@ Corrective review at `22b42d8`: no application defect is marked resolved. A56 re
 | A23 | P1 | 5 | Not started | Source reviewed: Progress uses Lenis; resize/end runtime checks pending. | [Evidence](../src/hooks/motion/progress.ts) |
 | A24 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A25 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A26 | P0 | 4 | Not started | Source risk: Both desktop min-width and tablet max-width include 900px; runtime measurements saved. | [Evidence](../src/app/globals.css) |
-| A27 | P0 | 4 | Not started | Source risk: Phone portrait is fixed at 460px; screenshots captured. | [Evidence](../src/components/Hero.tsx) |
-| A28 | P0 | 4 | Not started | Source risk: Phone surname top is fixed at 370px. | [Evidence](../src/components/Hero.tsx) |
-| A29 | P0 | 4 | Not started | Observed failure: Hero resume has no layout at 320,390,768,900px; links elsewhere remain. | [Evidence](evidence/phase-1/responsive-measurements.json) |
-| A30 | P0 | 4 | Not started | Observed existing layout: Six dock actions retained; target rectangles saved; touch usability not proven. | [Evidence](evidence/phase-1/responsive-measurements.json) |
-| A31 | P0 | 4 | Not started | Source risk: No safe-area environment padding in existing dock. Physical iOS untested. | [Evidence](../src/components/Navigation.tsx) |
-| A32 | P1 | 4 | Not started | Observed working, partial: Dock fits at 1366x600; wider height/zoom matrix pending. | [Evidence](evidence/phase-1/responsive-measurements.json) |
-| A33 | P0 | 4 | Not started | Observed geometry: Dock element bounds recorded; pseudo-element touch extensions require separate evaluation. | [Evidence](evidence/phase-1/responsive-measurements.json) |
-| A34 | P0 | 4 | Not started | Source risk: Overflow is globally hidden and scrollbars removed; sampled document width alone cannot disprove clipping. | [Evidence](../src/app/globals.css) |
-| A35 | P1 | 4 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A36 | P0 | 4 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A37 | P0 | 4 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
+| A26 | P0 | 4 | Tested locally | Non-overlapping 899/900 boundaries; width and dock samples pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A27 | P0 | 4 | Tested locally | Fluid phone portrait height; approved 390 geometry preserved, 320 bounds pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A28 | P0 | 4 | Tested locally | Surname offset derives from portrait height; sampled bounds pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A29 | P0 | 4 | Tested locally | Persistent native hero/menu resume; PDF response and no-JS access pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A30 | P0 | 4 | Tested locally | Compact dock has five actions plus native More; keyboard and touch-layout emulation pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A31 | P0 | 4 | Implemented; device QA open | Safe-area env and content clearance implemented; emulated focus clearance passes. Physical iOS remains Phase 7. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A32 | P1 | 4 | Tested locally | Dock fits 519/520 and 719/720 height boundaries; correct side/compact mode. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A33 | P0 | 4 | Tested locally | Visible dock control boxes at least 44x44 across matrix; physical tap testing remains. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A34 | P0 | 4 | Tested locally | Native scrollbars restored; no document overflow in matrix and enlarged-text reflow. Actual zoom remains. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A35 | P1 | 4 | Tested locally | Content-based stacked layouts tested at 320, 390, 600 and 768; reading order preserved. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A36 | P0 | 4 | Tested locally | Bounded closing type and wrapping pass narrow/enlarged-text reflow. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A37 | P0 | 4 | Tested locally | Closing actions in normal layout, no absolute arrow collision in saved exports. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A38 | P0 | 1 | Not started | Partially tested: Six viewport overrides and chapter captures; actual touch, iOS and Android untested. | [Evidence](evidence/phase-1/responsive-measurements.json) |
 | A39 | P1 | 6 | Not started | Measured; review pending: Natural and rendered image widths recorded at six sizes; DPR quality needs review. | [Evidence](evidence/phase-1/responsive-measurements.json) |
-| A40 | P1 | 4 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A41 | P0 | 2 | Not started | Content draft ready: Resume-based experience wording prepared; section is not implemented. | [Evidence](content/copy.md) |
-| A42 | P1 | 2 | Not started | Structure draft ready: Six chapters/seven anchors mapped; About/Education share light canvas in proposal. | [Evidence](content/content-map.md) |
+| A40 | P1 | 4 | Verified | Owner approved removing two unused images; no code references found; post-removal build passes. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A41 | P0 | 2 | Implemented; proof limits retained | Two permitted Experience stories implemented; employer confirmed D022. No confidential or expanded claims. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A42 | P1 | 2 | Tested locally | Six alternating chapters, seven anchors; Education shares About canvas. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A43 | P0 | 2 | Not started | Owner availability confirmed: Open to both roles; chosen resume facts in draft; PDF policy/contact currency review remains. | [Evidence](content/content-map.md) |
 | A44 | P1 | 6 | Not started | Flagship content brief ready: PrepStack proposed as flagship; media/scene implementation remains later work. | [Evidence](content/assets.md) |
 | A45 | P1 | 6 | Not started | Outlines ready, routes absent: Three case outlines prepared, not published or implemented pages. | [Evidence](content/case-study-outlines.md) |
@@ -64,12 +64,12 @@ Corrective review at `22b42d8`: no application defect is marked resolved. A56 re
 | A50 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A51 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A52 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A53 | P1 | 4 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A54 | P1 | 4 | Not started | Source risk: Year, colors and labels repeated in JSX/config. | [Evidence](../src/components/Hero.tsx) |
-| A55 | P0 | 4 | Not started | Observed failure: Denial message correct; repeat copy resets early. Tool clipboard mismatch remains inconclusive. | [Evidence](evidence/phase-1/followup-interactions.json) |
+| A53 | P1 | 4 | Verified | Existing focused SelectedWork/ProjectMedia reused; exhaustive typed project/case IDs; type/build pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A54 | P1 | 4 | Implemented | Navigation labels centralized; shared site year replaces fixed hero year and footer duplication; visual tokens retained. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A55 | P0 | 4 | Tested locally | Mocked exact clipboard success, denial, repeated reset and live feedback pass. Native mailto preserved. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A56 | P0 | 7 | Verified | Verified local baseline: Lint, TypeScript and production build exited 0; CI is separate. | [Evidence](evidence/phase-1/build.log) |
-| A57 | P0 | 7 | Not started | Confirmed absent: No committed interaction regression suite; baseline artifacts now exist. | [Evidence](../package.json) |
-| A58 | P0 | 7 | Not started | Partially tested: 27 forward Tab samples; three hidden targets. Corrective Edge checks sampled reduced-motion load, actual JS-disabled reading and 200% zoom; runtime preference, full reflow and SR remain open. No resolution. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
+| A57 | P0 | 7 | Phase 4 coverage added | Committed Playwright/axe fixtures; 29 local checks pass. Later motion/cross-browser suite remains open. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A58 | P0 | 7 | Partial local verification | No axe violations in tagged scans; keyboard traversal passes. Manual screen reader/physical devices remain. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A59 | P0 | 7 | Not started | Untested: No Lighthouse, performance traces, or field CWV results collected. | [Evidence](evidence/phase-1/BASELINE.md) |
 | A60 | P0 | 7 | Not started | Confirmed absent: No CI workflow in starting commit. | [Evidence](evidence/phase-1/inventory.json) |
 | A61 | P1 | 7 | Not started | Source reviewed: Sitemap date remains 2026-10-03; update policy pending. | [Evidence](../src/app/sitemap.ts) |
@@ -78,20 +78,20 @@ Corrective review at `22b42d8`: no application defect is marked resolved. A56 re
 | A64 | P0 | 7 | Not started | Owner decision needed: PDF header checked; indexing policy needs owner choice, not an automatic privacy fix. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A65 | P1 | 7 | Not started | Headers recorded: Response headers saved; absence is not an exploit finding. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A66 | P0 | 1 | Not started | Partially tested: HTTP results and native anchors tested; project auth workflows not tested. | [Evidence](evidence/phase-1/endpoint-results.json) |
-| A67 | P0 | 4 | Not started | Partially tested: Actual Edge JavaScript-disabled load retained name/role/Work/résumé/project headings; copy inert. Earlier CSP/image-failure fixtures retained; complete fallback coverage unverified. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
+| A67 | P0 | 4 | Tested locally; release scope open | No-JS text/native links/disclosures and blocked media/font fallbacks pass. Forced error-boundary retry/offline remain untested. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A68 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A69 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A70 | P0 | 2 | Not started | Resume scope retained: No private employer records/source/screens accessed; working public-safe content authorized; no private employer access. | [Evidence](content/copy.md) |
 | A71 | P1 | 7 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A72 | P1 | 1 | Not started | Partially complete: Existing redesign branch verified; preview protection/rollback remain later release work. | [Evidence](evidence/phase-1/inventory.json) |
 | A73 | P2 | 8 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A74 | P0 | 4 | Not started | Partially tested: Skip link focus confirmed; redesigned More menu not yet implemented. | [Evidence](evidence/phase-1/keyboard-results.json) |
+| A74 | P0 | 4 | Tested locally | More menu Escape, selection, outside pointer, focus return, skip link and dock focus clearance pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A75 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A76 | P1 | 6 | Not started | Claim ledger prepared: Sources, review dates, limits and next checks recorded; full verification/maintenance remains. | [Evidence](content/evidence.md) |
 
 ## New implementation tasks, separate from original audit findings
 
-Owner: unassigned. Status: Not started for all tasks below. Evidence/PR: pending. Acceptance is in the master plan Appendix C and referenced motion/QA specifications. These are feature tasks, not newly discovered defects.
+Phase 4 owner: Codex. D01: runtime stack audited; optional 3D compatibility/chunk integration deliberately remains gated to the Phase 5 pilot, with no 3D package installed. D02/S02: authentic normal-flow poster and accessible 2D example implemented and locally checked; no pin or renderer. Other task states remain with their respective phase records. Evidence/PR: pending. Acceptance is in the master plan Appendix C and referenced motion/QA specifications. These are feature tasks, not newly discovered defects.
 
 | ID | Phase | Scope |
 |---|---|---|
@@ -115,4 +115,4 @@ E01-E11 proof checks remain unverified; use the master plan evidence queue in Ph
 
 ## Signature delivery checkpoint
 
-See [quality record](design/quality-review.md) and [handoff](design/handoff.md). Actual page/case/state work and 35 motion cards exist; lint/type/build and 12 functional/static checks pass. This does not close any original audit item without its acceptance test. Original hero film, full reflow/input/motion coverage, project evidence, exact fonts/reference comparison and owner approval remain open. Existing A/D/S identifiers and historical findings are retained.
+See [quality record](design/quality-review.md) and [handoff](design/handoff.md). Actual page/case/state work and 35 motion cards exist; lint/type/build and 12 functional/static checks pass. This does not close any original audit item without its acceptance test. Current design approval is D029, fonts are installed, and Phase 4 exports/input checks are saved in evidence/phase-4. Original continuous hero film, missing reference-image comparison, full motion/device/performance coverage and project evidence remain open. Existing A/D/S identifiers and historical findings are retained.

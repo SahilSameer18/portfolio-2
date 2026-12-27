@@ -15,6 +15,7 @@ const { personal, skills } = portfolioData;
 
 export const site = {
   url: SITE_URL,
+  year: new Date().getFullYear(),
   fullName: 'Sahil Sameer Siddique',
   alternateName: 'Sahil Sameer',
   /** Visible H1 shows "SAHIL"; this completes the name for crawlers and screen readers. */

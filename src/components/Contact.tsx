@@ -18,7 +18,7 @@ export function Contact() {
     </div>
     </div>
     <footer className="signature-footer">
-    <span>© {new Date().getFullYear()} {site.fullName}</span>
+    <span>© {site.year} {site.fullName}</span>
     <a className="editorial-link" href="#home">Back to top ↑</a>
     </footer>
     </section>;

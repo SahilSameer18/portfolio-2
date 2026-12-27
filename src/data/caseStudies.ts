@@ -1,3 +1,5 @@
+import type { ProjectId } from '@/types/portfolio';
+
 export interface CaseStudy {
   promise: string;
   context: string;
@@ -7,10 +9,10 @@ export interface CaseStudy {
   decisions: { title: string; choice: string; tradeoff: string; evidence: string }[];
   limits: string;
   source: string;
-  next: string;
+  next: ProjectId;
 }
 
-export const caseStudies: Record<string, CaseStudy> = {
+export const caseStudies: Record<ProjectId, CaseStudy> = {
   prepstack: {
     promise: 'A study plan that fits the time you have.',
     context: 'Interview material is scattered across problem lists, notes and practice sessions. The harder part can be deciding what to study today, especially when the time available changes.',

@@ -25,8 +25,10 @@ export function initSmoothScroll(smooth = true) {
 
   const onAnchorClick = (event: MouseEvent) => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const anchor = event.target instanceof Element && event.target.closest('a[href^="#"]');
-    if (anchor) stopWheelInertia();
+    const anchor = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[href]');
+    if (!anchor) return;
+    const destination = new URL(anchor.href);
+    if (destination.origin === location.origin && destination.pathname === location.pathname && destination.hash) stopWheelInertia();
   };
   document.addEventListener('click', onAnchorClick);
   window.addEventListener('popstate', stopWheelInertia);

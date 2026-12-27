@@ -15,7 +15,7 @@ export const Hero: React.FC = () => {
     scroll: 'SCROLL TO EXPLORE',
     photoCaption: 'SYSTEMS. DATABASES. SCALE.',
     photoAlt: 'Sahil Sameer Siddique portrait',
-    portfolioYear: 'PORTFOLIO / 2026',
+    portfolioYear: `PORTFOLIO / ${site.year}`,
   };
 
   return (
@@ -74,7 +74,7 @@ export const Hero: React.FC = () => {
         </div>
 
         <figure
-          className="group relative z-1 m-0 h-[570px] w-full [align-self:start] wide:h-[680px] tablet:h-[500px] phone:order-0 phone:ml-auto phone:h-[460px] phone:w-[84%]"
+          className="group relative z-1 m-0 h-[570px] w-full [align-self:start] wide:h-[680px] tablet:h-[500px] phone:order-0 phone:ml-auto phone:h-[var(--hero-photo-height)] phone:w-[84%]"
           data-motion="hero-photo"
         >
           <Image
@@ -119,7 +119,7 @@ export const Hero: React.FC = () => {
         </div>
 
         <div
-          className="pointer-events-none absolute inset-x-0 bottom-[7px] z-[2] text-center font-display text-[length:clamp(90px,20vw,325px)] font-extrabold leading-none tracking-[.025em] text-ink [-webkit-text-stroke:3px_var(--color-paper)] [paint-order:stroke_fill] [text-shadow:0_2px_8px_#eeeae140] tablet:bottom-[25px] tablet:text-[20vw] phone:-inset-x-[3%] phone:bottom-auto phone:top-[370px] phone:text-[21vw]"
+          className="pointer-events-none absolute inset-x-0 bottom-[7px] z-[2] text-center font-display text-[length:clamp(90px,20vw,325px)] font-extrabold leading-none tracking-[.025em] text-ink [-webkit-text-stroke:3px_var(--color-paper)] [paint-order:stroke_fill] [text-shadow:0_2px_8px_#eeeae140] tablet:bottom-[25px] tablet:text-[20vw] phone:-inset-x-[3%] phone:bottom-auto phone:top-[calc(var(--hero-photo-height)-90px)] phone:text-[21vw]"
           data-motion="hero-surname"
           aria-hidden="true"
         >

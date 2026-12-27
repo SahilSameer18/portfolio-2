@@ -18,6 +18,8 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
+**Phase 4 — Verified local functional acceptance (Codex).** Focused fixes and 29 browser checks complete; build/lint/types pass after owner dependency updates and approved unused-asset removal. [Task results](PHASE_4.md) · [Evidence](evidence/phase-4/RESULTS.md). Phase 5–8 and earlier missing film/reference gates are not closed by this result.
+
 D029: owner accepted the current design at 8b7814d and authorized moving forward after the manual checklist. Continue remaining Phase 4 static implementation/verification; do not repeat completed design. Owner-reported acceptance is separate from formal missing exports/reference/hero-film and runtime evidence.
 
 
@@ -30,7 +32,7 @@ D024 authorizes actual application implementation now; prior review-only/Gate B 
 | 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
 | 2 | Working preparation complete; revised copy/evidence ready for review | Ready for review |
 | 3 | Visual concepts, layouts, motion storyboards | Design accepted; evidence follow-up open |
-| 4 | Stable responsive implementation | In progress |
+| 4 | Stable responsive implementation | Verified local functional acceptance |
 | 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
 | 6 | Case studies and professional proof | Not started |
 | 7 | Performance, accessibility, SEO, complete QA | Not started |
@@ -38,7 +40,7 @@ D024 authorizes actual application implementation now; prior review-only/Gate B 
 
 Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 3: [canonical task state](PHASE_3.md) and [handoff](design/handoff.md). System/state boards, 35 cards and six flagship boundaries are created; actual homepage/cases exist. Signature PNG comparison and updated font-metric review, final responsive/input exports, hero film and owner approval remain open. Verification: lint/type/build pass and 13 functional/static checks pass. Do not mark Phase 3 complete or advance further from the existence of these files.
+Phase 3: [canonical design records](PHASE_3.md) and [handoff](design/handoff.md). Owner acceptance recorded in D029; boards/cards/boundaries retained. Phase 4 now adds actual current responsive exports and input tests. Missing Signature PNG comparison, original continuous film and later runtime/evidence gates stay open; no whole release-test completion inferred.
 
 Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 

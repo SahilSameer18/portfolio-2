@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { initActiveSection } from '@/hooks/motion/activeSection';
 import { portfolioData } from '@/data/portfolioData';
-const chapters = [['home', 'Home'], ['work', 'Work'], ['experience', 'Experience'], ['skills', 'Expertise'], ['about', 'About'], ['education', 'Education'], ['contact', 'Contact']] as const;
+import { chapters } from '@/config/chapters';
 export function Navigation() {
     const pathname = usePathname();
     const menu = useRef<HTMLDetailsElement>(null);

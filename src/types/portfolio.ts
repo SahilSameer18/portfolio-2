@@ -1,7 +1,9 @@
 import type { StaticImageData } from "next/image";
 
+export type ProjectId = 'prepstack' | 'inforge' | 'vaultdrive';
+
 export interface Project {
-  id: string;
+  id: ProjectId;
   number: string;
   kicker: string;
   badge: string;

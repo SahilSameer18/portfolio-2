@@ -1,5 +1,15 @@
 # Current portfolio handoff
 
+## Current result — Phase 4 local functional acceptance verified
+
+Approved six-chapter design, original portrait/intro choreography, Barlow name, eight skills and SS side dock preserved. Fixed overlapping responsive boundaries, narrow-phone portrait/name positioning, native scrollbar access and same-page anchor inertia; case dock now follows its visible chapter palette. Copy/diagram enhancements stay disabled until hydrated with native/text alternatives. Typed shared chapter IDs and exhaustive case destinations added. Two unused images removed with explicit owner approval.
+
+**Checks:** production build, lint and TypeScript exit 0 on the owner's updated Next 16.5.3/React 19.3.0. **29 browser checks pass**, including 14 viewport/height samples, keyboard/menu/history, copy denial/repeat, no JS, failed fonts/images, touch/enlarged-text reflow, three case shells and automated accessibility scans. [Results, logs and exports](evidence/phase-4/RESULTS.md) · [Phase 4 tasks](PHASE_4.md).
+
+**Next:** Phase 5 remains Not started. Preserve/capture continuous original hero references before any intro refactor; carry remaining motion and release gates forward. No 3D/runtime package, commit, push or deployment. The owner ran dependency security updates; preserve the lockfile. Owner's terminal reports zero vulnerabilities; post-update functionality is independently tested, not a new independent security audit.
+
+This completes local Phase 4 functional acceptance, not exhaustive Phase 7/device/performance/project testing. Missing reference PNGs/original continuous film remain open. Full details and font budget limitation are in the results report.
+
 ## Expertise adjustment — implemented and checked
 
 All eight categories from portfolioData.skills are visible again, in two columns on desktop and one on phone. Repetitive capability paragraphs removed. Existing VaultDrive file journey is a compact native disclosure below the skills, closed by default, with plus/minus indication. No dependencies or new claim/data changes. Lint and production build (including TypeScript) pass; generated SSR checked for all eight categories, reading order and closed disclosure. Browser visual/input checks were not rerun for this focused change.
@@ -8,7 +18,7 @@ All eight categories from portfolioData.skills are visible again, in two columns
 
 Owner accepted the current design at `8b7814d` after the manual checklist and authorized moving forward (D029). Treat this as owner-reported review, not independently reproduced matrix results. Current design includes Barlow Condensed hero name, reduced type/spacing, laptop SS side dock and all eight skills with an optional compact file journey.
 
-**Next: finish existing V5 Phase 4 static implementation and verification.** No repeat design/concept work. Missing reference comparisons/complete exports, continuous original hero film and formal runtime/project evidence remain open. No further hero-motion changes before recording/comparison. No new dependencies, advanced scene work or deployment.
+This earlier checkpoint authorized Phase 4, now locally verified above. No repeat design/concept work. Current application exports are saved; missing original reference comparisons, continuous original hero film and later runtime/project evidence remain open. No further hero-motion changes before recording/comparison.
 
 ## Earlier results (historical verification)
 
@@ -43,11 +53,11 @@ Downloaded and connected licensed Bodoni Moda, Newsreader and Courier Prime usin
 | 1 | Open: continuous hero film and remaining baseline/accessibility checks |
 | 2 | Working content/evidence preparation retained; publication and project proof limits remain |
 | 3 | Current design accepted by owner (D029); missing archival/reference/runtime evidence remains open |
-| 4 | Actual functional source work started under explicit D024 authorization; not a completed phase or design approval |
+| 4 | Local functional acceptance verified; 29 browser checks, build/lint/types pass; later release gates remain open |
 | 5–8 | Not started; no optional renderer/advanced scene or release work |
 
-Next action is the outstanding visual-input/export/verification gate, not another plan or design direction. No further phase expansion or deployment. Employer remains the D022-confirmed Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present; refresh before publication. Product-working assumption is design-only, not a new runtime pass; Render checks remain set aside.
+Current next action is recorded at the top; this section retains earlier verification history. Employer remains D022-confirmed Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present; refresh before publication. Product-working assumption is design-only, not a new runtime pass; Render checks remain set aside.
 
 ## History
 
-Superseded handoffs remain in [Git history](https://github.com/SahilSameer18/portfolio-2/blob/fb4149926656b33270f63e03d670e14ca545be21/improve/STATUS.md), baseline evidence, original concept artifacts and DECISIONS. Current task state is owned by PHASE_3.md; V3 owns detailed design, V5 owns the eight-phase roadmap.
+Superseded handoffs remain in [Git history](https://github.com/SahilSameer18/portfolio-2/blob/fb4149926656b33270f63e03d670e14ca545be21/improve/STATUS.md), baseline evidence, original concept artifacts and DECISIONS. PHASE_3.md owns design evidence; PHASE_4.md owns the completed local foundation checks. V3 owns detailed design, V5 the eight-phase roadmap.

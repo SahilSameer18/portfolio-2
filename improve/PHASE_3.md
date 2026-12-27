@@ -11,6 +11,8 @@ D029 records acceptance of the current actual design at `8b7814d`, after owner-r
 
 ## Canonical task state
 
+Phase 4 follow-through: [current application exports and checks](evidence/phase-4/RESULTS.md) now cover desktop/tablet/phone homepage, all three cases, keyboard/menu/copy-denial/fallback and automated accessibility scenarios. These close the earlier local capture/input gaps only to the scope in that report; missing original reference PNGs/continuous hero film and later motion/device verification remain open. Phase 4 completion does not certify every Phase 3 or release gate.
+
 | Task | Current state | Concrete result / remaining gate |
 |---|---|---|
 | P3-00 | Verified historical planning | Existing sequence retained; no new planning loop |
@@ -19,7 +21,7 @@ D029 records acceptance of the current actual design at `8b7814d`, after owner-r
 | P3-03 | Foundation selection Verified; corrections partial | A+ approved D022, Signature selected D023; twelve corrections reviewed in quality record; no second selection gate |
 | P3-04 | In progress — visual font review pending | Canonical system.md, actual CSS snapshot, light/dark component guide and measured contrast created; actual fonts/licenses/provenance downloaded and connected under D027; new font-metric review pending |
 | P3-05 | In progress — final exports incomplete | Actual six-chapter homepage, seven anchors, gallery, dossier, 2D exhibit, About/Education and Contact built; final desktop/phone/tablet/narrow/short/reference comparison not complete |
-| P3-06 | In progress — full state/input/export verification open | Three actual SSR case routes, next/back/source, decision/evidence content, native disclosures, diagram, copy/image-error/404/route-retry states; full responsive exports and keyboard/denied-copy coverage incomplete |
+| P3-06 | Local exports/input checks added; complete review open | Three SSR cases and current responsive exports; keyboard, denied/repeated copy, diagram, media fallback and 404 checks pass in Phase 4. Forced error-boundary retry, full motion/device/state/reference verification remain open |
 | P3-07 | Ready for review with protected-reference gap | 35 individual cards, three-frame strips, timing, ownership, interruption, touch/reduced/static/failure, cleanup, budgets and T IDs. M01/M02 original start/midpoint footage still missing; no running-animation pass |
 | P3-08 | Ready for review, public-poster design | Five-shot story at six boundaries, authentic poster, normal-flow fallback, conditional desktop pin/renderer budgets and cleanup; authenticated feature stills remain evidence-gated |
 | P3-09 | Partial verification | Lint/type/build pass; 13 functional/static checks pass, seven normal-text color pairs pass; limited Edge observations and anchor-focus fix; final browser matrix incomplete |

@@ -9,6 +9,7 @@ Start here when returning to the redesign. This folder holds the plan and a smal
 | [PHASE_2.md](PHASE_2.md) | What is the content work status, output and review gate? |
 | [Concept pictures](design/concepts/gallery.html) | Where are the three visual studies and 27 frames? |
 | [PHASE_3.md](PHASE_3.md) | How will concepts, responsive layouts, motion storyboards and design approval be prepared? |
+| [PHASE_4.md](PHASE_4.md) | What foundation work was completed and which local checks passed? |
 | [Homepage copy](content/copy.md) | What text is proposed for the six chapters? |
 | [Content map](content/content-map.md) | What facts, audiences, anchors and routes support the draft? |
 | [Evidence ledger](content/evidence.md) | Which project claims are supported, limited or excluded? |
@@ -22,7 +23,7 @@ Start here when returning to the redesign. This folder holds the plan and a smal
 
 ## Signature Edition outputs
 
-[Current handoff](design/handoff.md), [system](design/system.md), [35 motion cards](design/motion-storyboard.md), [quality/results](design/quality-review.md), [manifest](design/deliverables-manifest.json). Complete Phase 3 approval is pending; see STATUS for blocked visual inputs and incomplete browser exports.
+[Current handoff](design/handoff.md), [system](design/system.md), [35 motion cards](design/motion-storyboard.md), [quality/results](design/quality-review.md), [manifest](design/deliverables-manifest.json). Owner accepted the current design (D029). Phase 4 local functional checks pass; [results and responsive exports](evidence/phase-4/RESULTS.md). Earlier reference/film and later motion/device/evidence/release gates remain open.
 
 ## How we maintain this
 

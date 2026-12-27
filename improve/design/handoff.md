@@ -1,6 +1,6 @@
 # Signature Edition visual handoff
 
-**State:** Deliverable package prepared; Phase 3 remains open for missing reference images, updated font-metric review, complete browser exports/testing and owner approval. [V3](../PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md) controls remaining creative detail; [V5](../PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md) is the owner-confirmed master. Earlier A+/A/B/C files remain history. No new direction, package, commit, push or deployment.
+**State:** Current design accepted by owner (D029); Phase 4 local functional acceptance verified with 29 browser checks and build/lint/types. [Current application exports/results](../evidence/phase-4/RESULTS.md). Missing original reference PNG comparison and continuous hero film remain open, along with later motion/device/evidence/release gates. [V3](../PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md) controls creative detail subject to recorded owner refinements; [V5](../PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md) is the master. Earlier concepts remain history. No new creative direction, production package, commit, push or deployment.
 
 ## Open the work
 

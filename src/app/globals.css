@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
-/* Breakpoints follow the original design: desktop-first, 900px and 600px. */
-@custom-variant tablet (@media (max-width: 900px));
-@custom-variant phone (@media (max-width: 600px));
+/* Non-overlapping boundaries match the Signature chapter layouts. */
+@custom-variant tablet (@media (max-width: 899px));
+@custom-variant phone (@media (max-width: 599px));
 @custom-variant desk (@media (min-width: 900px));
 @custom-variant wide (@media (min-width: 1500px));
 
@@ -34,8 +34,6 @@
 @layer base {
   html {
     scroll-padding-top: 24px;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
   }
 
   /* Fine paper grain: a tiny noise tile, 3-7% opacity, painted once as a background (no blend modes, no repaint on scroll). */
@@ -51,8 +49,6 @@
     font-family: var(--font-sans);
     font-size: 16px;
     overflow-x: visible;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
@@ -62,13 +58,6 @@
   h2,
   h3 {
     text-wrap: balance;
-  }
-
-  html::-webkit-scrollbar,
-  body::-webkit-scrollbar {
-    width: 0;
-    height: 0;
-    display: none;
   }
 
   a {

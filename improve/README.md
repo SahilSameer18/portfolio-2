@@ -7,6 +7,8 @@ Start here when returning to the redesign. This folder holds the plan and a smal
 | [STATUS.md](STATUS.md) | Where are we, what is blocked, and what is the next action? |
 | [TASKS.md](TASKS.md) | What needs doing, what is underway, and how will we know it is finished? |
 | [PHASE_2.md](PHASE_2.md) | What is the content work status, output and review gate? |
+| [Concept pictures](design/concepts/gallery.html) | Where are the three visual studies and 27 frames? |
+| [PHASE_3.md](PHASE_3.md) | How will concepts, responsive layouts, motion storyboards and design approval be prepared? |
 | [Homepage copy](content/copy.md) | What text is proposed for the six chapters? |
 | [Content map](content/content-map.md) | What facts, audiences, anchors and routes support the draft? |
 | [Evidence ledger](content/evidence.md) | Which project claims are supported, limited or excluded? |

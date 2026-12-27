@@ -129,3 +129,19 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Proceed using the proposed working content, page order/navigation and resume-based experience scope. Close content-preparation tasks after validation; do not repeat the same preference questionnaire.
 - **Why:** The user authorized moving ahead with a concrete reviewable package, while unverified claims are already excluded or qualified.
 - **Consequence:** Phase 2 is complete as preparation, not site implementation, publication, independent fact audit or project runtime verification. Future corrections remain possible. Phase 1 opening-capture/motion/zoom and later technical/media/privacy/QA gates stay visible. No automatic Phase 3 implementation or deployment begins.
+
+## D017 - Plan visual design with two concrete review gates
+
+- **Status:** Planning authorized; design execution not started.
+- **Source:** Owner requested the end-to-end Phase 3 plan following the master plan, with maintained docs and easy explanations.
+- **Decision:** Plan all three original concept studies, then owner selection, a canonical visual system, complete responsive homepage/case/state designs, M01-M35 storyboards and a full approved handoff. A is recommended by the master plan but is not silently selected. Preserve the opening in all concepts.
+- **Why:** Concrete comparable concepts and complete layouts let the owner make informed creative decisions before implementation.
+- **Consequence:** PHASE_3.md owns detailed tasks. Content-phase authorization does not approve a new visual direction. Original continuous capture remains needed for hero-motion comparison; static design work can preserve the existing final composition. No concepts, app changes, assets, dependencies or deployment were produced in this planning task.
+
+## D018 - Present three review prototypes before selecting a design
+
+- **Status:** Three studies created; no direction selected.
+- **Source:** Owner requested Phase 3 execution, three concepts and pictures in chat, then requested faster and simpler presentation.
+- **Decision:** Keep original Home as a frozen static reference, vary Work/Experience structurally, and export 27 viewport frames. Show three direct pictures; pause further work for selection.
+- **Why:** Let the owner compare concrete visuals without altering the site or spending effort on an unselected direction.
+- **Consequence:** Review artifacts use existing images/build fonts, no new dependency, app change or animation rewrite. Detailed design waits. No commit/push/deploy. Keep future explanations short.

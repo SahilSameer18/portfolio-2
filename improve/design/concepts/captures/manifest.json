@@ -1,0 +1,596 @@
+{
+  "kind": "Static concept study viewport screenshots; desktop browser overrides, not physical devices or motion tests.",
+  "checks": [
+    {
+      "variant": "A",
+      "section": "home",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/A-home-desktop.jpg",
+      "documentHeight": 1006,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "A",
+      "section": "work",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/A-work-desktop.jpg",
+      "documentHeight": 935,
+      "fonts": "loaded",
+      "heading": "Selectedprojects.",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "A",
+      "section": "experience",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/A-experience-desktop.jpg",
+      "documentHeight": 900,
+      "fonts": "loaded",
+      "heading": "Building softwarefor everyday workflows.",
+      "height": 900,
+      "images": [],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "B",
+      "section": "home",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/B-home-desktop.jpg",
+      "documentHeight": 1006,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "B",
+      "section": "work",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/B-work-desktop.jpg",
+      "documentHeight": 900,
+      "fonts": "loaded",
+      "heading": "Selectedprojects.",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "B",
+      "section": "experience",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/B-experience-desktop.jpg",
+      "documentHeight": 900,
+      "fonts": "loaded",
+      "heading": "Building softwarefor everyday workflows.",
+      "height": 900,
+      "images": [],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "C",
+      "section": "home",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/C-home-desktop.jpg",
+      "documentHeight": 1006,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "C",
+      "section": "work",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/C-work-desktop.jpg",
+      "documentHeight": 1054,
+      "fonts": "loaded",
+      "heading": "Selected projects.",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "C",
+      "section": "experience",
+      "requested": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "file": "captures/C-experience-desktop.jpg",
+      "documentHeight": 900,
+      "fonts": "loaded",
+      "heading": "Building software foreveryday workflows.",
+      "height": 900,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1086
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "variant": "A",
+      "section": "home",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/A-home-phone.jpg",
+      "documentHeight": 1266,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "A",
+      "section": "work",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/A-work-phone.jpg",
+      "documentHeight": 1179,
+      "fonts": "loaded",
+      "heading": "Selectedprojects.",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "A",
+      "section": "experience",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/A-experience-phone.jpg",
+      "documentHeight": 1046,
+      "fonts": "loaded",
+      "heading": "Building softwarefor everyday workflows.",
+      "height": 844,
+      "images": [],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "B",
+      "section": "home",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/B-home-phone.jpg",
+      "documentHeight": 1266,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "B",
+      "section": "work",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/B-work-phone.jpg",
+      "documentHeight": 1049,
+      "fonts": "loaded",
+      "heading": "Selectedprojects.",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "B",
+      "section": "experience",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/B-experience-phone.jpg",
+      "documentHeight": 1054,
+      "fonts": "loaded",
+      "heading": "Building softwarefor everyday workflows.",
+      "height": 844,
+      "images": [],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "C",
+      "section": "home",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/C-home-phone.jpg",
+      "documentHeight": 1266,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "C",
+      "section": "work",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/C-work-phone.jpg",
+      "documentHeight": 1139,
+      "fonts": "loaded",
+      "heading": "Selected projects.",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "C",
+      "section": "experience",
+      "requested": {
+        "name": "phone",
+        "width": 390,
+        "height": 844
+      },
+      "file": "captures/C-experience-phone.jpg",
+      "documentHeight": 1068,
+      "fonts": "loaded",
+      "heading": "Building software foreveryday workflows.",
+      "height": 844,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1086
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "variant": "A",
+      "section": "home",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/A-home-short.jpg",
+      "documentHeight": 982,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "A",
+      "section": "work",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/A-work-short.jpg",
+      "documentHeight": 816,
+      "fonts": "loaded",
+      "heading": "Selectedprojects.",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "A",
+      "section": "experience",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/A-experience-short.jpg",
+      "documentHeight": 768,
+      "fonts": "loaded",
+      "heading": "Building softwarefor everyday workflows.",
+      "height": 768,
+      "images": [],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "B",
+      "section": "home",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/B-home-short.jpg",
+      "documentHeight": 982,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "B",
+      "section": "work",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/B-work-short.jpg",
+      "documentHeight": 768,
+      "fonts": "loaded",
+      "heading": "Selectedprojects.",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "B",
+      "section": "experience",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/B-experience-short.jpg",
+      "documentHeight": 768,
+      "fonts": "loaded",
+      "heading": "Building softwarefor everyday workflows.",
+      "height": 768,
+      "images": [],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "C",
+      "section": "home",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/C-home-short.jpg",
+      "documentHeight": 982,
+      "fonts": "loaded",
+      "heading": "SAHIL Sameer Siddique — Backend-Focused Full Stack Developer",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1402
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "C",
+      "section": "work",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/C-work-short.jpg",
+      "documentHeight": 927,
+      "fonts": "loaded",
+      "heading": "Selected projects.",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1434
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    },
+    {
+      "variant": "C",
+      "section": "experience",
+      "requested": {
+        "name": "short",
+        "width": 1366,
+        "height": 768
+      },
+      "file": "captures/C-experience-short.jpg",
+      "documentHeight": 768,
+      "fonts": "loaded",
+      "heading": "Building software foreveryday workflows.",
+      "height": 768,
+      "images": [
+        {
+          "loaded": true,
+          "naturalWidth": 1086
+        }
+      ],
+      "ready": "true",
+      "scrollWidth": 1366,
+      "width": 1366
+    }
+  ]
+}

@@ -12,6 +12,10 @@
 
 For each started task record owner, changed files, checks/results, evidence links, and any approval needed. Use master-plan IDs (A, E, M, T, D, S) when they apply. Links to issues/PRs are optional until the user authorizes those external actions.
 
+## Current authorized action
+
+D024 authorizes actual application implementation now; prior review-only/Gate B start restriction is superseded. Owner: Codex. Functional static homepage/navigation/cases first, preserving original hero. Exact fonts/reference PNGs and remaining design/motion/evidence checks stay open. No deployment/push/commit.
+
 ## Roadmap
 
 | Phase | Outcome | Status |
@@ -19,15 +23,15 @@ For each started task record owner, changed files, checks/results, evidence link
 | 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
 | 2 | Working preparation complete; revised copy/evidence ready for review | Ready for review |
 | 3 | Visual concepts, layouts, motion storyboards | In progress |
-| 4 | Stable responsive implementation | Not started |
+| 4 | Stable responsive implementation | In progress |
 | 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
 | 6 | Case studies and professional proof | Not started |
 | 7 | Performance, accessibility, SEO, complete QA | Not started |
 | 8 | Reviewed preview, approved release, maintenance | Not started |
 
-Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
+Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 3: [PHASE_3.md](PHASE_3.md) owns design work. Owner approved the A+ foundation at `8ebe222` (D022), with twelve corrections before proceeding. Review corrections In progress; P3-04 follows in order. Complete design/handoff approval remains pending. Earlier paused/selection-pending entries below are historical, superseded by D022. Production implementation is not authorized.
+Phase 3: [canonical task state](PHASE_3.md) and [handoff](design/handoff.md). System/state boards, 35 cards and six flagship boundaries are created; actual homepage/cases exist. Exact fonts and Signature PNG comparison, final responsive/input exports, hero film and owner approval remain open. Verification: lint/type/build pass and 12 functional/static checks pass. Do not mark Phase 3 complete or advance further from the existence of these files.
 
 Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 

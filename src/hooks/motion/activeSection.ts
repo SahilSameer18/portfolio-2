@@ -1,42 +1,24 @@
-/** Keeps the dock's visual and accessible current-section state in sync with scrolling. */
-export function initActiveSection(): () => void {
-  const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-motion="dock"] [data-section]')];
-  const sections = links.flatMap((link) => {
-    const section = document.getElementById(link.dataset.section ?? '');
-    return section ? [{ link, section }] : [];
-  });
-  if (!sections.length) return () => {};
-
-  let active: HTMLAnchorElement | undefined;
-  let frame: number | undefined;
-
-  const update = () => {
-    frame = undefined;
-    const viewport = window.innerHeight;
-    const atBottom = window.scrollY > 0 &&
-      window.scrollY + viewport >= document.documentElement.scrollHeight - 1;
-    const next = atBottom
-      ? sections[sections.length - 1].link
-      : sections.findLast(({ section }) => section.getBoundingClientRect().top <= viewport * 0.35)?.link
-        ?? sections[0].link;
-
-    if (next === active) return;
-    active?.removeAttribute('aria-current');
-    next.setAttribute('aria-current', 'location');
-    active = next;
-  };
-
-  const scheduleUpdate = () => {
-    frame ??= requestAnimationFrame(update);
-  };
-  update();
-  window.addEventListener('scroll', scheduleUpdate, { passive: true });
-  window.addEventListener('resize', scheduleUpdate);
-
-  return () => {
-    window.removeEventListener('scroll', scheduleUpdate);
-    window.removeEventListener('resize', scheduleUpdate);
-    if (frame !== undefined) cancelAnimationFrame(frame);
-    active?.removeAttribute('aria-current');
-  };
+/** Scroll-derived location and palette; native anchors/history remain browser-owned. */
+export function initActiveSection(onHomepage = true): () => void {
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('nav [data-section]')];
+    const ids = [...new Set(links.map(link => link.dataset.section))];
+    const sections = ids.flatMap(id => { const section = document.getElementById(id ?? ''); return section ? [section] : []; });
+    let frame: number | undefined;
+    const update = () => {
+        frame = undefined;
+        const atBottom = window.scrollY > 0 && window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+        const section = atBottom ? sections.at(-1) : sections.findLast(item => item.getBoundingClientRect().top <= innerHeight * .35) ?? sections[0];
+        const current = onHomepage ? section?.id ?? 'home' : 'work';
+        document.body.dataset.navTheme = onHomepage ? section?.closest<HTMLElement>('[data-theme]')?.dataset.theme ?? 'light' : 'dark';
+        links.forEach(link => { if (link.dataset.section === current)
+            link.setAttribute('aria-current', 'location');
+        else
+            link.removeAttribute('aria-current'); });
+    };
+    const schedule = () => { frame ??= requestAnimationFrame(update); };
+    update();
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    return () => { window.removeEventListener('scroll', schedule); window.removeEventListener('resize', schedule); if (frame !== undefined)
+        cancelAnimationFrame(frame); links.forEach(link => link.removeAttribute('aria-current')); };
 }

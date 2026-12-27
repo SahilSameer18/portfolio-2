@@ -1,0 +1,78 @@
+{
+  "method": "Opaque sRGB WCAG relative luminance; actual CSS pairs. Not a full accessibility certification.",
+  "pairs": [
+    {
+      "name": "Ink / ivory",
+      "foreground": "#23231f",
+      "background": "#eeeae1",
+      "role": "text",
+      "ratio": 13.14,
+      "normalTextPass": true
+    },
+    {
+      "name": "Ivory / noir",
+      "foreground": "#eeeae1",
+      "background": "#151612",
+      "role": "text",
+      "ratio": 15.14,
+      "normalTextPass": true
+    },
+    {
+      "name": "Copper / ivory",
+      "foreground": "#99402f",
+      "background": "#eeeae1",
+      "role": "text",
+      "ratio": 5.59,
+      "normalTextPass": true
+    },
+    {
+      "name": "Rose / noir",
+      "foreground": "#d8ad94",
+      "background": "#151612",
+      "role": "text",
+      "ratio": 8.94,
+      "normalTextPass": true
+    },
+    {
+      "name": "Secondary / ivory",
+      "foreground": "#625d54",
+      "background": "#eeeae1",
+      "role": "text",
+      "ratio": 5.44,
+      "normalTextPass": true
+    },
+    {
+      "name": "Secondary / noir",
+      "foreground": "#c2bdb1",
+      "background": "#151612",
+      "role": "text",
+      "ratio": 9.7,
+      "normalTextPass": true
+    },
+    {
+      "name": "Rose / panel",
+      "foreground": "#d8ad94",
+      "background": "#24241f",
+      "role": "text",
+      "ratio": 7.66,
+      "normalTextPass": true
+    },
+    {
+      "name": "Light separator",
+      "foreground": "#b8b0a3",
+      "background": "#eeeae1",
+      "role": "decoration",
+      "ratio": 1.79,
+      "normalTextPass": null
+    },
+    {
+      "name": "Dark separator",
+      "foreground": "#66645b",
+      "background": "#151612",
+      "role": "decoration",
+      "ratio": 3.06,
+      "normalTextPass": null
+    }
+  ],
+  "transition": "Actual chapter surfaces/nav switch discretely; continuous interpolated animation is not implemented or passed."
+}

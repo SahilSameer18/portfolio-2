@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Barlow_Condensed, Italiana, DM_Sans } from 'next/font/google';
 import './globals.css';
+import './signature.css';
 import { IS_PRODUCTION, SITE_URL, site } from '../config/site';
 import { JsonLd } from '../components/JsonLd';
 

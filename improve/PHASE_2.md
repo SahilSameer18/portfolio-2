@@ -2,7 +2,7 @@
 
 **Status:** Working content preparation completed. Corrective copy prepared for review; further work paused by owner; no site publication, runtime verification or final publication approval.
 **Purpose in plain words:** Decide what the portfolio will say, what each page contains, and what proof supports it before designing the new layouts.
-**Source:** [Master plan Phase 2](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#phase-2--information-architecture-content-and-evidence-preparation), chapter briefs, evidence queue E01-E11, and [D010 company decision](DECISIONS.md#d010---use-the-resume-for-company-information).
+**Source:** [Master plan Phase 2](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#phase-2--information-architecture-content-and-evidence-preparation), chapter briefs, evidence queue E01-E11, and [D010 company decision](DECISIONS.md#d010---use-the-resume-for-company-information).
 
 ## Scope and starting point
 

@@ -10,7 +10,7 @@
 | O1 | Owner answers recorded in [D010/D013](../DECISIONS.md) and subsequent instruction to start Phase 2 | Use resume for company; open to backend and full-stack opportunities; content preparation authorized |
 | R1 | [Existing resume](../../public/assets/sameer-resume.pdf), visually reviewed during baseline | Owner-selected employment facts, education, and publicly listed contribution scope; not an independent employer audit |
 | P1 | [Portfolio data](../../src/data/portfolioData.ts) and [site configuration](../../src/config/site.ts) | Existing identity, contact links, personal wording, and project claims; claims still need appropriate evidence |
-| M1 | [Master plan](../PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md), Phase 2 and chapter briefs | Content structure and editorial requirements; not a source of new biography or shipped features |
+| M1 | [Master plan](../PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md), Phase 2 and chapter briefs | Content structure and editorial requirements; not a source of new biography or shipped features |
 | B1 | [Baseline](../evidence/phase-1/BASELINE.md), [follow-up](../evidence/phase-1/FOLLOWUP.md) | Earlier test conditions, known risks and resume review; does not establish current product functionality |
 
 Detailed technical sources and publication eligibility belong in [evidence.md](evidence.md). Owner confirmation, source review and reproduced behavior are distinct kinds of support.

@@ -179,3 +179,37 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Correct review navigation, dock targets/clearance, image framing, complete Work coverage, typography and disclosures before visual-system completion. Preserve Experience composition; use scroll-derived navigation theme/current state. Continue design outside production source, without new production dependencies or deployment.
 - **Employment:** Owner answered “Yes, these details are still current” for Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present, on 27 December 2026. Two selected public-safe résumé contribution stories remain the scope.
 - **Supersedes:** Earlier selection-pending/paused/wait-for-foundation-approval handoffs. Historical records remain. Continuous hero recording, incomplete Phase 1 checks and production defects remain unresolved. P3-10 still requires complete visual-handoff approval before Phase 4.
+
+
+## D023 - Execute Signature Edition V3 within Phase 3
+
+- **Status:** Owner-selected remaining design specification; Gate B is not approved.
+- **Source:** Owner supplied [Signature Edition V3](PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md) and explicitly authorized the remaining Phase 3 deliverables in order. Starting branch `redesign`, commit `fb4149926656b33270f63e03d670e14ca545be21`, clean working tree.
+- **Decision:** V3 controls remaining Phase 3 composition, licensed Bodoni Moda/Newsreader/Courier Prime nonhero type, tokens, states, M01-M35 cards, flagship storyboard and design verification. Preserve V4 eight-phase plan, historical concepts, original Barlow portrait/name animation and evidence gates. Refine existing review artifacts outside production source; do not repeat creative research or concept selection.
+- **Inputs:** Complete V3 text read, including reference register and execution contract. Desktop/mobile companion PNGs are referenced but were not supplied at the specified Downloads location or found by filename in Downloads/project; comparison awaits the actual files. Do not treat earlier A+ references as these Signature boards.
+- **Evidence:** Owner previously directed that products be assumed working for design and Render troubleshooting be left aside. This assumption is not a runtime pass, authenticated capture, or closure of the recorded 503 observations. No further backend checks or authenticated actions are authorized here.
+- **Gate:** Complete design review and explicit owner approval before Phase 4; no production dependencies, intro changes, commit/push or deployment.
+
+
+## D024 - Owner authorizes actual portfolio implementation
+
+- **Status:** Explicit owner instruction: “there will be no review only, now, lets build it”.
+- **Decision:** Proceed in application source using Signature Edition V3; supersedes D023's review-only/start-Phase-4 gate. This is authorization to implement, not a claim that the full design, evidence or QA has passed. No deployment, commit or push authorization.
+- **Scope:** Functional six-chapter homepage, navigation, professional experience, diagram, contact and three actual case routes first. Preserve original hero source/choreography; no optional 3D/package installation. Phase 3 motion/handoff evidence remains outstanding rather than retrospectively approved.
+- **Inputs:** Two Signature PNGs remain missing. Official selected-font network download was declined; do not retry through another channel. Use explicitly documented system-serif fallbacks until licensed font files are supplied. Exact typography/reference comparison remains blocked.
+
+
+## D025 - Use the owner-supplied V5 master
+
+- **Status:** Owner confirmed “Yes, use V5 as the master” in response to the workspace replacement question.
+- **Decision:** [Signature Edition master V5](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md) is now the canonical eight-phase plan; V3 controls detailed creative direction. Preserve V5 unchanged and retain V4 through Git history.
+- **Precedence:** D024's explicit actual-build authorization supersedes the plans’ wait-before-Phase-4 instruction for starting implementation. It does not mark Gate B, Phase 1 capture, design, motion, QA or publication approval complete.
+
+
+## D026 - Deliver concrete Signature artifacts with explicit acceptance gaps
+
+- **Status:** Prepared for review; complete Phase 3 acceptance not granted.
+- **Result:** Canonical system/state boards, all 35 individual three-frame motion cards, five-shot flagship at six boundaries, resource/fallback/cleanup specification, artifact manifest and handoff created. Actual application homepage/cases remain the design surface under D024; no new direction or renderer.
+- **Verification:** Lint/type/build exit 0; 12 functional/static checks pass; seven normal-text contrast pairs pass. Original hero/intro content and portrait preserved. A section-focus scrolling bug found during browser work was corrected; exhaustive runtime retest remains open.
+- **Limits:** Exact licensed font files and both Signature PNGs absent; original continuous hero references and complete responsive/input exports incomplete. Edge became unresponsive during export; stop repeated capture retries rather than report a pass. Storyboards are static design strips, not a running motion/performance test.
+- **Consequence:** Phase 3 stays open for these gates and explicit complete owner approval. No new packages, optional 3D integration, commit/push or deployment.

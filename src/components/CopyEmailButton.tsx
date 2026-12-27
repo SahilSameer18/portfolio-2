@@ -1,35 +1,37 @@
 'use client';
-
-import { useState } from 'react';
-
-/** The only interactive piece of the Contact section: copies the email and confirms it. */
-export function CopyEmailButton({ email }: { email: string }) {
-  const [status, setStatus] = useState<'idle' | 'copied' | 'failed'>('idle');
-
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(email);
-      setStatus('copied');
-    } catch {
-      setStatus('failed');
-    }
-    setTimeout(() => setStatus('idle'), 3000);
-  };
-
-  return (
-    <>
-      <button
-        type="button"
-        className="nudge-ne cursor-pointer border-0 bg-transparent px-[5px] py-3.5 text-[14px] text-[#c2beb3] hover:text-white"
-        onClick={copy}
-      >
-        {status === 'copied' ? 'Copied ✓' : 'Copy email'} <span aria-hidden="true">↗</span>
-      </button>
-      {status !== 'idle' && (
-        <span className="text-[12px] text-accent-light" role="status" aria-live="polite">
-          {status === 'copied' ? 'Email address copied.' : 'Could not copy. Please copy it manually.'}
-        </span>
-      )}
-    </>
-  );
+import { useEffect, useRef, useState } from 'react';
+export function CopyEmailButton({ email }: {
+    email: string;
+}) {
+    const [status, setStatus] = useState<'idle' | 'copying' | 'copied' | 'failed'>('idle');
+    const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+    const pending = useRef(false);
+    const mounted = useRef(true);
+    useEffect(() => { mounted.current = true; return () => { mounted.current = false; clearTimeout(timer.current); }; }, []);
+    const copy = async () => {
+        if (pending.current)
+            return;
+        pending.current = true;
+        clearTimeout(timer.current);
+        setStatus('copying');
+        try {
+            await navigator.clipboard.writeText(email);
+            if (mounted.current)
+                setStatus('copied');
+        }
+        catch {
+            if (mounted.current)
+                setStatus('failed');
+        }
+        finally {
+            pending.current = false;
+            if (mounted.current)
+                timer.current = setTimeout(() => setStatus('idle'), 5000);
+        }
+    };
+    return <div className="copy-email-control">
+    <button type="button" className="signature-button secondary" aria-busy={status === 'copying'} onClick={copy}>{status === 'copying' ? 'Copying…' : 'Copy email'} <span aria-hidden="true">↗</span>
+    </button>
+    <span className="copy-email-status" role="status" aria-live="polite">{status === 'copied' ? 'Email address copied.' : status === 'failed' ? 'Could not copy. Please copy it manually.' : ''}</span>
+    </div>;
 }

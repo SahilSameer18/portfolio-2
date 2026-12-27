@@ -4,11 +4,11 @@ import { Hero } from '@/components/Hero';
 import { SelectedWork } from '@/components/SelectedWork';
 import { About } from '@/components/About';
 import { Skills } from '@/components/Skills';
-import { Education } from '@/components/Education';
+import { Experience } from '@/components/Experience';
+import { portfolioData } from '@/data/portfolioData';
 import { Contact } from '@/components/Contact';
 
-// Server component: the whole page is pre-rendered HTML. Only MotionController and the
-// copy-email button ship JavaScript to the browser.
+// Server component: the whole page is pre-rendered HTML. Navigation, diagram, motion and copy use small client islands.
 export default function Home() {
   return (
     <>
@@ -21,10 +21,11 @@ export default function Home() {
       <Navigation />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <div className="hero-resume-access signature" data-theme="light"><span>Software engineer · Backend-focused</span><a className="editorial-link" href={portfolioData.personal.resumePdf} target="_blank" rel="noopener noreferrer">Read my résumé ↗<span className="sr-only"> (opens in new tab)</span></a></div>
         <SelectedWork />
-        <About />
+        <Experience />
         <Skills />
-        <Education />
+        <About />
         <Contact />
       </main>
     </>

@@ -94,3 +94,8 @@ Portfolio revision `22b42d8`; native Edge on Windows; public product deployment 
 | `vaultdrive-sample.webp` / [public landing/sample area](https://vaultdrive-s.vercel.app/#workspace) | Owner project local-review scope / 27 Dec 2026 | Raw 2880×1800; review 1920×1200 / 1.6:1 | Supporting product / product title and illustrative sample | Public landing with labeled sample workspace; authenticated upload pending / landing ready only | 104,632 bytes; filename is a capture target, not proof of completed upload; no invented file data |
 
 The three existing `public/assets` product images remain historical references. New public interfaces were inspected before refinement. The A+ slice uses these new captures; none verifies successful backend work. All three public sites showed failing session/backend requests in this inspection; see E11. Missing completed-plan, inbox, upload/recovery and engineering-diagram frames stay pending rather than being replaced with AI-generated screens. No new diagram is represented as verified architecture.
+
+
+## Signature implementation/design checkpoint
+
+Actual homepage/cases now use public product posters with explicit provenance and conservative copy. No authenticated success screens or new benchmark numbers were fabricated. Employer reconfirmation is D022; exact contribution attribution/permissions remain subject to the existing evidence gates. [Handoff](../design/handoff.md) and [quality record](../design/quality-review.md) distinguish source inspection, owner confirmation and tests actually run. Render diagnostics remain set aside.

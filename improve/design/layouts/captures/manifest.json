@@ -1,0 +1,23 @@
+{
+  "status": "Initial export only; final responsive set incomplete. Not approved or accepted as a current full-page result.",
+  "captures": [
+    {
+      "file": "home-desktop-initial.png",
+      "sha256": "cbbc3ed4bebe2138529e305679c8b073f92f1c1366f6f0259856a5895e91db35",
+      "pixelWidth": 2880,
+      "pixelHeight": 16384,
+      "requestedCSSViewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "source": "http://localhost:3130/",
+      "method": "Windows Edge DevTools responsive full-size screenshot, Mobile input emulation; not physical hardware.",
+      "notes": "Initial capture before final focus/media refinements; screenshot extent/lazy media not fully reviewed; selected fonts are fallback. No final page-height or reflow pass inferred."
+    }
+  ],
+  "missing": [
+    "Final current full homepage desktop and phone",
+    "All three full cases desktop and phone",
+    "320/tablet/short and navigation boundary/state exports"
+  ]
+}

@@ -1,9 +1,9 @@
 import { PortfolioData } from "../types/portfolio";
 import heroPhoto from "../../public/assets/sahil-hero.webp";
 import aboutPhoto from "../../public/assets/sahil-about.png";
-import prepstackImage from "../../public/assets/prepstack.png";
-import inforgeImage from "../../public/assets/inforge.png";
-import vaultdriveImage from "../../public/assets/vaultdrive.png";
+import prepstackImage from "../../public/assets/prepstack-public.webp";
+import inforgeImage from "../../public/assets/inforge-public.webp";
+import vaultdriveImage from "../../public/assets/vaultdrive-public.webp";
 
 export const portfolioData: PortfolioData = {
   personal: {
@@ -38,23 +38,13 @@ export const portfolioData: PortfolioData = {
       kicker: "INTERVIEW PREP & STUDY PLANNING",
       badge: "React 19 · Express 5 · MongoDB",
       title: "PrepStack",
-      subtitle: "A study planner for software engineering interviews",
+      subtitle: "A study plan for the time you have.",
       problem:
         "Interview prep is scattered across problem lists and notes. The harder part is deciding what to study today.",
       description:
         "I built a planner that fits coding practice, CS notes, and reviews around a learner’s schedule. Plan changes preserve completed work and offer a preview before saving. The Role Analyzer checks AI-cited résumé evidence, calculates a score from job requirements, and connects recommendations to study tasks.",
       image: prepstackImage,
-      imageAlt: "PrepStack homepage in dark mode with its study planner and placement timeline",
-      metrics: [
-        {
-          value: "5.1×",
-          label: "throughput: 24 → 122 requests/sec in a local load test",
-        },
-        {
-          value: "80%",
-          label: "lower median latency: 3,457 → 679 ms at 100 concurrent requests, local load test",
-        },
-      ],
+      imageAlt: "PrepStack public landing page introducing study planning",
       tags: ["React", "Node.js / Express", "MongoDB", "Redis", "Gemini AI", "Zod"],
       wide: true,
       link: "https://prepstack-ss.vercel.app/",
@@ -63,26 +53,16 @@ export const portfolioData: PortfolioData = {
     {
       id: "inforge",
       number: "02",
-      kicker: "RULES-BASED GMAIL TRIAGE",
+      kicker: "GMAIL WORKFLOWS",
       badge: "Node.js · BullMQ · PostgreSQL · Gemini",
       title: "InForge",
-      subtitle: "AI suggestions with rules, approval, and undo",
+      subtitle: "AI assistance for organizing email workflows.",
       problem: "Inbox automation can make a mess when a model misreads an important email.",
       description:
-        "Gemini suggests Gmail actions, and a rules engine decides whether to allow, block, or request approval. BullMQ workers process sync and actions with retries and duplicate notification checks. An audit log stores previous labels so users can undo supported changes such as archiving.",
+        "InForge explores AI-assisted email workflows in Gmail. Start with the product context, then read the case for the boundaries of the available evidence.",
       image: inforgeImage,
       imageAlt:
         "InForge landing page: The AI proposes. The Safety Engine disposes.",
-      metrics: [
-        {
-          value: "~2.3 sec",
-          label: "AI reply draft generation in a recorded live test, Oct 2026",
-        },
-        {
-          value: "41 suites",
-          label: "automated tests covering rules, rollback, queues, and security",
-        },
-      ],
       tags: [
         "React",
         "Node.js / Express",
@@ -92,7 +72,7 @@ export const portfolioData: PortfolioData = {
         "Gmail API",
       ],
       link: "https://inforge-s.vercel.app/",
-      note: "Code available on request. The first load can take about 30 seconds while the server wakes up.",
+      github: "https://github.com/SahilSameer18/InForge",
     },
     {
       id: "vaultdrive",
@@ -101,23 +81,13 @@ export const portfolioData: PortfolioData = {
       badge: "React · Node.js · PostgreSQL · Cloudinary",
       title: "VaultDrive",
       subtitle:
-        "Direct-to-cloud uploads, nested folders and secure file sharing",
+        "File storage, organization and recovery.",
       problem:
         "Storing and sharing files securely, without the server handling large uploads or exposing raw storage links.",
       description:
-        "Files upload directly to Cloudinary after the server reserves storage quota. The server verifies the stored asset before confirming the upload, with confirmation safe to retry. Folder restoration preserves separately trashed items, while failed permanent deletions stay available for retry.",
+        "A direct-upload flow separates reserving capacity, transferring file bytes and confirming the stored asset. Folder organization and supported trash recovery complete the file lifecycle.",
       image: vaultdriveImage,
-      imageAlt: "VaultDrive redesigned homepage with folder artwork and cloud storage workspace preview",
-      metrics: [
-        {
-          value: "100 MB",
-          label: "maximum file upload size",
-        },
-        {
-          value: "70 tests",
-          label: "server tests passed in the recorded verification run",
-        },
-      ],
+      imageAlt: "VaultDrive public landing page with a labeled illustrative workspace",
       tags: [
         "React",
         "Node.js / Express",

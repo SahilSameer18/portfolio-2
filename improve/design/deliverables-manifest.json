@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-27T11:47:17.364Z",
+  "authority": "Signature V3 / master V5",
+  "application": "http://localhost:3130",
+  "styleSource": "src/app/signature.css",
+  "styleSHA256": "b6b74a107d4fe7cab5276fca86470b86b9469874395d810ddaed09dc197754db",
+  "motionCards": 35,
+  "shots": [
+    0,
+    15,
+    40,
+    65,
+    85,
+    100
+  ],
+  "fontStatus": "Selected actual files unavailable; system fallbacks, not approved font specimens.",
+  "referenceStatus": "Both Signature PNGs missing; comparison not performed.",
+  "pages": [
+    "layouts/index.html",
+    "layouts/system.html",
+    "layouts/states-v3.html",
+    "layouts/storyboards.html",
+    "layouts/flagship.html"
+  ],
+  "verification": "Source/contrast generation only. Browser checks and owner approval tracked separately."
+}

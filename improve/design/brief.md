@@ -1,3 +1,9 @@
+# Signature Edition current brief
+
+[Signature Edition V3](../PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md) controls remaining Phase 3 (D023). Preserve the approved A+ foundation and refine existing review-only drafts. Use Bodoni Moda, Newsreader and Courier Prime outside the isolated original hero. V4, all evidence gates and historical reference artifacts remain intact. Desktop/mobile Signature PNGs have not yet been supplied; no comparison is claimed. No new creative research or direction.
+
+## Historical A/B/C and A+ preparation (superseded scope, preserved evidence)
+
 # Concept-study brief
 
 **Scope:** P3-01/P3-02 and the P3-03 selection gate, authorized by the owner asking to start Phase 3 and show three concept pictures. No chosen direction, complete layout system or production implementation is implied.

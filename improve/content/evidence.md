@@ -1,6 +1,6 @@
 # Content evidence ledger
 
-**Task:** P2-03. **Prepared:** 27 December 2026. **State:** Evidence preparation complete for the owner-authorized working content package; not project verification or publication approval. Scope follows [Phase 2](../PHASE_2.md) and the master plan's [E01–E11 queue](../PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#evidence-verification-queue-do-not-publish-these-as-newly-verified). D010 replaces the queue's Mobiyantra employer assumption with the selected resume.
+**Task:** P2-03. **Prepared:** 27 December 2026. **State:** Evidence preparation complete for the owner-authorized working content package; not project verification or publication approval. Scope follows [Phase 2](../PHASE_2.md) and the master plan's [E01–E11 queue](../PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#evidence-verification-queue-do-not-publish-these-as-newly-verified). D010 replaces the queue's Mobiyantra employer assumption with the selected resume.
 
 No benchmarks, project tests, authenticated workflows, paid AI requests or employer systems were run/accessed. Public code inspection supports implementation descriptions at the reviewed revision; it does not prove the same revision is deployed, that every path works, or that a reliability guarantee holds. All existing project performance/test numbers are excluded from the publishable draft pending verification. File-size configuration is a separate claim from upload speed.
 
@@ -165,3 +165,8 @@ All E01–E11 rows and historical source pins are retained. Unsupported numbers 
 - Source-reviewed, owner biography, historical reports and untested workflows remain distinct. No row is labelled Reproduced.
 - Public repo availability: PrepStack README/API/raw files readable; VaultDrive web read failed but API/pinned raw files readable; InForge discovered through the profile API and confirmed through commit/tree API, file-body review pending after rejected read.
 - Remaining questions belong in the consolidated [asset/content review](assets.md), rather than a second owner questionnaire here. Owner authorized proceeding with the conservative working copy/map package; independent project verification and publication/privacy decisions remain later gates.
+
+
+## Signature implementation/design checkpoint
+
+Actual homepage/cases now use public product posters with explicit provenance and conservative copy. No authenticated success screens or new benchmark numbers were fabricated. Employer reconfirmation is D022; exact contribution attribution/permissions remain subject to the existing evidence gates. [Handoff](../design/handoff.md) and [quality record](../design/quality-review.md) distinguish source inspection, owner confirmation and tests actually run. Render diagnostics remain set aside.

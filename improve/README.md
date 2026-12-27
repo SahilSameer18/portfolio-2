@@ -17,8 +17,12 @@ Start here when returning to the redesign. This folder holds the plan and a smal
 | [AUDIT.md](AUDIT.md) | What is the current state of each original audit item? |
 | [Baseline report](evidence/phase-1/BASELINE.md) | What ran, what did we find, and what remains untested? |
 | [DECISIONS.md](DECISIONS.md) | What did we choose, why, and was it accepted or only proposed? |
-| [Master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md) | What are the full design, engineering, evidence, and release requirements? |
+| [Master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md) | What are the full design, engineering, evidence, and release requirements? |
 | [Root AGENTS.md](../AGENTS.md) | How should an agent work in this repository? |
+
+## Signature Edition outputs
+
+[Current handoff](design/handoff.md), [system](design/system.md), [35 motion cards](design/motion-storyboard.md), [quality/results](design/quality-review.md), [manifest](design/deliverables-manifest.json). Complete Phase 3 approval is pending; see STATUS for blocked visual inputs and incomplete browser exports.
 
 ## How we maintain this
 

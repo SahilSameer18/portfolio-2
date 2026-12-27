@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-27T11:53:00.089Z",
+  "method": "Node assertions, source/hash inspection and local HTTP against production build; not browser interaction tests.",
+  "results": [
+    {
+      "name": "Exactly M01–M35, each with three frames and all required modes/ownership fields",
+      "status": "pass"
+    },
+    {
+      "name": "Flagship contains all six boundaries and authentic media provenance",
+      "status": "pass"
+    },
+    {
+      "name": "All seven actual opaque text pairs pass 4.5:1; decoration remains separate",
+      "status": "pass"
+    },
+    {
+      "name": "Board CSS exactly matches current application Signature CSS",
+      "status": "pass"
+    },
+    {
+      "name": "Original hero/intro source content and portrait unchanged against HEAD (text line endings normalized)",
+      "status": "pass"
+    },
+    {
+      "name": "Source contract: dock focus guard does not recenter section hash targets",
+      "status": "pass"
+    },
+    {
+      "name": "Actual SSR homepage has six ordered chapters, seven anchors and one H1",
+      "status": "pass"
+    },
+    {
+      "name": "Actual case route prepstack: SSR narrative, evidence, source, next/back, one H1",
+      "status": "pass"
+    },
+    {
+      "name": "Actual case route inforge: SSR narrative, evidence, source, next/back, one H1",
+      "status": "pass"
+    },
+    {
+      "name": "Actual case route vaultdrive: SSR narrative, evidence, source, next/back, one H1",
+      "status": "pass"
+    },
+    {
+      "name": "Actual unknown route returns 404 and résumé returns PDF",
+      "status": "pass"
+    },
+    {
+      "name": "All five new design artifact routes resolve through the artifact server",
+      "status": "pass"
+    }
+  ],
+  "passed": 12,
+  "failed": 0
+}

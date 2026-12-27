@@ -10,7 +10,6 @@ import { initIntro } from './motion/intro';
 import { createReveals, registerSectionReveals } from './motion/reveals';
 import { registerDarkMorph } from './motion/darkMorph';
 import { initProgress } from './motion/progress';
-import { initActiveSection } from './motion/activeSection';
 
 const MOTION_OK = '(not (prefers-reduced-motion: reduce))';
 
@@ -27,7 +26,6 @@ export function usePortfolioMotion() {
     const cleanupMagnetic = isFinePointer && isMotionOk ? initMagnetic() : () => {};
     const cleanupIntro = initIntro(root, lenis, isMotionOk);
     const cleanupProgress = initProgress(lenis);
-    const cleanupActive = initActiveSection();
     const reveals = createReveals();
     const mm = gsap.matchMedia();
 
@@ -46,7 +44,6 @@ export function usePortfolioMotion() {
       window.removeEventListener('load', onLoad);
       cleanupIntro();
       cleanupProgress();
-      cleanupActive();
       cleanupCursor();
       cleanupMagnetic();
       cleanupScroll();

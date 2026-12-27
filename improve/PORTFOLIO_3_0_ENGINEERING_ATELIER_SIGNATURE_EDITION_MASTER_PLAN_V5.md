@@ -1,6 +1,6 @@
-# PORTFOLIO 3.0 — THE ENGINEERING ATELIER
-**Eight-phase implementation master plan · Version 4 — cinematic motion and scroll storytelling**
-**Owner:** Sahil Sameer | **Date:** 27 December 2026 | **Status:** Proposed, not implemented  
+# PORTFOLIO 3.0 — THE ENGINEERING ATELIER · SIGNATURE EDITION
+**Eight-phase implementation master plan · Version 5 — Signature Edition execution roadmap**
+**Owner:** Sahil Sameer | **Date:** 27 December 2026 | **Status:** Phases 1–3 planning preserved; Phase 3 design execution and Gate B pending; Phases 4–8 aligned to Signature Edition, not implemented  
 **Existing site:** https://sahil-sameer-portfolio.vercel.app/  
 **Repository:** https://github.com/SahilSameer18/portfolio-2  
 **Primary goal:** Become an unmistakable, deeply credible personal engineering brand through luxury editorial design, cinematic storytelling and software engineering precision.
@@ -14,6 +14,26 @@ This is the controlling document for Portfolio 3.0. It combines the previous aud
 **NON-NEGOTIABLE: preserve Sahil's existing opening animation of his portrait and name.** The owner explicitly likes it. Keep its composition, visual identity, recognizable choreography, and name/portrait relationship. Record the current sequence on desktop and mobile before editing; capture key frames and timing. Refactor only the implementation and adapt framing to devices. Do not substitute a generic loader, new typography sequence, different portrait, WebGL scene, or simplified reveal without Sahil's creative approval. Accessibility alternatives are required and must retain the finished composition. Full motion remains the default where appropriate.
 
 Preserve the existing ivory/charcoal/copper brand and six-chapter light–dark rhythm. Keep genuine project proof, avoid fake numbers, keep backend-focused career positioning, and make the entire portfolio useful without animation. Design every frame around the visitor's task, not a list of effects.
+
+### 0.A Version 5 authority, scope and current checkpoint (read first)
+
+This is a complete cumulative replacement for V4, not an addendum. Preserve completed work, audit history, evidence, original hero and all eight phases. The owner selected the Signature Edition refinement of A+ in chat. The detailed creative specification is **PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md**, with **PORTFOLIO_SIGNATURE_EDITION_DESKTOP.png** (1440×9258) and **PORTFOLIO_SIGNATURE_EDITION_MOBILE.png** (390×9182). The V3 specification controls exact art direction, review deliverables, M01–M35 detailed behavior and Gate B; this master governs the full implementation and release sequence. V5 explicitly aligns Phase 4 onward. The prior Phase 1–3 plan remains intact except status/authority clarifications; do not repeat completed research, three concepts or content planning.
+
+| Authority / checkpoint | Required action |
+|---|---|
+| Repository AGENTS.md, current branch, PHASE_3.md, STATUS.md, TASKS.md, DECISIONS.md, AUDIT.md and evidence ledger | Read actual current state and preserve working tree. Last reviewed commit in V3: fb4149926656b33270f63e03d670e14ca545be21; not a fresh code review. Reconcile newer commits. |
+| Phase 1 | Prior work retained; open baseline, continuous original hero recording/reflow and runtime evidence gates not silently passed. |
+| Phase 2 | Prior information architecture and evidence preparation retained; verify owner-approved content and permissions before publication; do not repeat planning. |
+| Phase 3 | A+ foundation D022 and Signature direction selected; actual design execution, corrective items, three full case layouts, state boards, M01–M35 and five-shot storyboard, responsive exports, feasibility and explicit Gate B approval remain. |
+| Phases 4–8 | Substantial V5 updates below. Begin Phase 4 only after Gate B and relevant earlier blockers satisfied. No premature production refactor, package install, commit, push/merge or deploy without authorization. |
+| Post-8-phase Studio-Level Refinement Plan | Separate, preserved; independent comparative refinement after the eight-phase workflow, not an extra homepage chapter or substitute for mandatory QA. |
+
+Reference files (saved, static design references, not runtime proof):
+- [Signature Edition Phase 3 V3](https://chatgpt.com/library?file_id=libfile_c00952469b0c819188e662a1d9d3b278&account_id=a6c658c2-c289-451f-9751-941ec22d3c38)
+- [Desktop](https://chatgpt.com/library?file_id=libfile_95b58b25de4c819194419f06cdcd769a&account_id=a6c658c2-c289-451f-9751-941ec22d3c38)
+- [Mobile](https://chatgpt.com/library?file_id=libfile_a26ebeca4d04819189a0590127a22713&account_id=a6c658c2-c289-451f-9751-941ec22d3c38)
+
+Decision precedence: protected original hero, truthful/authorized evidence, accessible usable content and hard release gates are non-negotiable. For changed visual/implementation details V5 + Signature V3 supersede earlier provisional values; reconcile conflict in DECISIONS rather than silently choosing. Exact reviewed browser design and owner approval override a static board's illustrative crop/height; do not copy an image as HTML or claim animation performance from PNGs. Record any newly requested decision at the next actual repo decision ID. This revision uses previously researched work, not a new benchmark or fresh live backend test.
 
 #### 0.1 Launch strategy (protect the immediate job search)
 - **Phase 1: 2–3 focused days.** Fix urgent lead loss: accessible content, actual resume access on every viewport, links, identity and verified experience summary; establish baseline recordings and tests. Release a small verified patch separately if the owner approves. The live site continues serving job applications.
@@ -38,7 +58,7 @@ A 9.5/10 target on independent rubric: visual identity, originality, typography,
 
 ## Eight-phase roadmap
 
-Eight implementation phases are NOT eight homepage chapters. The home remains exactly six light/dark chapters. Start each phase only once its dependencies are ready; some content and evidence work can run in parallel. All 76 original audit IDs, 11 proof checks, 23 previous motion IDs and 30 previous QA tests are retained. This revision adds M24–M35, T31–T40, and R40–R54, bringing the complete plan to 35 motion IDs, 40 QA scenarios and 54 research references. Original IDs remain stable.
+Eight implementation phases are NOT eight homepage chapters. The home remains exactly six light/dark chapters. Start each phase only once its dependencies are ready; some content and evidence work can run in parallel. All 76 original audit IDs, 11 proof checks, 23 previous motion IDs and 30 previous QA tests are retained. V4 added M24–M35, T31–T40 and R40–R54. V5 retains all 35 motion IDs, 40 QA scenarios, 76 audit IDs, 11 evidence checks and 54 original research references; adds a Signature-specific implementation/QA overlay and supplemental research references without renumbering earlier IDs.
 
 | Phase | Time | Main outcome |
 |---|---|---|
@@ -51,7 +71,9 @@ Eight implementation phases are NOT eight homepage chapters. The home remains ex
 | 7. Performance, accessibility, SEO and exhaustive quality assurance | 4–7 days | Test production-quality behavior across devices, browsers, inputs and adverse conditions. |
 | 8. Private preview, launch approval, deployment and maintenance | 1–2 days plus follow-up | Release only after final verification, preserve the current live site until approval, and keep quality over time. |
 
-**Total planning estimate:** 27–42 focused days if fully sequential, approximately 26–41 if independent content/visual/QA preparation overlaps. Compared with V3, advanced motion adds an estimated 3–5 build days and 1–2 additional QA days; subsequent optional scenes need separate estimates. These remain provisional, not promises. Follow-up monitoring is outside the focused build estimate. No optional experiment may delay essential job-search usability.
+**Total planning estimate (original V4 full-program forecast, not remaining days):** 27–42 focused days if fully sequential, approximately 26–41 if independent content/visual/QA preparation overlaps. Compared with V3, advanced motion adds an estimated 3–5 build days and 1–2 additional QA days; subsequent optional scenes need separate estimates. These remain provisional, not promises. Follow-up monitoring is outside the focused build estimate. No optional experiment may delay essential job-search usability.
+
+**V5 sequencing after Gate B:** Re-estimate actual remaining work from the branch and verified task status; do not charge completed tasks again. Original Phase 4–8 estimates remain planning anchors (20–32 focused days sequential before follow-up; actual effort depends on design approval, proof availability and optional 3D). Timebox optional effects rather than delay job-search functionality. No date or completion is inferred from the plan itself.
 
 **How to use this plan:** Read the phase objective, numbered execution steps and exit gate, then its full technical specifications. Use Appendix A's audit register as the tracked task list; Appendix B provides research sources. Specification numbers are deliberately stable to preserve cross-references from the original plan. For each task record implementation files, issue/PR, tests, screenshots or logs, and status. Do not treat a requirement as completed simply because this document exists.
 
@@ -171,6 +193,8 @@ Prior audit source snapshot: main commit `2974cbe068a13c99d3f120326002bd275bce0b
 
 **Objective:** Make the portfolio clear and credible for four audiences before deciding how it looks.
 
+**Status clarification only (V5):** Preserve all existing Phase 2 artifacts. Mobiyantra was the historical project/experience reference, not the confirmed employer display name. D022/V3 records Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present as reconfirmed 27 Dec 2026; refresh before publishing. Only two currently public-safe contribution stories. Historical candidate modules and optional routes remain evidence-gated; do not create a misleading new route/name. Do not reopen completed Phase 2 planning.
+
 ### Execution checklist and acceptance gate
 
 1. Define the six contrasting chapters and seven anchor IDs. Preserve the old section links, add Experience and keep About and Education on the same light canvas.
@@ -212,6 +236,8 @@ Navigation: desktop vertical dock with labels and active indicator, icon+accessi
 
 **Objective:** Design a distinctive luxury editorial identity around the original cinematic signature.
 
+**Phase 3 checkpoint:** The three concepts and A+ foundation selection are historical planned tasks with existing work; Signature Edition now selected. Do not repeat concept selection. The remaining execution is governed by Signature Edition V3 P3-03–P3-10 (12 source fixes, font and component system, full homepage and cases, 35 motion cards, five shots, review and handoff). No claim that actual responsive/interactive exports or Gate B are complete. The original checklist and comparison rationale below are retained for traceability; use the updated approved design instead of generating the old three concepts again.
+
 ### Execution checklist and acceptance gate
 
 1. Produce three original concept studies: A Engineering Atelier, B Systems in Motion, C Cinematic Dossier. Each must retain the original portrait/name animation.
@@ -230,9 +256,10 @@ Exit: no generic template; readable hierarchy, consistent six-chapter rhythm, pr
 A — **The Engineering Atelier (recommended):** warm ivory, copper, editorial portrait and headline; industrial dark product exhibition; technical diagrams integrated as precise captions. Closest to existing DNA, best balance of four audiences.
 B — **Systems in Motion:** monochrome charcoal/ivory; more grid-driven engineering compositions, annotated systems, disciplined line animations. Risk: cold and impersonal if overdone.
 C — **The Cinematic Dossier:** larger portrait crop, generous margins, scene-like layouts and restrained serif. Risk: too many full-screen scenes may hide evidence.
-For each create original full desktop hero, Work and Experience frames at 1440×900, mobile 390×844, and short-screen 1366×768. Keep current opening shot choreography in ALL three. Score identity 25%, readability/recruiter clarity 20%, story/proof 20%, mobile 15%, motion potential 10%, implementation risk 10%. Owner approves one route. A is default direction; no visual concept has been rendered yet.
+For each create original full desktop hero, Work and Experience frames at 1440×900, mobile 390×844, and short-screen 1366×768. Keep current opening shot choreography in ALL three. Score identity 25%, readability/recruiter clarity 20%, story/proof 20%, mobile 15%, motion potential 10%, implementation risk 10%. Owner-approved A+ foundation (D022) and selected Signature Edition now supersede the original provisional default. Earlier three-concept evaluation remains historical; actual final design approval is still pending.
 
-#### 3.2 Brand system
+#### 3.2 Brand system — historical V4 baseline (retained, not implementation tokens)
+The following original V4 brand options are preserved as baseline/history, not current design decisions. V3 Signature Edition selects Architectural Noir & Warm Ivory, Bodoni Moda, Newsreader, Courier Prime with protected original Barlow hero only. See the complete current system in Phase 4 §10.A below and V3 §2. Do NOT implement the historical palette/DM Sans/Italiana choices below, repeat font exploration or change the original hero.
 Retain paper/charcoal/copper. Baseline values below are existing palette references; final tokens require contrast and visual verification.
 | Role | Initial hex | Usage |
 |---|---|---|
@@ -258,7 +285,7 @@ Grid: 12 columns desktop (content max 1440–1600), 8 tablet, 4 phone. Margins f
 
 ### Execution checklist and acceptance gate
 
-1. Audit dependencies against the package table; keep the existing runtime stack. Confirm scripts, lockfile, versions and package compatibility. Add only missing development tools and the approved, compatible Three.js/R3F/Drei dependencies for isolated scenes; do not import them into the shared layout or hero.
+1. Audit dependencies against the package table; keep the existing runtime stack. Confirm scripts, lockfile, versions and package compatibility. Add only justified missing development tools. Validate compatible Three.js/R3F/Drei versions for the isolated Phase 5 pilot; defer installation/integration until poster-first static core is verified and pilot authorized. Do not import them into the shared layout or hero.
 2. Set up typed project, experience, evidence and capability data; centralize route IDs, theme and motion tokens. Keep server components as default. Add reusable layout section, buttons and media primitives only where justified.
 3. Implement navigation, native anchors, menu and resume access first. Verify focus, escape, safe area, short heights, mobile targets, history and scroll restoration.
 4. Implement the hero static end-state using the existing name/portrait layout. Avoid fixed mobile offsets. Keep CTA and title visible even if animation never runs. Do not redesign the hero opening.
@@ -269,9 +296,20 @@ Grid: 12 columns desktop (content max 1440–1600), 8 tablet, 4 phone. Margins f
 Output: functional desktop/mobile static portfolio in redesign branch, accessible navigation and content, typed architecture.
 Exit: every chapter/route has meaningful usable content, no major overflow, resume and contact available, no dependency on animation for core content.
 
+### Phase 4 Signature execution order and artifacts (mandatory)
+
+- **4.0 Preflight:** verify Gate B, exact design handoff, permitted evidence ledger, original hero recording, installed package/lockfile and latest branch. Keep improve/ review artifacts, historic concepts and decisions; do not copy review-only iframe, bitmap or HTML into framework as production architecture. No package installed by this document.
+- **4.1 Foundation:** centralize themed CSS and typed tokens, local licensed font loading, semantic server content, native routes/anchor/dock and theme state; build accessible component state specimens against approved review (including focus/error/no JS).
+- **4.2 Identity:** implement the existing settled name/portrait composition and original layout constraints, supporting role/actions and native resume; priority LCP resource. Before any motion refactor, compare original static and continuous recordings.
+- **4.3 Work:** build authentic, reserving-size poster gallery and asymmetric spreads; content/CTA above media phone order. Establish normal-flow equivalent and DOM scene progress model, no pin, Canvas or screenshot transitions necessary yet. No unverified proof.
+- **4.4 Professional and technical chapters:** actual two-topic experience dossier, 2D accessible VaultDrive workflow and four evidence groups; About/Education continuous light canvas; Contact final dark display, visible email/actions.
+- **4.5 Case shell and states:** real case routes with template slots for approved copy/media/decisions, error boundaries, next/back, native link and focus; full evidence completion Phase 6. No unimplemented demo links or public placeholder evidence.
+- **4.6 Verification:** screenshots/smoke of full 1440 and 390 layouts, 320, 768, 900/1199/1200 and 719/720 height boundary, 1366×768, no horizontal overflow, keyboard/no JS, media/font failures, dock state and content contrast. Run production build/lint/typecheck and baseline accessibility; record actual result. Phase 4 exit is a complete usable static Signature Edition, not a generic wireframe waiting for effects. Compare actual browser views with approved Phase 3 exports, not arbitrary full-board height; owner review deviations.
+- Deliverables: real SSR page, case shell, typed sources, token and asset inventories, control state and responsive regression fixtures, measured baseline for Phase 5, code paths/test logs and issue/gate status. No early 3D spectacle.
+
 ### Dependency decisions: existing vs new packages
 
-Do not assume current installed versions; inspect package.json and lockfile first. **Owner-approved production enhancement:** add Three.js, React Three Fiber and Drei for isolated, progressive 3D scenes; the static core remains independent of them. Keep Next.js, React, TypeScript, Tailwind CSS, GSAP (including ScrollTrigger and SplitText) and Lenis. CSS handles simple transitions; GSAP handles cinematic choreography; Lenis is bounded to the appropriate desktop mode. Avoid adding Framer Motion as a second engine, a UI kit that changes the visual identity, or 3D scenes just for spectacle.
+Do not assume current installed versions; inspect package.json and lockfile first. **Owner-approved production enhancement:** Three.js, React Three Fiber and Drei for the isolated progressive Phase 5 pilot, not mandatory Phase 4 runtime dependencies or launch requirements; static core remains independent. Keep Next.js, React, TypeScript, Tailwind CSS, GSAP (including ScrollTrigger and SplitText) and Lenis. CSS handles simple transitions; GSAP handles cinematic choreography; Lenis is bounded to the appropriate desktop mode. Avoid adding Framer Motion as a second engine, a UI kit that changes the visual identity, or 3D scenes just for spectacle.
 
 | Package | Kind | Decision and purpose |
 |---|---|---|
@@ -287,7 +325,7 @@ Do not assume current installed versions; inspect package.json and lockfile firs
 | @react-three/drei | runtime, lazy scene only | Approved: cherry-pick useful camera, loading and adaptive-quality helpers; avoid unnecessary helpers and assets. |
 | @types/three | dev | Add only if needed for the installed TypeScript/Three.js combination. |
 
-Before adding: verify official docs for current versions, license, compatibility, bundle impact and known security findings. Install only justified missing packages using the repo's existing package manager. Commit lockfile; test production build and measure before/after. No new packages have been installed in this planning revision. Additional effects use existing GSAP plugins Flip and DrawSVG where justified; verify installed version and register selectively. No new npm package required beyond V3 approved 3D stack.
+Before adding: verify official docs for current versions, license, compatibility, bundle impact and known security findings. Install only justified missing packages using the repo's existing package manager. Commit lockfile; test production build and measure before/after. No new packages have been installed in this planning revision. Additional effects use existing GSAP plugins Flip and DrawSVG where justified; verify installed version and register selectively. No additional runtime package required beyond the previously approved optional 3D stack, except a specifically justified dependency with gate review.
 
 ### 10. Source architecture and maintainability
 
@@ -333,9 +371,129 @@ docs/
 ```
 Types (proposed): Theme, ChapterId (including subanchors), MotionMode, Project (slug/title/summary/role/status/asOf/links/media/stack/capabilities/decisions/evidence), Evidence (id, claim, type, verificationStatus, source, method, environment, date, limitations, permission), Experience (employer, title, start/end/current, verified, contributions), MediaAsset (src, alt, size, crop, allowed), Capability (name, explanation, evidenceIds). Validation fails published claims lacking verified source/permission, dangling internal slugs and invalid URLs. One source of data for home + detail pages; avoid duplicate year/hardcoded colors/labels. Split existing approx. 288-line SelectedWork into reusable editorial pieces only where useful. Consolidate header/dock metadata and route IDs; don't create abstract components for single line. CSS vars for paper/night palettes; class variants and data attributes; no duplicative hex values across JSX. Explicit server/client boundaries, error states, stable keys, typed media query cleanup. Lint/prettier consistent with repo, strict types, lockfile committed.
 
+### 10.A Signature Edition production visual system (from approved direction in V3 §2)
+
+The following values override V4 historical visual values in §3.2. Implementation must use actual Phase 3 rendered/approved style guide, preserve user-approved differences and record any deviation; visual planning is not reopened. Names of CSS tokens and components may adapt to repository conventions, but roles/constraints must survive. In review-only Phase 3 the next/font and production dependency changes are forbidden; apply them here only after approval.
+
+#### 10.A.1 Font decision (no further font exploration by default)
+
+| Role | Typeface | Weight / style |
+|---|---|---|
+| Original animated name | Barlow Condensed | Existing exact file, weight/metrics and choreography; protected exception |
+| Chapter headings / main product names | Bodoni Moda | 500 regular |
+| Cinematic emphasis | Bodoni Moda | 500 italic; one selected phrase, no all-italic paragraphs |
+| Secondary project name | Bodoni Moda | 500 regular or italic when composition warrants |
+| Role and employer | Newsreader | 600 |
+| Subheadings | Newsreader | 500–600 |
+| Paragraphs and case reading | Newsreader | 400–450 (450 starting point) |
+| Navigation | Newsreader | 500 |
+| Buttons | Newsreader | 600 |
+| Technical annotations/dates/metadata | Courier Prime | 400 |
+| Code samples | Courier Prime Code only if truly needed, otherwise Courier Prime | 400 |
+
+No new generic sans-serif family; remove DM Sans/Italiana from nonhero system; do not substitute Inter, Poppins, Geist. Italiana was not selected for this design. Barlow Condensed remains specifically for the protected original SAHIL/SAMEER visual. Courier Prime is the restrained serifed mono annotation voice, not a terminal theme. Use real font axes and no artificial italic or bold.
+
+Actual preview font instances: Bodoni Moda regular/italic wght 500, opsz 44 desktop and 24 phone; Newsreader wght 450 and 600, opsz 18; Courier Prime 400. These are static-board instances, not claims of production settings. In browser use variable font optical sizing auto initially, with deliberate calibrated opsz override if needed to match stroke and legibility; test 320px and image/font load, no exaggerated hairlines. Use weight 500/600 or less high-contrast Newsreader for small headings when thin strokes disappear. Do not treat Courier Prime 12px as an essential CTA.
+
+| Type token | Desktop | Tablet | Mobile | Line height |
+|---|---:|---:|---:|---|
+| Closing display | 150px | 96px | 65px | 1.06–1.12 |
+| Flagship project display | 122px | 80px | 70px | 1.06–1.12 |
+| Major cinematic chapter display | 96–108px | 68–76px | 49–51px | 1.08–1.14 |
+| Supporting project title | 79px | 60px | 58px | 1.08–1.15 |
+| Secondary heading | 40px | 34px | 28px | 1.15 |
+| Tertiary heading | 28px | 26px | 22px | 1.25 |
+| Lead paragraph | 23px | 21px | 20px | 1.45–1.55 |
+| Body | 19–21px | 18–20px | 18–19px | 1.5–1.65 |
+| Navigation | 17–19px | 17px | 17px (compact label can be smaller if legible) | 1.3–1.5 |
+| Buttons | 17–19px | 17px | 17px | 1.3–1.5 |
+| Metadata | 13–14px | 13px | 12–13px (nonessential only) | 1.5 |
+| Captions | 15–16px | 14–15px | 14px | 1.5 |
+
+Large sizes above are reference composition starting points at 1440 and 390 CSS px; adjust with clamp and actual width: never force giant 70px text into an overflowing 320px line. Keep headline descender/italic overhang clearance in masks; preserve normal optical spacing, avoid excessively thin strokes or tracking. Key section headline normally 2–3 deliberate lines; content and zoom override art-directed breaks.
+
+The scale gives design anchors, fluid clamp between them where useful (exception: original hero uses original sizing). Use rem minimums, content-driven wrap, display tracking about -0.025em, normal body tracking, 65ch reading width and at most 72ch technical documentation. Use `font-optical-sizing: auto` for variable faces supporting opsz. Confirm actual letter shapes, font metrics, contrast and reading at 320px and 200% zoom; no clipped accents, missing spaces from hidden BRs, fake font weights or excessively spaced uppercase. One semantic H1 per page, meaningful heading order, text not baked into image for production. Do not force identical line wraps across widths.
+
+**Font engineering:** self-host licensed WOFF2 Latin subset (plus needed glyphs), preserve original hero font file/metrics, record exact source version, selected axes/weights/licenses and fallback. Use next/font/local or appropriately configured next/font/google during Phase 4 application implementation; no new font management package. Use automatic optical size, subset only required glyphs, preload only critical fonts, defer noncritical italic/mono where practical. Check FOUT/CLS, fallback availability and real encoded transfer. Master V5 critical font budget ≤120KB combined, not raw TTF size. If over budget, optimize files/weights first, then consider one Newsreader family for nonhero display and text only with owner review. Do not silently lose desired identity. Render real fonts in style guide, not fake labels.
+
+#### 10.A.2 Color system — Architectural Noir & Warm Ivory
+
+| Role | Light theme | Dark theme |
+|---|---|---|
+| Background | #EEEAE1 warm ivory | #151612 architectural noir |
+| Primary text | #23231F ink | #EEEAE1 ivory |
+| Secondary text | #625D54 | #C2BDB1 |
+| Interactive accent | #99402F burnished copper | #D8AD94 warm metallic rose |
+| Subtle surface | #E3DED3 warm limestone | #24241F gallery panel |
+| Decorative separator | #B8B0A3 | #66645B |
+| Focus indicator | #99402F | #D8AD94 |
+
+Stage-only palette: #554237 warm directional illumination, #302923 middle shade, #191A17 outer shade, #1B1A17 floor, #95715B fine metallic seam. A very restrained radial light belongs on the physical display/matte backdrop, not across text. Diagram: #20211D surface, #34342E subtle grid, #292A25 nodes, accessible separately measured outlines/text. Decorative seams and grids are not the only cues for controls. Photography neutral and true; optional barely perceptible original static texture only if contrast and transfer remain acceptable.
+
+Contrast values (opaque sRGB, WCAG luminance; actual blended/transition states still require testing):
+| Pair | Ratio |
+|---|---:|
+| Ink / ivory | 13.14:1 |
+| Ivory / noir | 15.14:1 |
+| Burnished copper / ivory | 5.59:1 |
+| Metallic rose / noir | 8.94:1 |
+| Secondary light / ivory | 5.44:1 |
+| Secondary dark / noir | 9.70:1 |
+| Metallic rose / dark warm panel | 7.51:1 |
+| Decorative light separator / ivory | 1.79:1 |
+| Decorative dark separator / noir | 3.06:1 |
+
+Decorative rules may be below 3:1; never the sole boundary of essential controls. Use accent/strong outline. WCAG normal AA 4.5:1, large 3:1, necessary UI visual contrast 3:1 where applicable. Color never the sole state signal. Sample transitions 0/25/50/75/100%; safe discrete foreground switch if interpolation fails. Test hover, focus, disabled, error and text overlays. Do not use pure black/white everywhere, decorative neon, glow or heavy shadow. Reserve stage atmosphere for Work, not every dark chapter.
+
+#### 10.A.3 Grid, spacing, breakpoints
+
+Spacing scale (CSS px design tokens): 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. Use consistent tokens; chapter padding can be derived (e.g. 112px desktop) rather than arbitrary per component. Use fluid spacing as appropriate and remove redundant space rather than forcing every chapter to fill a viewport.
+
+| Grid rule | Desktop | Tablet | Phone |
+|---|---|---|---|
+| Columns | 12 | 8 | 4 |
+| Main content max | 1440px | Fluid | Fluid |
+| Outer margin | 48–72px | 28–36px | 18–24px |
+| Gutter | 32px | 24px | 16px |
+| Chapter vertical padding | 112px | 80px | 64px |
+| Major content separation | 64px | 48px | 32px |
+| Paragraph separation | 16px | 16px | 12px |
+
+Non-overlapping responsive ranges: phones 320–599, tablet portrait 600–899, compact desktop/tablet landscape 900–1199, standard desktop 1200–1599, wide desktop ≥1600 CSS pixels. Below 320 allow natural reflow without global clipping. At 900–1199 keep compact horizontal/bottom navigation or compact side dock based on height; never hide both desktop and mobile navigation. Use width AND height AND pointer capability, not viewport width as device identity. Side dock only when real space; use a compact 5-action dock alternative on constrained desktop and touch. Reserve stable content clearance including safe-area inset. Keep 12/8/4 editorial alignment; sections have different content-driven heights; no mandatory 100vh for every chapter, no artificial blank gaps. Reserve image dimensions, purpose-driven camera crop. Wide screens cap measure, avoid overly stretched paragraphs.
+
+**Signature composition refinements:** 1440 board uses a 1288px exhibition width (76px margins). Use 72–76px at this reference width, 48–72px where constrained; normal content 1280–1440px cap, exceptional stage/image bleed can use the full available width. Large chapter transitions can breathe 112–160px on desktop, 64–88px phone, only when purposeful. Project title-to-support spacing 16–32px, title row to stage 40–56px desktop / 24–32px phone; major exhibits 96–128px apart desktop / 64–88px phone. Full-bleed imagery on mobile may align to viewport edge while adjacent prose retains 18–24px inset. Preserve room for keyboard dock and 44px targets. Never copy full-board height literally. Editorial text measure 45–65 characters; technical explanation max ~72. Asymmetry must look intentional, not accidental empty columns.
+
+#### 10.A.4 Component design and state matrix
+
+| Component | Visual direction | State requirements |
+|---|---|---|
+| Primary CTA | Contrasting solid ivory/ink, restrained 2–4px radius, generous horizontal spacing | Default, hover, focus-visible, pressed, disabled only if real, busy if needed |
+| Secondary CTA | Thin stronger contrasting outline, no heavy decoration | Same, stable target |
+| Editorial link | Underline and modest arrow, visual distinction from text | Hover/focus parity, external/new-tab labelling where used |
+| Project exhibition | Editorial spread, borderless or thin 1px image frame; no thick mat | Image failure, poster, actual case/source/live links, cropped mobile alternative |
+| Experience contribution | Full-width native disclosure row, fine separator, specific label | Closed/open, focus, clear plus/minus, no hidden focusable content |
+| Capability selector | Simple labeled tab/list or details pattern; no logo-wall | Visible selected state, keyboard/touch, text fallback |
+| Technical diagram | Labeled nodes, honest directed edges, useful caption | Interactive/focus/selected, semantic equivalent, no hover-only information |
+| Dock and More menu | Theme-aware, concise, stable click bounds, clean geometry | Open/closed/current/focus, Escape, focus return, safe area, no scroll lock trap |
+| Copy feedback | Visible confirmation/failure and status announcement, mailto fallback | Idle/success/denied/repeat/timer cleanup |
+| Media | Original portraits and actual screenshot; thin or no border | Intrinsic proportions, purposeful focal crop, alt/caption, missing media replacement |
+| Error/404 | Plain explanation, immediate return path | No animation blocking recovery |
+| Tooltip | Only useful supplemental details | Keyboard/touch equivalent |
+| Status | Accurate static text | No continuous pulse, false availability or fabricated outcome |
+
+All interaction hit areas internal target 44×44 CSS px, immediate 2px theme-aware focus outline (offset where helpful), no obscured keyboard focus, distinguish WCAG minimum from more generous project target. Motion affects inner visual only, not hit area. Prefer original typographic composition, fine rules, subtle texture only if original/static/performance-safe. Reject glassmorphism, gratuitous gradient/neon, indiscriminate pill badges, giant rounded cards, fake terminals, decorative metrics/labels, random icons, heavy shadows and wasted whitespace. Layer hierarchy: structural 0; image 1; text 2; decorative 3; dock 4; menu/dialog 5; cursor decorative top, pointer-events none. Specify real z-index values/tokens and test collision.
+
+**Signature component refinement:** primary buttons should feel like precision-made editorial controls, not oversized pills: 44–52px high, 20–28px horizontal padding, near-square corners, legible Newsreader and subtle directional arrow. Secondary actions thin rule/underline rather than every action a filled button. Gallery frame: matte dark surfaces, copper seam, no shiny device mockup hiding real UI; optional shadow confined to physical object. Timeline: hairline and small anchored markers, no pulsing badge. Proof strip: three concise evidence-linked items separated by fine rules, not generic statistics. Contact arrow remains separate from letterforms and hit target. Use consistent stroke weight and arrow orientation. Design cards as actual useful components, never box every paragraph.
+
+#### 10.A.5 Token, component and ownership integration
+- One canonical CSS definition for semantic surfaces/text/muted/accent/rules/focus, spacing/grid, headline/body/annotation types, layer, motion and input modes; data-theme or class variants scoped to explicit six chapters. Use independent theme values on actual text and background; theme transition managed by Phase 5. Baseline hero remains isolated from font cascade and visual revision. Do not restyle product screenshots or source UI.
+- Define reusable content primitives only when genuinely used: Chapter/Container, EditorialHeading, GalleryStage/Poster, EditorialProject, ContributionDisclosure, WorkflowNode/Diagram, ProofStrip, CaseLayout, NavigationDock/More, CopyEmail, MediaFallback. DOM semantic stage, stable hit wrapper, inner visual and mask layers distinct; motion attaches after static acceptance. Avoid overabstracting minor sections.
+- Server data schema must distinguish verified/qualified/candidate/unpublished claims, current public demo vs authenticated evidence, revision and permission, case CTA status. Validate claim references and publishability; explicit text alternative and asset dimensions; no fake numbers or fake availability. One source for nav, project data and crosslinks; actual anchor #education remains independently reachable.
+- Compact navigation uses five actions (Home, Work, Experience, Contact, More); More contains Expertise, About, Education, Résumé and verified social links as needed. Desktop has all seven anchor destinations directly or a discoverable More. Theme/current indicator reflects actual visible chapter; explicitly handle nested Education (or document active About group). Native links, direct hash/history, scroll-margin, safe area, no lost focus on dismiss/selection. Use desktop dock only when width/height/input allow. Maintain original hero polish without duplicate nav.
+
 ### 8. Complete responsive specification
 
-Mobile-first CSS and content-specific container constraints. Proposed non-overlapping ranges: base <600; from 600 tablet-small; from 900 tablet/desktop composition where width/height permits; from 1200 full desktop; from 1500 wide. Use min-width queries without inclusive competing max values; test the old 600/900 boundaries and new layout thresholds. Never infer pointer from width. Exact project column change based on text and image fit (often ≥768/900). Width clamp and max content cap for 1920–2560. Height-aware compact navigation at e.g. <720px; account for browser chrome, landscape, zoom, safe areas.
+Mobile-first CSS and content-specific container constraints. Proposed non-overlapping ranges: base <600; from 600 tablet-small; from 900 tablet/desktop composition where width/height permits; from 1200 full desktop; from 1600 wide (1500 is retained as a legacy regression width). Use min-width queries without inclusive competing max values; test the old 600/900 boundaries and new layout thresholds. Never infer pointer from width. Exact project column change based on text and image fit (often ≥768/900). Width clamp and max content cap for 1920–2560. Height-aware compact navigation at e.g. <720px; account for browser chrome, landscape, zoom, safe areas.
 
 | Region | Phone 320–599 | Tablet 600–899 | Desktop ≥900 (if room) |
 |---|---|---|---|
@@ -377,12 +535,12 @@ InForge: describe user workflow clearly before queues; show rules → approval/b
 VaultDrive: secure file management story; show upload reservation, direct upload, verify/finalize, recovery and nested folders/trash constraints after verification. Explain total allowed size vs actual measured throughput. No public secrets, personal files or fabricated transfer stats.
 HireOrbit or other products: optional lightweight archive only if project is ready, verified and owner requests. Do not add placeholders diluting flagship.
 
-Layout: desktop full-width flagship spread plus supporting staggered editorial rows, alternating media/text alignment only when reading order remains logical. Keep case details links in DOM, useful image alt, explicit external link labels. Medium tablet use full-width hero and content-first pairs when room, single column ≤~768 as testing determines. Phone single-column project order title→visual→benefit→proof→actions; no aspect overflow, CTA targets 44px. Screenshot source dimensions suit rendered width × DPR. Capture high quality WebP/AVIF, crop with aspect ratio not blur. Text overlays never hide product UI.
+Layout: desktop full-width flagship spread plus supporting staggered editorial rows, alternating media/text alignment only when reading order remains logical. Keep case details links in DOM, useful image alt, explicit external link labels. Medium tablet use full-width hero and content-first pairs when room, single column ≤~768 as testing determines. Phone single-column project order title→benefit→actions→authentic visual→proof; no aspect overflow, CTA targets 44px. Screenshot source dimensions suit rendered width × DPR. Capture high quality WebP/AVIF, crop with aspect ratio not blur. Text overlays never hide product UI.
 
 Motion: image mask 650–900ms (one per vignette), text group 400–500ms with 45–70ms stagger max 4 items, reveal once, max subtle parallax 12–24px fine pointer/desktop only if profiling passes, hover 1.02–1.045 zoom (250–350ms), title underline/arrow 180–220ms. Work progress may be a static index not another scrollbar. Route transitions optional progressive enhancement 250–400ms with native fallback. No pinning multi-screen product sections on phones. See 7.8–7.9 for the approved single desktop PrepStack pin-and-scrub and native stacked equivalent; no extra homepage pins. Reduced motion shows all content and no clipping/parallax.
 
 #### 5.3 Experience — Impact (light)
-Give real professional engineering work prominent placement immediately after projects. One real employer entry rather than fake multi-year timeline. Headline draft “Engineering beyond the interface.” Employer Mobiyantra; title, dates and current status only from approved evidence. Role summary + four technical contributions; show responsibility rather than employer-wide claims.
+Give real professional engineering work prominent placement immediately after projects. One real employer entry rather than fake multi-year timeline. Final direction “The rules behind everyday work.” (historical draft “Engineering beyond the interface.” retained as context). Employer Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present as D022 reconfirmed 27 Dec 2026; refresh with owner before publication. Mobiyantra was a historical reference, not the confirmed employer display name. Role summary + two currently supported public-safe contributions; all four original candidate modules remain below for evidence verification only, not automatic publication. Show individual responsibility rather than employer-wide claims.
 
 | Contribution candidate | Engineering story | Verify before public use |
 |---|---|---|
@@ -392,24 +550,92 @@ Give real professional engineering work prominent placement immediately after pr
 | Payslip management | Authorization, immutable revisions, concurrent publication | Permission to describe; no employee/pay data |
 Other modules (calendar, holidays, reports) may be mentioned after verification, not inflate scope. Use company name/logo only with suitable permission. Never show real employee records, confidential source, internal URLs or credentials. Use anonymized abstract diagrams or fictional inputs clearly identified. No invented metrics, employer testimonials or confidential business data.
 
-Desktop visual: editorial timeline on one side, actual role/date and short story on other, four contribution rows not generic cards. Use native sticky role/date introduction only if it fits in available height; no full-screen Experience pin. See 7.10. Copper vertical rule progresses through viewport, drawn only once; static complete line under reduced motion. Module expansions as accessible disclosure (button+aria-expanded+controlled region) or details/summary, no content reliant on motion. Show user-friendly problem then technical decision plus evidence if shareable. Mobile single-axis timeline with left rail, full labels and collapsible details. Education stays separate. No massive empty light chapter.
+Desktop visual: editorial timeline on one side, actual role/date and short story on other, two supported contribution rows, not generic cards; more only with verified permission and ownership. Use native sticky role/date introduction only if it fits in available height; no full-screen Experience pin. See 7.10. Copper vertical rule progresses through viewport, drawn only once; static complete line under reduced motion. Module expansions as accessible disclosure (button+aria-expanded+controlled region) or details/summary, no content reliant on motion. Show user-friendly problem then technical decision plus evidence if shareable. Mobile single-axis timeline with left rail, full labels and collapsible details. Education remains a separately navigable subsection in the About light chapter, not a seventh visual chapter. No massive empty light chapter.
 
-Motion: chapter foreground+theme transition coordinated, line foreground draw 500–750ms when visible, contribution groups 400–500ms, open height transition only if cheap; keep focus, allow Escape if overlay used, no accordion auto-closing while reading. Status not pulsing. Body text fully readable before and after reveal.
+Motion: chapter foreground+theme transition coordinated, line foreground draw 400–600ms when relevant rows enter, contribution groups 400–500ms, open height transition only if cheap; keep focus, allow Escape if overlay used, no accordion auto-closing while reading. Status not pulsing. Body text fully readable before and after reveal.
 
 #### 5.4 Expertise — Intelligence (dark)
 Replace a sea of tech logos with capability evidence. Group by “Backend & APIs”, “Data & consistency”, “Async workflows & reliability”, “Product & AI integrations”, “Frontend & delivery” where evidence supports. Languages/platforms only if real experience; ongoing Java/Spring learning explicitly distinguished from proven production work. Every capability maps to one project or public-safe experience module. Avoid proficiency percentages, inflated years, fake code animation and decorative connected nodes.
 
 Prototype one interactive architecture diagram showing a small real workflow (e.g. upload verification or InForge rule→queue→audit). Include titled nodes, directional edges, labels, short description, accessible keyboard buttons with panels, equivalent ordered HTML text. SVG used for technical diagram (functional not decorative hero imagery). If interactions would confuse visitors, diagram remains static. Mobile stack flow vertically; no drag-only pan. Provide optional “engineering notes” link once real content exists. No giant endless skill lists.
 
-Motion: line/node highlighting only after intentional input, 160–250ms response and 300–500ms flow, selected-state indicator and text not only color, static default, no idle blinking. On keyboard focus no excessive parallax. Hover on non-clickable items is visual only and should not look clickable. Show focus styles for interactive chips.
+Motion: line/node highlighting only after intentional input, 180–300ms response and optional 500–750ms flow, selected-state indicator and text not only color, static default, no idle blinking. On keyboard focus no excessive parallax. Hover on non-clickable items is visual only and should not look clickable. Show focus styles for interactive chips.
 
 #### 5.5 About & Education — The Person (light)
 One continuous theme with two semantic subsections and preserved anchors. About: original real portrait with distinct editorial crop (not automatically changing opening portrait), concise natural story: backend interest, product building, learning, motivation. A short draft: “I enjoy turning complicated workflows into software that people can actually use. My focus is backend systems, reliability and building complete products.” Personalize only using approved facts. No “architect of the future”, generic visionary paragraphs or exaggerated title. Optional signature graphic only if original/approved; not required. Education: B.Tech CSE, institution/date verify (prior audit lists I.I.T.M., Sonipat 2021–2025), one useful sentence or no description; school detail goes to resume if useful, not homepage focal point.
 Desktop asymmetrical portrait + text, education below as compact editorial panel continuous paper background. Mobile text and portrait in logical order, readable width. No separate dark divider/chapter. Accessible deep link to #education even when nav is grouped. Motion: portrait mask 650–900ms, restrained group reveal 450–500ms, signature stroke optional 400–600ms if original, education row reveal only once. Avoid duplicating hero animation or excessive blur.
 
 #### 5.6 Contact — Invitation (dark)
-One memorable final frame using bold original typography and deliberate whitespace. Plain-language CTA “Let's build something meaningful.” or “Let's talk.” Primary email action, secondary copy email, GitHub/LinkedIn and resume; other social links secondary and verified. Clear availability if approved and current. Contact info wrapped safely; mailto remains native when Clipboard unavailable. Avoid mandatory form (spam/maintenance; only add if real need), fake typing status, external widgets. Closing arrow stays in layout grid, no overlay collision. Back to top accessible and native with optional smooth motion; preserve history intent.
+One memorable final frame using bold original typography and deliberate whitespace. Signature headline “Let’s build something useful.” (prior draft alternatives “Let's build something meaningful.” and “Let's talk.” are historical). Primary email action, secondary copy email, GitHub/LinkedIn and resume; other social links secondary and verified. Clear availability if approved and current. Contact info wrapped safely; mailto remains native when Clipboard unavailable. Avoid mandatory form (spam/maintenance; only add if real need), fake typing status, external widgets. Closing arrow stays in layout grid, no overlay collision. Back to top accessible and native with optional smooth motion; preserve history intent.
 Motion: mask headline lines 450–700ms (no delayed reading), 250–380ms magnetic CTA inner visual only, 100ms press, copy status immediate then reset 1.5–2s, stable icon/text and live region. Timer cleanup on route change, repeated clicks reset. No endless marquee. Mobile headline clamp with explicit line breaks where sensible and arrow inline/adjacent, safe bottom room. Footer year generated correctly or omit copyright year if not needed.
+
+### 5.7 Signature Edition layout contract — actual chapter compositions
+
+This supplements §5.1–5.6 with the selected, cohesive creative direction from V3 §3. Wherever a legacy draft description differs, this selected layout governs. The existing hero and proven interactions stay protected. Use genuine portrait/product media from the approved asset manifest; do not draw fabricated UI. All text/action accessibility and Phase 4 acceptance apply.
+
+Narrative: Identity → Creation → Impact → Intelligence → The Person → Invitation. Preserve light/dark/light/dark/light/dark. Seven anchors: #home, #work, #experience, #skills, #about, #education, #contact. Retain #main skip target. Use original heading hierarchy and clear accessible navigation. Build complete desktop/mobile mockups together so sections are one story, not standalone card sections.
+
+#### 5.7.1 Hero / Identity (light, #home)
+
+Original portrait entrance and SAHIL/SAMEER name reveal are protected; use original settled reference alongside all concept previews; continuous desktop/mobile recordings and normal/slow replay before intro edits. Keep existing photo, baseline composition, name face, recognizable timing relationships and stable framing. The hero is not a redesign target; retain its existing opening sequence exactly. The supporting role/actions and final navigation may be refined outside the protected name/portrait choreography. Do not swap the photo for generated photography, reinterpret name reveal in Bodoni, add entrance overlay or replace the opening with a generic loader. Add/retain role “Software engineer · Backend-focused” (open to backend and full-stack opportunities), concise human proposition, immediately reachable Work and Resume CTA. Newsreader supporting text in design; do not change original name glyph metrics. Keep layout usable during intro with skip/interruption (including Escape, anchors, keyboard) and immediate final state on reduced motion/JS failure. No new loader or hero Canvas. User owns any creative crop/retiming change.
+
+#### 5.7.2 Selected Work / Creation (dark, #work)
+
+Selected draft heading: **Useful products. Considered engineering.** Supporting line: “A collection of products built around real user problems, with the engineering decisions behind them.” Use clear copy rather than multiple decorative overlines; one necessary section label where useful. Work shows user value before technical details.
+
+**Work composition (new, supersedes V2 card-like arrangement):**
+- Entry: large editorial heading spanning the desktop spread with shorter supporting sentence under or to the right; phone reads title then line. An ink-dark gallery with warm copper accents, not a generic grid of cards.
+- PrepStack title spread: left monumental project name + concise study-planning summary; right plain-English product promise, Case study and Public demo actions. Keep source link within case or visible when useful. 122px title desktop, ~70px phone; no text overlap on narrow screens. The full-width gallery comes **after** title/summary/actions, not a small picture alongside generic card text.
+- Stage at 1440 reference: approximately 1288 × 800 CSS px; large front-facing genuine public product screenshot about 82% stage width with preserved original aspect ratio, centered, thin matte metallic copper seam; mild warm directional light and floor perspective, grounded studio display, no illegible extreme tilt, reflections or fake UI. Keep screenshot independently accessible and sharp. Use actual dimensions/assets to avoid unnecessary enlargement; revise frame if source fidelity suffers. Phone reference: ~390 × 300 stage, ~89% wide front-facing screen, no pinned scene; stage can bleed edge-to-edge, title/actions retain reading margins. Desktop height adapts to actual viewport and media, no fixed mini-stage on narrow tablet. Poster-first; optional 3D in Phase 5 only, section 6.
+- Beneath stage, three proof items: **Plan logic** (separate application rules from AI assistance), **Preview** (review changes before saving), **Role analysis** (connect AI-assisted insights to study material). Review exact statements against E02/E03 and code before public copy; do not publish unavailable or unverified workflow as confirmed. Three evenly spaced desktop columns with fine rules, stack vertically phone. No fake counters or claims of scale.
+- InForge: separate large asymmetric editorial spread, text left and genuine product media right, one compelling user-value sentence plus verified technical detail/case links. VaultDrive: reverse layout, authentic media left / text right. Roughly 5/7 then 7/5 desktop; do not increase gaps with filler or pretend these are two interchangeable cards. Keep product CTA/caption distinct. Phone and constrained tablets use title, summary, actions, then full-width image in semantic order (even for reversed desktop). No hover-only access or horizontal carousel.
+- Maintain a clear route to all three case studies and accurate demo/source access. No continuous pulse, fake project numbers or unverified “live” label.
+- PrepStack new genuine public landing capture is only the poster reference; not authenticated success capture. InForge public landing and VaultDrive sample are not proof of authenticated functionality. Obtain verified workflow captures if authorized and service available; recorded suspension remains separate from current availability. Until verified, stage can tell public context and link to explanation without staging fake product state.
+
+**Visual transition:** allow stage to conclude into supporting exhibits using a decisive editorial rule and ample breathing room; M29 pin only on eligible desktop, never pin subsequent projects. Subtle selected image wipes (M10) and bounded media-depth (M27/M28), not simultaneous curtain, tilt, parallax and zoom on every image. The normal-flow presentation must still feel complete.
+
+#### 5.7.3 Experience / Impact (light, #experience)
+
+Heading: **The rules behind everyday work.** Professional dossier rather than résumé pasted onto page: wide 5/7 split, employer/role/period/summary/résumé on left, right two substantial contribution rows connected by a fine copper timeline line. Use broad expressive headline above, clear typographic hierarchy and useful negative space. Restrained copper rule, two specific disclosures; no giant decorative timeline or competing portrait for one internship. Role: Full Stack Intern; employer Wazirz SM Pvt. Ltd. from selected résumé; October 2026–Present was reconfirmed by the owner on 27 December 2026 (D022); refresh again before publication if needed. Node.js, Express.js, MongoDB referenced only within source-supported scope.
+
+Two public-safe stories currently supported:
+1. Leave approval rules — checks for overlapping leave requests and paid-leave balances during submission/approval.
+2. Shared file handling — shared upload validation and access checks for documents and equipment photos across HR modules.
+
+Disclose problem, responsibility, actual engineering decision, limitation and public evidence. No invented concurrency, employer-wide results, additional modules, confidential architecture, employee records, payslips or company logos without approval. More stories only on owner confirmation with safe evidence. Use meaningful labels (e.g. “How validation works” where verified), not repeated “Contribution scope” if it adds nothing. Reduce lower-left whitespace through composition, not filler. Desktop sticky role only if it fits; mobile natural flow. Visible role, company, date and summary before disclosures.
+
+**Workflow treatment:** each story includes a short, readable conceptual workflow strip (not a verified service topology or reconstructed company UI): Leave: Request → Check overlap & balance → Approval; Shared files: Upload → Validate & check access → HR module. Label as conceptual summary, check ordering against permitted source before presenting as implementation; text and plain explanation available outside graphics. Use readable serif node labels, quiet mono annotations only where useful, fine directional rule, no animated fake metrics. On phones, resume and role first, then stories, with strips wrapping or becoming vertical; native disclosure state, no clipping. Fine line progresses once as rows enter (M17), never runs continuously; optional native sticky left only when all content/focus fit.
+
+#### 5.7.4 Expertise / Intelligence (dark, #skills)
+
+Heading: **The system behind the screen.** Use four capability groups: backend/application logic; data/reliability; AI application engineering; product engineering. Real examples: APIs, permissions and business rules; databases consistency and validation; verified PrepStack/InForge AI assistance; end-to-end interface and product work. Label capabilities with supporting project links, meaningful technologies and explanations, not 30 decorative logos or proficiency percentages. One keyboard-operable real 2D system diagram with static text equivalent; select node to clarify actual flow. Optional 3D architecture default off (M22). Signature layout: a broad chapter display and short explanatory sentence, then a full-width technical exhibition titled **A file’s journey**. A source-qualified VaultDrive example with three actual conceptual stages: Reserve capacity → Direct upload → Confirm upload. On desktop three labeled nodes form a clear left-to-right path on restrained dark grid; each node keyboard/touch actionable, selection describes stage and evidence, with an ordered text alternative. On phone stack nodes and connectors vertically, with explanation visible below/alongside; no sideways scroll. Below the exhibit show four evidence-linked capability groups in a balanced 2×2 typographic grid (not four generic cards); stack on mobile. Group names can be APIs & application rules, Data & file lifecycles, AI-assisted products, Complete interfaces, mapped to the existing four capabilities. No fake system topology or unverified deployment. On selection animate relevant edge/node only; no constant moving particles. Do not claim full skills mastery absent evidence.
+
+#### 5.7.5 About & Education / The Person (light, #about and #education)
+
+Heading: **Thoughtful systems. Human purpose.** Genuine secondary owner-approved portrait, visually distinct from hero, left 5–6 columns editorial title/narrative, right genuine tall portrait 6–7 columns (preserve natural 1086×1322 asset ratio); arrange into a unified spread rather than repeated hero. On desktop let the large type carry the left and full-height portrait anchor the right; mobile title, edge-to-edge portrait with purposeful crop, then story. Education resides beneath a fine rule on same paper, dates separated from readable degree/institution, 2021–2025 only if confirmed in approved content. No seventh alternation. Simple language, personal curiosity, philosophy, motivation and ambitions; use existing approved biography, no invented personal narrative. Education below in same light surface; concise degree, institution and dates from approved content. Separate semantic subsections/anchors, meaningful resume link; remove unnecessary school detail only after content review. Controlled portrait crop, no competing hero-style introduction. Mobile: reading order purposeful, portrait with appropriate focal point, no fixed crop that clips face.
+
+#### 5.7.6 Contact / Invitation (dark, #contact)
+
+Heading: **Let’s build something useful.** A full dark final frame: oversized 150px reference desktop / 65px phone Bodoni display, deliberate two or three lines and selected italic copper phrase, clear negative space and fine separator. Large type may approach edge but never collide with dock/arrow; visible email and contact CTA immediately, before animation ends. Dramatic but bounded line-mask reveal. Clear immediate visible email, copy action, GitHub, LinkedIn, résumé, back-to-top. Use verified destinations and current availability; no mandatory form, false urgency or fake status. Keep email usable if clipboard denied or scripts unavailable. Link and button hit areas stable; no overlaid arrow overlapping heading. Magnetic CTA only on eligible fine-pointer; no extra 3D by default, no autoplay audio.
+
+#### 5.7.7 Navigation and state
+
+Desktop: floating dock, all seven anchors (light/dark aware according to actually visible chapter, not URL target); active state and screen-reader current indicator; progress optional and unobtrusive. Direct anchors, back/forward, browser find, keyboard navigation. Width/height-aware compact mode at 900–1199 and short desktop.
+
+Phone/compact touch: five main actions Home, Work, Experience, Contact, More. More contains Expertise, About, Education, Résumé; show all menu states and current section. 44px stable hit targets, safe-area-inset-bottom, reserve dock clearance and scroll-margin; menu Escape, focus return, no hidden keyboard targets, sensible close on selection. Use verified source/resume/social URLs. Preserve native mobile scroll. No UI gap at 900px through 1199px.
+
+#### 5.7.8 Signature interaction and error states — implement from approved boards
+- Desktop dock default/hover/focus/current/light/dark/compact, mobile More closed/open/active; keyboard Escape, focus return, touch targets and safe area.
+- Disclosure closed/open, rapid toggle, keyboard; if disabled state legitimately needed explain why. Expanded content normal flow.
+- Diagram initial, selected node, visible explanation and static text version; no automatic focus shift on scroll. Button semantics instead of hover-only.
+- Copy email idle, success “Email address copied.” and failure “Could not copy. Please copy it manually.” Readable address always, no pretend success; status announcement and reset/timer cleanup.
+- Image loading geometry, failed image with meaningful alt/fallback and source link; intentional placeholder not fake UI.
+- Poster initial/loading scene/ready/failed or context loss with no layout jump; reduced/touch/no-JS static version. No loader that blocks content.
+- Incomplete evidence state is an internal design note, not a public feature teaser. 404: calm branded heading, explanation, Home/Work; route error: retry if meaningful, back navigation; no speculative authentication/forms.
+- Case navigation ordinary link on keyboard/touch/reduced/unsupported, immediate Back/forward and preserved scroll/focus. Deep link works without animation.
+- In Phase 6 export all three complete cases desktop and phone plus representative tablet/320px and interaction states; link exact source/frames from handoff.
+
+**Phase 4 important check:** V3 controls layout; phase 5 adds motion only after static HTML, responsive reflow and states verified. The primary mobile reading order is title/promise/actions before media (including reversed desktop spreads), portrait/name protected, current experience employer/date confirmed; no added decorative chapter labels, fake topology, heavy gradients, repeated card rows or seventh chapter. Actual production links verified, no placeholder internal destinations. Review 1440 entire long page and 390 entire long page alongside actual approved Phase 3 exports.
 
 ## Phase 5 — Cinematic motion, scroll storytelling and interactive experience system
 
@@ -432,6 +658,24 @@ Motion: mask headline lines 450–700ms (no delayed reading), 250–380ms magnet
 
 Output: scoped motion engine, 35 motion specifications implemented or documented conditional, bounded PrepStack shot sequence with 2D fallback and qualified 3D pilot, chapter-specific motion cards, recordings and performance traces.
 Exit: signature animation still recognizable, no input block or permanent hidden content; pin reverses and releases without extra spacers, all mandatory motion and fallback tests pass, optional effects remain disabled if unqualified.
+
+### Phase 5 Signature implementation contract
+
+Use the Phase 3 V3 specified individual cards as the target after actual Gate B approval, including all 35 IDs: no new choreography to replace the opening. Full desktop, lightweight native touch, reduced motion, and static/failure must independently be coherent experiences. Signature visual drama is distributed into three focal moments, with calm reading sections. Static poster + DOM story is mandatory; one eligible reversible pin maximum; no default mobile Canvas, other 3D scenes or velocity shaders. All six technologies have distinct responsibilities; no new competing animation/smooth-scroll library. If final storyboard timing differs from earlier starting ranges, record the approved value; never apply the old generic 1.4s intro to the protected animation.
+
+#### Signature choreography — how effects serve each scene
+| Scene | Enter / scroll | Everyday interaction | Exit / fallback |
+|---|---|---|---|
+| Hero | M01/M02 original; M24 only after settled and approved comparison | original name/portrait preserved, M04–07 and M25 unobtrusive | M03 coordinated chapter palette change, native skip and immediate static fallback |
+| Work | M11 title; M29 one bounded flagship scroll progression; M30 verified shots; M21 optional lazy depth | M09 zoom on selected media, M05/M25 CTA, M19/M34 conditional case navigation | M10 selective masks for supporting project images, normal flow and complete poster trace |
+| Experience | M11 heading, M17 fine copper line and grouped two stories | M32 native disclosure enhancement, optional M31 sticky role only on comfortable desktop | no pin, no perpetual animated timeline, normal mobile flow |
+| Expertise | M11 heading and M12 grouped capability reveal, M18/M33 relevant path on user selection | focusable nodes, static semantic alternative, M13 selected state | no duplicate network animation or WebGL by default (M22 off) |
+| About/Education | M10 controlled portrait mask, M27 small depth if desired, M14 quiet education line | direct résumé and anchor | leave portrait settled; no competing name intro, theme boundary |
+| Contact | M15 large closing line reveal; M03 theme | M06/M25 on eligible CTA, M20 copy/back to top immediate | final readable composition; M23 and M35 off by default |
+
+Use a storyboard timeline for every chapter: starting state (settled baseline for no-JS), first frame, focus-visible state, reveal midpoint, end, fast-scroll/interrupt and mobile alternatives. Sense of cinema comes from clear visual sequence, foreground/background transition timing and screen composition; do not layer all plausible effects together. Pin scrub is a narrative tool only; scroll reveal is selective, grouped and finite; CSS line wipes, masks, restrained parallax and hover are accents. Do not add scroll snapping, full-page page-turn, image distortion, cursor replacement or mandatory horizontal scroll. Leave quiet zones for reading. GSAP/ScrollTrigger/Lenis are the approved shared motion controls; Three.js/R3F/Drei remain optional progressive rendering stack, not three additional compulsory effects.
+
+**Implementation sequence:** protected original hero + scoped lifecycle; coordinated surfaces and native navigation; finite masks/reveals and tactile controls; poster and DOM pin with 2D fallback; only then lazy M21 pilot; experience line/disclosure + technical workflow; portrait/closing; opt-in conditional effects only after measurements. Compare M01–M35 individually to V3 cards and actual recordings, not just source existence. All advanced effects stay off when unqualified. M03 color harmony, M11 high-contrast Bodoni descender clearance, M10 selective authentic image masks, M17 two supported stories, M18/M33 three-step real file path, M15 quiet final reading state. Existing timings below remain ranges; V3's 400–500ms groups, 550–700 heading, 650–900 image, 250–450 theme; closing up to 900–1400ms overall composition but CTA immediately usable. GSAP contexts own their transforms; no repeat/global blur, no perpetual offscreen work. Compare fast reverse, anchor, focus, mode switch, actual frames and optional scene off/on.
 
 ### 7. Motion design system — cinematic without obstruction
 
@@ -491,8 +735,51 @@ Group stagger 45–70ms max four/six related items, total entry ≤800–1000ms 
 | M34 | Layout/shared-element continuity | — | Conditional Flip or supported route transition, immediate navigation fallback | T39 |
 | M35 | Velocity-responsive shader accent | — | Experimental off by default; decorative only, GPU gate | T35, T40 |
 
+#### 7.2.A Signature card-specific execution detail (same M01–M35, not extra IDs)
+| ID | Effect/location | Decision and concrete behavior | Verify |
+|---|---|---|---|
+| Card M01 | Portrait opening | Protected, original crop/scale/keyframes; interrupt to settled state on user input; no new hero Canvas or scroll lock | continuous original comparison/input |
+| Card M02 | SAHIL/SAMEER reveal | Protected original face/timing; single accessible name; preserve layout; no new split effect unless needed to preserve original | keyboard, SR, resize, font load |
+| Card M03 | Theme morph | Build coordinated surfaces/foreground/accent/nav/focus, 250–450ms; use instant safe foreground if interpolation fails contrast | sampled colors |
+| Card M04 | Floating dock | Build active movement 180–220ms; scroll-aware, width/height modes; stable key targets | anchors/history/keyboard |
+| Card M05 | Link/nav hover | Build underline and inner arrow +2–4px 180–220ms; focus equivalent; no hover-only text | rapid hover/focus |
+| Card M06 | Magnet | Refine max small displacement (~4–8px), reusable spring/quickTo, cached bounds; stationary hit target; reset on leave/blur | T37 touch/edge |
+| Card M07 | Cursor | Conditional fine hover only, native semantics; quickTo, relatedTarget delegation, clear leave/blur; no dependence | nested links, runtime preference |
+| Card M08 | Progress | Build unobtrusive native scroll range, responsive document length; no pushing history; reduced static/instant | end/short/resize |
+| Card M09 | Project zoom | Build inner image 1.02–1.045, 250–350ms, keep caption/CTA stable, sharp source | DPR/hover/focus |
+| Card M10 | Image wipe | Build selective 650–900ms mask; settled media visible if no JS; reserve frame | T34/T35 |
+| Card M11 | Heading reveal | Build masked lines y to neutral 550–700ms, 45–70ms stagger; single semantic heading; no clipping at zoom | font-load/SR |
+| Card M12 | Copy reveal | Selective grouped 400–500ms, small travel 8–16px, no parent/child double reveal; readable baseline | fast scroll/anchors |
+| Card M13 | Skills | Build meaningful node/selection feedback 180–300ms; no fake hover click | keyboard/touch |
+| Card M14 | Education | Quiet row/border reveal once; plain reading content, no false click affordance | focus/order |
+| Card M15 | Closing | Build line masks, scale 1.015→1 maximum, up to 900–1400ms composition; immediate contact | phone, copy |
+| Card M16 | Status pulse | Reject continuous pulse. Static accurate status only if verified | no misleading availability |
+| Card M17 | Experience line | Build copper stroke 0→1 as relevant rows enter; 400–600ms groups, static complete line otherwise | reduced/focus |
+| Card M18 | Architecture flow | Build user-driven highlights ~180–300ms, real node data with text | keyboard/touch |
+| Card M19 | Case transition | Conditional 250–400ms shared continuity, no wait before navigation; native fallback | deep link/back/error |
+| Card M20 | Copy/back to top | Immediate semantics/copy result, 150–220ms feedback; native scroll if reduced, timer cleanup | repeat/no Clipboard |
+| Card M21 | 3D flagship | Pilot only; poster first, lazy scene, 200–300ms crossfade, shared progress, 3–5° pointer cap | T25–T30 |
+| Card M22 | 3D expertise | Conditional off; only if clarity beats 2D and passes independent budget; explicit opt-in | T25–T30/T38 |
+| Card M23 | Contact atmospheric 3D | Conditional off, prefer CSS/static, never interferes with CTA | T25–T30 |
+| Card M24 | Hero exit depth | Conditional after original settles, y −12 to −20px, max 1.015 scale during first 25–35% exit, scrub ~0.3s; no new pin | T31/T35 |
+| Card M25 | Press/fill/arrow | Build stable button, 100ms press, 180–220ms arrow, 250–300ms fill; focus immediately | T37 |
+| Card M26 | Curtain/SVG | Selective wipe M10, one optional boundary mask if safe; no blocking or clipping interactive text | T34/T35 |
+| Card M27 | Layered parallax | Measured fine desktop only; inner layer ±12–24px across viewport, neutral mobile | T35 |
+| Card M28 | Media tilt | Conditional inner media ≤3°, 250–350ms settle; stable hit target; disable if quality suffers | T35/T37 |
+| Card M29 | Bounded pin scrub | Build one PrepStack stage only; 0.8–1.2 viewport heights, reverse, natural scroll, no snapping | T31–T33 |
+| Card M30 | Verified screenshot sequence | Five shots, real states, 2D equivalent; only verified counter numbers, visible immediately | T33/T40 |
+| Card M31 | Experience sticky | Native desktop sticky only where height and zoom fit; mobile linear; not a GSAP pin | T36 |
+| Card M32 | Disclosure | Immediate aria-expanded/details state; optional measured height transition 200–300ms, finish/cancel on fast toggle | T36/T37 |
+| Card M33 | SVG path | Real node activation, optional finite 500–750ms stroke; accessible controls and text | T38 |
+| Card M34 | Layout/shared element | Conditional GSAP Flip or supported route transition if history/focus stable; 250–400ms no wait | T39 |
+| Card M35 | Velocity shader | Experimental off by default; decorative only, never distort text or product screenshot; strict GPU gate | T35/T40 |
+
+M01/M02 preserve existing creative timing and choreography; refactor implementation only as approved. The wording in the V3 card inventory protects the original animation, not necessarily every old line of code. M01/M02 preserve creative timing; do not replace with arbitrary 1400ms intro. Original opening comparison is an outstanding baseline requirement. Nonblocking behavior, repeat visit policy, and fixes must preserve the signature; short rerun or once-per-session only with owner approval after comparing original. Skips and interruption always settle, including anchor navigation.
+
+The Signature card details above govern any differing historical starting ranges; actual Phase 3 reviewed frames and user-approved timing take precedence. Test both versions only where a visible difference needs approval.
+
 #### 7.3 Micro-state specification
-For all actionable elements implement default, hover only on suitable pointer, focus-visible, active, selected/current, disabled only when meaningful, busy/error/success where relevant. Use stable hit target and minimum 44×44 CSS px internal target; WCAG AA minimum target rules distinct [R28]. Hover and focus cannot be the only way to reveal essential content. Underlines start/end predictably; arrows shift minimally, don't move the clickable region. Native pointer/caret remains available; custom cursor never hides keyboard focus. Cursor states: ambient, link, media/interactive only; reset on pointerleave, blur, scroll modal, unmount, media changes. No custom cursor on forms or text selection if it interferes. Magnetic inner layer displacement cap ~6–10px, geometry read once on enter/resize/scroll invalidation; no per-event layout read; reset on leave/blur. Use active feedback selectively, not all links. Menu backdrop and panel can animate 180–250ms; no focus during hidden transition; skip animation if reduced. External links open predictably, labelled if new tab. Copy feedback visible and announced; no fake success on failure.
+For all actionable elements implement default, hover only on suitable pointer, focus-visible, active, selected/current, disabled only when meaningful, busy/error/success where relevant. Use stable hit target and minimum 44×44 CSS px internal target; WCAG AA minimum target rules distinct [R28]. Hover and focus cannot be the only way to reveal essential content. Underlines start/end predictably; arrows shift minimally, don't move the clickable region. Native pointer/caret remains available; custom cursor never hides keyboard focus. Cursor states: ambient, link, media/interactive only; reset on pointerleave, blur, scroll modal, unmount, media changes. No custom cursor on forms or text selection if it interferes. Magnetic inner layer displacement cap ~4–8px, geometry read once on enter/resize/scroll invalidation; no per-event layout read; reset on leave/blur. Use active feedback selectively, not all links. Menu backdrop and panel can animate 180–250ms; no focus during hidden transition; skip animation if reduced. External links open predictably, labelled if new tab. Copy feedback visible and announced; no fake success on failure.
 
 #### 7.4 Lifecycle engineering and fallback contract
 - Content is visible by default (SSR/no-JS). Apply enhancement class only once runtime initialized; never mark focusable content inaccessible with opacity only. If hiding purely decorative fragments, preserve semantic text. On focus, direct anchor, hydration error, missed observer callback or animation exception, reveal final state immediately. Avoid a global pre-JS hidden class or long timeout.
@@ -505,7 +792,7 @@ For all actionable elements implement default, hover only on suitable pointer, f
 
 #### 7.5 Approved six-technology stack — cinematic motion + isolated 3D
 
-The owner approved using all six technologies. Their responsibilities must not overlap unnecessarily. GSAP, ScrollTrigger and Lenis already serve the current portfolio; Three.js, React Three Fiber and Drei are approved additions for a carefully bounded 3D subsystem. SplitText remains a GSAP plugin for typography. The site must still be complete with 3D disabled.
+The owner approved the six-technology stack; Signature Edition requires core motion technologies where justified and a bounded optional 3D pilot only after static and DOM gates. Approval is permission to use, not a requirement to ship failing effects. Their responsibilities must not overlap unnecessarily. GSAP, ScrollTrigger and Lenis already serve the current portfolio; Three.js, React Three Fiber and Drei are approved additions for a carefully bounded 3D subsystem. SplitText remains a GSAP plugin for typography. The site must still be complete with 3D disabled.
 
 | Technology | Responsibility | Implementation boundary |
 |---|---|---|
@@ -529,7 +816,7 @@ The owner approved using all six technologies. Their responsibilities must not o
 | Contact | Conditional | Small atmospheric copper accent or sculptural visual if it genuinely strengthens the final frame; default CSS/static and never obscure CTA. |
 | Chapter transitions | Conditional | Small borrowed-from-own-scene accent only if measured; never a sitewide WebGL overlay or 3D transition prerequisite. |
 
-**M21 storyboard (starting proposal, approved as part of design review):** settled editorial poster immediately; load scene only near viewport after primary content is usable and when eligible; crossfade poster to ready scene ~200–300ms without geometry shift. On desktop, subtle camera/plane depth changes tied to scroll progress from 0 to 1 over its own bounded pin stage as specified in 7.8–7.9 (natural page scroll, never lock) and optionally small pointer rotation within ~3–5 degrees, with 250–450ms settling. No automatic orbit, giant spin, particle swarm or repetitive idle animation. Use real captured interface, original geometric objects and licensed/own textures. Product title, benefit, demo and case-study links remain outside Canvas. Low-power/touch/reduced/unsupported mode: poster only by default; mobile may opt in to a simple non-scroll-blocking scene after testing. Use semantic buttons for any meaningful scene interaction, never raycast-only controls. M22/M23 are not mandatory for launch.
+**M21 storyboard (selected design direction, actual design approval and technical gates pending):** settled editorial poster immediately; load scene only near viewport after primary content is usable and when eligible; crossfade poster to ready scene ~200–300ms without geometry shift. On desktop, subtle camera/plane depth changes tied to scroll progress from 0 to 1 over its own bounded pin stage as specified in 7.8–7.9 (natural page scroll, never lock) and optionally small pointer rotation within ~3–5 degrees, with 250–450ms settling. No automatic orbit, giant spin, particle swarm or repetitive idle animation. Use real captured interface, original geometric objects and licensed/own textures. Product title, benefit, demo and case-study links remain outside Canvas. Low-power/touch/reduced/unsupported mode: poster only by default; mobile may opt in to a simple non-scroll-blocking scene after testing. Use semantic buttons for any meaningful scene interaction, never raycast-only controls. M22/M23 are not mandatory for launch.
 
 **Architecture and implementation sequence:**
 1. Create a server-rendered ProductExhibition with reserved aspect-ratio, optimized static poster, content and CTAs. Client SceneGate listens to viewport, visibility, motion preference and chosen device policy. A per-scene dynamic import from a client boundary keeps expensive modules out of the initial route payload; do not statically import the 3D stack anywhere in shared layout, main motion provider or hero.
@@ -658,6 +945,13 @@ Art direction: use authentic, high-res screenshots on original restrained planes
 
 **Integration sequence:** implement static scene first (Phase 4), prototype DOM-only bounded pin (Phase 5), validate native interaction and reverse state, integrate lazy R3F demand rendering (Phase 5), add real case study evidence and screenshots (Phase 6), run 3D + pin tests (Phase 7). Test 0%, 15%, 40%, 65%, 85%, 100% progress, scrolling forwards/backwards and jumping directly via anchor. Take reference screenshots at each in full and poster modes. If the scroll budget cannot convey the story, keep the narrative as naturally scrolling rows; never force users to wait.
 
+#### Signature gallery material, framing and capture overlay (V3 §6)
+
+**Signature gallery design and storyboard frames:** At 1440 reference stage width ~1288, height ~800; in mobile ~390×300. Use actual responsive dimensions, poster plane about 82% desktop / 89% mobile, true aspect ratio, no re-rendering the product interface. Five shots must feel like one continuous directed product exhibit, not unrelated presentation slides. At progress 0/15% show full product/context and accessible actions; 40% feature shot with actual verified workflow if available (otherwise keep public poster and show only verified explanatory text); 65% carefully highlight confirmed feature boundaries; 85% settle into real engineering explanation with accessible HTML label; 100% return to a clear frontal screen, release toward InForge. Show matching static stills in order. Depth is restrained camera approach and modest light/material response, no 360° turn, forced dramatic angles, dynamic blur, fake glass or cinematic lighting over important UI. Keep screen text high fidelity and use a click-to-enlarge authentic capture where needed. Store storyboard refs with real image provenance. Produce desktop progress strip, short-height behavior, mobile static gallery and failure/reduced mode, not just a single renderer screenshot.
+
+- Build normal-flow stage before pin. If entire tall composition cannot fit, reserve sufficient viewport height, use a smaller measurable inner stage with content outside or disable pin. Never force 800px stage into 720px viewport with CTA/dock overlap. All six boundaries 0/15/40/65/85/100 captured with real eligible screenshots and poster/2D equivalent. Proof strip is separate, not an animated fake metric. Until authenticated states are available, public landing poster and verified readable explanation only; no fabricated replacement scene.
+- Use matte noir, warm direction, copper seam and crisp front-facing genuine UI. Keep title/actions and essential callouts HTML; no product interface transformed illegible by shaders. Keep M22/M23/M35 disabled by default. Any further scene must independently justify clarity, performance and owner consent.
+
 #### 7.10 Chapter-by-chapter motion implementation sheet
 
 Apply this in conjunction with 5.1–5.6. Each effect is an enhancement to the approved original visual layout; all timings are proposed starting values, not proven optimal. Design review must show still frames and recorded motion, not just screenshots.
@@ -675,23 +969,23 @@ Apply this in conjunction with 5.1–5.6. Each effect is an enhancement to the a
 | VaultDrive image M10/M27 | Enter view and pass scene | Alternate restrained directional curtain based on composition, depth ≤24px | Distinct from InForge but same motion tokens; no repetitive full-screen masks |
 | Work-to-case M34 | Explicit link action; destination available | Optional shared visual morph/crossfade ~250–400ms; not a navigation delay | URL, focus, history, deep links and native link fallback; no blocking overlay |
 | Experience introduction M31 | Within its own chapter on eligible desktop | CSS sticky top offset measured from dock/header; no animation needed for sticking | If intro exceeds available height or zoom, use normal flow; never cover cards or overlap next chapter |
-| Experience rail M17 | Enter chapter; decorative rail maps to contribution viewport progression | Copper progress line with measured length; direct progress or once-only 500–750ms draw as appropriate | One coherent choice, not both drivers; text/module list always available; static complete rail when reduced |
+| Experience rail M17 | Enter chapter; decorative rail maps to contribution viewport progression | Copper progress line with measured length; once-only 400–600ms group draw as appropriate | One coherent choice, not both drivers; text/module list always available; static complete rail when reduced |
 | Experience module entry M12/M17 | Actual row enters view | 400–500ms grouped reveal, y 8–16px or opacity on decorative elements; stagger max 4 | Stop pending animation on focus; avoid hiding technical copy |
-| Experience detail M32 | User activates disclosure | 180–280ms expand/collapse; icon 90°/180° as appropriate, no bounce | Immediate aria-expanded, real button/use details; focus remains trigger; no auto-collapse, no live region spam |
+| Experience detail M32 | User activates disclosure | 200–300ms expand/collapse; icon 90°/180° as appropriate, no bounce | Immediate aria-expanded, real button/use details; focus remains trigger; no auto-collapse, no live region spam |
 | Expertise entry M11/M12 | Heading and group visible | Line mask ~550–700ms, short group entry ~400–500ms | Static capability proof links available, no fake skill levels |
-| Expertise flow M18/M33 | Intentionally select node/Run example | 160–250ms feedback; path draw 300–500ms; one ordered step/edge | Equivalent text; allow reset/replay by user; no perpetual pulse, no drag-only action |
+| Expertise flow M18/M33 | Intentionally select node/Run example | 180–300ms feedback; optional finite path draw 500–750ms; one ordered step/edge | Equivalent text; allow reset/replay by user; no perpetual pulse, no drag-only action |
 | Expertise optional 3D M22 | Explicit activation only if meaningful | Apply 7.5 resource and fallback budgets; limited scene motion | Static SVG/HTML remains primary; no generic node decoration |
 | About M10/M27 | Approved second portrait enters view | Mask 650–900ms; subtle layer parallax max ±12–24px; on phone simple entry | Real portrait; no hero re-run, no zoom into face that changes crop at small width |
 | About type M11/M12 | Intro enters view | 450–550ms restrained group/line transition | Long biography plaintext, no letter splitting |
 | Education M14 | Degree row enters view / focusable related link | One entry 300–450ms, thin rule accent; hover only useful linked items | Actual credentials, semantic heading, no moving timeline when reading |
-| Contact closing M15 | Contact headline enters viewport | 450–700ms line masks, optional range scale 0.98→1.00 | Dramatic composition, immediate CTA; no pinned final scene |
+| Contact closing M15 | Contact headline enters viewport | 550–700ms line masks within up to 900–1400ms total composition, optional scale 1.015→1.00 | Dramatic composition, immediate CTA; no pinned final scene |
 | Contact glow M23 | Conditional decoration upon first view | Subtle matte/copper material accent; no automatic continuous movement | CSS/static preferred; no essential info inside scene |
-| Contact magnet/copy M06/M20/M25 | Pointer over CTA, deliberate copy, native back-to-top action | Inner visual ≤6–10px, settle ~380ms; press ~100ms; copy state 1.5–2s then reset | Actual mailto and readable email; truthful success/failure, keyboard focus, cancel timers |
+| Contact magnet/copy M06/M20/M25 | Pointer over CTA, deliberate copy, native back-to-top action | Inner visual ≤8px, settle ~380ms; press ~100ms; copy state 1.5–2s then reset | Actual mailto and readable email; truthful success/failure, keyboard focus, cancel timers |
 | Page progress M08 | Native scroll movement/resize | CSS transform scaleX or equivalent, no lengthy lag | Progress derived from actual document position including pin spacing; reduced static or direct updates |
 
 **Selected Work motion details:** no 3D in all projects at once. PrepStack is the large signature shot. InForge and VaultDrive each use actual project screenshots, distinct crop/direction and understated depth. Reserve screenshot layout ratios; optimize source size and verify each screenshot remains clear at device DPR. Do not add explanatory labels inside WebGL if DOM can do it better.
 
-**Experience details:** sticky left role/date heading only on sufficiently wide/tall desktop; right side brings four verified engineering contributions through ordinary page flow. Copper rail progress is a complementary decorative indication, not a progress requirement to unlock content. Native disclosure default may be expanded for important details; no hover-only reveal. No payroll or staff data in diagrams. Touch/keyboard can open/close each item, rapid clicks settle correctly, transition adapts to content height, no unusual aria-live announcements for decorative motion. Sticky is disabled when it would exceed safe available height.
+**Experience details:** sticky left role/date heading only on sufficiently wide/tall desktop; right side brings the two currently supported public-safe engineering contributions through ordinary page flow (additional historical candidates only after evidence/permission). Copper rail progress is a complementary decorative indication, not a progress requirement to unlock content. Native disclosure default may be expanded for important details; no hover-only reveal. No payroll or staff data in diagrams. Touch/keyboard can open/close each item, rapid clicks settle correctly, transition adapts to content height, no unusual aria-live announcements for decorative motion. Sticky is disabled when it would exceed safe available height.
 
 **Expertise details:** default static complete diagram shows labeled nodes and arrows. An HTML control selects a real scenario (e.g. “Verify upload,” if supported, or “Route approved event” after code validation). Active node and corresponding description update immediately, then optional SVG stroke animates the chosen edge; use selected state beyond color alone. A user can advance/replay/reset without needing precise dragging or timing. Avoid claiming a simulation is a live backend run; label illustrative workflow and cite evidence. If user activation stops mid-sequence, settle or reset clearly; do not start another hidden animation. Mobile vertical ordered list/diagram. Any 3D representation must add useful understanding of relationships; it must not replace labels or the 2D version.
 
@@ -705,7 +999,7 @@ The micro-state constraints in 7.3 apply unchanged. Expand details here to make 
 | Text link | Underline grows from edge then retreats consistently 180–220ms; arrow may translate | Native navigation or actual click callback, no delay | Underline/outline focus equivalent; never motion-only destination |
 | Dock link | Active indicator slides/scales between slots ~200ms; no hover-driven active chapter change | Real anchor updates hash only on click, not passive scroll | Menu and direct links keyboard accessible; active aria-current appropriate |
 | Project media | Image depth or zoom M28, optional contained cursor cue; actual screenshot remains sharp | Real link to case/demo identified; no disguised clickable area | Focus-visible outline and visible CTA, no hover-only labels; tap first click opens intended destination |
-| Disclosure | Indicator accent and text contrast | aria-expanded updates immediately; optional 180–280ms measured height, icon rotates to state | Button keyboard usable; region visibility/focus semantics correct; motion off instant |
+| Disclosure | Indicator accent and text contrast | aria-expanded updates immediately; optional 200–300ms measured height, icon rotates to state | Button keyboard usable; region visibility/focus semantics correct; motion off instant |
 | Architecture node | Brief highlight on interactive node | State updates and relevant text panel; animate actual edge if requested | DOM buttons and visible state; selection works independently of SVG/3D |
 | Email copy | Simple underline/icon cue | Await clipboard result, show success or failure, use brief visual check only after success | Announce meaningful outcome once; visible email and mailto fallback; reset on repeated action |
 | Resume / external | Stable labeled link with understated arrow | Actual link opens approved target, label new-tab behavior where appropriate | Always accessible, no interstitial loading gate |
@@ -753,7 +1047,7 @@ For each M01–M35 create a motion card in docs/motion-storyboard.md (or equival
 
 1. Verify each E01–E11 claim with approved code, tests, screenshots or owner-supplied evidence. Remove unsupported metrics instead of inventing numbers.
 2. Create PrepStack flagship page first: human problem, actual workflows, architecture, deterministic and AI boundaries, engineering decisions, benchmark methodology if reproducible, limits.
-3. Create InForge case page: rules, queue, audit and recovery; exact reliability guarantees and known limitations. Create VaultDrive page: upload quota/verification/finalization and storage/folder recovery.
+3. Create InForge case page with current evidence-qualified AI-assisted Gmail triage; rules, queue, audit/recovery and exact guarantees only if E04/E05 verified with permission. Create VaultDrive page with upload quota/verification/finalization and storage/folder recovery only where verified.
 4. Complete Experience contribution disclosures with approved scope, role and dates; anonymize examples. No employer confidential screens, records or source. Optionally add detail page only if enough safe evidence.
 5. Build one small real interactive diagram, with textual equivalent and stable touch/keyboard controls. Do not add a graph library unless complexity justifies it. Connect every capability group to a project or experience evidence entry.
 6. Verify live demo flows and link destinations; record cold starts and known limits truthfully. Optimize actual screenshots for DPR, write captions and metadata. Ensure the homepage's selected work summarizes but does not duplicate case pages.
@@ -776,6 +1070,66 @@ Every project page is a credible technical exposition, not a marketing landing p
 9. Navigation: next project and back to selected work; direct route and browser history work.
 Use real screen captures, approved synthetic data, code snippets linked to exact public commit where safe. Never expose private data or internal source.
 
+### 6.A Signature Edition project-by-project execution (three distinct cases, V3 §4)
+
+**Signature Edition case art direction (design full desktop and mobile, not merely content outlines):**
+| Case | Opener / media | Distinctive evidence exhibit | Reading / closing |
+|---|---|---|---|
+| PrepStack | Warm-noir monumental title and centered front-facing planning gallery, actual public screenshot until authorized workflow captures | Clearly distinguish deterministic planning rules and AI assistance; real workflow sequence with preview-before-save, visible limitations | Ivory editorial reading, large evidence captions, restrained warm rose; next InForge |
+| InForge | Asymmetric dark editorial split, readable product context, actual landing media; no generated inbox | Real policy/review/queue/error path only after source and authorization. Quiet sequential strips rather than unverified animated cluster | Ivory narrative, short factual case if evidence sparse; next VaultDrive |
+| VaultDrive | Calm refined dark product title and genuine file UI, emphasizing clarity not a device glamour shot | Reserve / upload / confirm diagram and trust boundary where verified; accessible decision nodes, failure/recovery explanation | Ivory technical story and clearly separated trade-offs; next PrepStack |
+
+All cases inherit same font and palette but not cloned hero layouts. Desktop intro uses 7/5 or asymmetric 5/7; phone title, value, scope, actions, then media; generous but content-driven spacing. Use 80–108px desktop case name / 49–58px phone as starting points, readable case body 19–21/18–19px. Actual screenshots with legible frame and caption, readable enlarged link if needed. No fabricated graphs/test metrics. Optional small shared-element or line reveal only if native route semantics, history, keyboard and speed remain intact. Each must include meaningful back/next link, complete narrative, visible current state and actual rendered desktop/mobile exports.
+
+#### 6.A.1 Shared page sequence
+1. Breadcrumb / Back to work; project name H1, a plain-English product promise, current verified scope/status, demo/source actions.
+2. Authentic image/video poster with caption and alternative text, stated revision or historical context.
+3. Problem, users, constraints, individual role and collaborators (confirm actual ownership). Stack and verified dates in quiet metadata.
+4. Three-step user journey with real screenshots and captions. Avoid generated product mockups, invented users or edited factual UI.
+5. System context: actual components, arrows with semantic explanation and ordered text equivalent. Distinguish confirmed deployment vs local.
+6. Three engineering decisions where support exists: real problem → implemented choice → why → trade-off → limitation → evidence source/commit/test; missing reasoning is an owner question, not fabricated rationale.
+7. Reliability, permissions, validation, failure paths and recovery only where implemented and checked. Show failures and limits rather than absolute guarantees.
+8. Results with verified evidence only: dated environment, workload, configuration, reproducible command/result, distribution/error rate where relevant. No invented metrics, zero placeholder numbers or claims of production capacity from local tests. Show qualitative verified functionality if metrics unavailable.
+9. Reflection and future direction: owner-confirmed learning and clearly labeled planned work, not feature claims.
+10. Next case and back to work, persistent clear contact route. Case-specific metadata, Open Graph and sitemap implemented across Phase 4/6/8; no premature production routes.
+
+#### 6.A.2 PrepStack — flagship
+**Title:** A study plan that fits the time you have.  
+**User promise:** Interview preparation organized around available time, rather than a pile of unrelated material.
+- Intro shows real plan/dashboard state only if verified; historical screenshot may be a marked design reference. Live https://prepstack-ss.vercel.app/ ; source https://github.com/SahilSameer18/prepstack
+- Journey: set goal/time → review generated daily or weekly plan and study material → adjust plan or explore role analysis if supported. Capture PS-01/02 first; PS-03/04 require authorized verified states.
+- Architecture: browser → API → actual data store; verified AI boundary. Show where deterministic schedule/scoring ends and AI assistance begins. No invented service topology.
+- Decision 1 deterministic planning: verified task generation constraints; decision 2 preview before save: confirmation/history behavior and actual limitations; decision 3 role analysis: distinguish extraction/model output from code-derived score and validation. E02/E03 gate.
+- Reliability: investigate stale preview, permission boundaries, validation, conflict, unavailable model; source/test actual response; no hallucination-free or hiring-probability guarantee. Fictional examples only.
+- E01 benchmark numbers excluded until method, workload, commit, environment and outputs checked. Local test not production capacity.
+- Distinguish shipped, experimental, pending. Reflection reviewed by owner. Next → InForge.
+
+#### 6.A.3 InForge — focused inbox workflow
+**Title for current evidence:** AI-assisted Gmail triage. Proposed deeper heading “Gmail triage with a human review step” only when E04 confirms.  
+**User promise:** AI assistance for organizing email workflows. Live https://inforge-s.vercel.app/ ; source https://github.com/SahilSameer18/InForge
+- Public landing capture is product context, not proof of OAuth or inbox changes. IF-01 current; IF-02/03 need authorized fictional/sample inbox and evidence.
+- Candidate journey (not publication copy): proposed inbox action → rule and approval → audit/recovery only after checking sources.
+- Candidate topology: Gmail notification/sync → rule/AI proposal → approve/allow/block → background work → audit/recovery; verify actual ordering, components, permissions and boundaries. In past source-content access was declined; do not retry without authorization.
+- Decision slots E04/E05: policy outside model output; actual queued work/retry/backoff/duplicates; exact audit and compensating/undo boundaries. Do not assert these before verification.
+- Investigate OAuth/network/model output failure, retries and irreversible actions only with permission; no real private inbox or credentials. Confidence thresholds not accuracy or proof of safety. Historical ~2.3s and 41 suites excluded until verified. Cold-start caveat only after current observation.
+- Use a deliberately shorter factual case if evidence remains pending. Next → VaultDrive.
+
+#### 6.A.4 VaultDrive — trustworthy file workflows
+**Title:** File storage with organization and recovery.  
+**User promise:** Organize uploads in folders and recover supported deleted content. Live https://vaultdrive-s.vercel.app/ ; source https://github.com/SahilSameer18/vaultDrive
+- VD-01 public context; VD-02/03/04 actual upload, folder/sharing, trash/restore only from authorized disposable content. Never publish active signed/private links.
+- Journey: upload fictional files → organize folders/access → trash and restore supported items.
+- Architecture: actual client/application server/storage-provider interaction, trust boundaries, metadata update and quota accounting; verify exact components.
+- Decisions E06/E07: direct upload keeping file bytes off app server where implemented; confirmation checks/reservation/provider metadata and duplicate/error cases; explicit folder/trash restoration rules. Show exact scenario and limitation; no universal recovery or exactly-once promise.
+- Failure review: oversized/quota input, invalid metadata, failure/duplicate confirmation, separately removed children, permanent deletion. No invented rollback behavior.
+- E08 100MB and 70 tests excluded until current config/output verified; do not publish batching/chunk details without source context. Next → PrepStack.
+
+#### 6.A.5 Actual evidence readiness and professional story
+- V3 review recorded 503 and Render routing “suspend-by-user” for PrepStack public backend endpoints and InForge /api/me on 27 December 2026. This is previously recorded evidence, not a newly verified current result. Verify public reachability at release; do not restart services, access authenticated demos or private inbox/company source without permission. Public landing captures PS/IF/VD establish visual context only, not successful authenticated workflow. No fake status, private data or fabricated test numbers.
+- E09 confirmed current public-safe topics: leave approval (overlapping leave requests and paid-leave balance checks during submission/approval) and shared file handling (shared upload validation and access checks for documents/equipment photos across HR modules). Conceptual Request → Check overlap & balance → Approval and Upload → Validate & check access → HR module strips need permitted ordering/source verification. Do not promote older concurrency, immutable payroll revisions, operation journals, recovery or asset state-machine candidates to public claims without verified permission/role/source. Confirm employer/period again at publication.
+- Capability names and evidence links: APIs & application rules, Data & file lifecycles, AI-assisted products, Complete interfaces. Architecture exhibition is the actual source-qualified A file’s journey Reserve capacity → Direct upload → Confirm upload, not a live backend simulation or complete topology. Node controls and text alternative; 2D default. Use accurate source links and constrain claims to confirmed scope. No extra skill graphs/logos for decoration.
+- End-to-end case acceptance: actual case routes and metadata in framework, readable desktop/tablet/phone, meaningful user story, individual scope, trade-offs and limitations, real media captions, source links when public, no dead next/back. Evidence register links each published claim to code/test/date/permission. Keep unavailable metrics out of copy. Compare actual rendered layouts to Phase 3 handoff, then confirm Phase 7 regression baselines.
+
 #### Evidence verification queue (do not publish these as newly verified)
 | ID | Candidate claim in previous audit/user context | Required check |
 |---|---|---|
@@ -787,7 +1141,7 @@ Use real screen captures, approved synthetic data, code snippets linked to exact
 | E06 | VaultDrive direct Cloudinary upload + quota reservation + verification, retry/idempotence | Verify personal scope and real constraints with demo/tests |
 | E07 | VaultDrive nested folders, independent trash operations, recovery | Verify cases and invariants; use fictional files |
 | E08 | VaultDrive 100MB limit and 70 tests reported | Confirm current configured cap and test count/command; size cap is not speed |
-| E09 | Mobiyantra contributions in section 5.3 | Verify personal role, exact title/date, company publication permissions and public-safe details |
+| E09 | Professional contributions in section 5.3 (Mobiyantra historical project reference; Wazirz SM Pvt. Ltd. employer per D022) | Verify personal role, exact title/date, company publication permissions and public-safe details |
 | E10 | All resume, education, social URLs, work status | Owner-approved current version, accurate anchors and destinations |
 | E11 | Project demo reachability/cold starts | Check initial load, main workflow, mobile, error states; record date, no uptime guarantee |
 If proof unavailable: remove number, qualify statement or put limitation in case study; never turn a plan into a shipped feature.
@@ -810,6 +1164,37 @@ If proof unavailable: remove number, qualify statement or put limitation in case
 
 Output: complete QA report, measured performance, accessibility findings, CI results, scored feedback, resolved audit register.
 Exit: every P0 gate passes, physical-device/browser limitations explicitly documented, no verified claims misrepresented. Do not proceed when blocking tests are skipped.
+
+### Phase 7 Signature overlay — QA remains additive to T01–T40
+
+Do not replace or renumber any original automated/manual scenario. For every Signature-specific check record exact commit, version, browser, CSS viewport, DPR, input/motion mode, result, screenshot/trace and fix/retest. Use Phase 3 actual approved review exports alongside concept PNGs, not image-only design as pass. Main acceptance: identity, luxury type/spacing, story/technical substance, genuine assets, scroll/input quality, accessibility/CWV and four visitor outcomes all coexist.
+
+| Overlay ID | Verify in addition to existing tests | Acceptance |
+|---|---|---|
+| SQ01 | Protected original name/portrait continuous film, normal/slow, desktop and phone (A04/M01–02) | Composition/choreography and recognizable original preserved; input interrupt settles; no loader or Canvas. |
+| SQ02 | Font loading, axes/weights, kerning, wraps, Bodoni descender/italic clearance, original Barlow scope (T visual/reflow/accessibility) | Actual licensed WOFF2, no fake weight or overflow at 320/200% zoom, no unexpected font swap shifts; actual transfer ≤120KB critical or approved corrective plan. |
+| SQ03 | New semantic palette/actual contrast and transitions 0/25/50/75/100, focus and state (M03) | AA combinations, dark/light surface transitions not independently illegible, decorative seams not essential input boundaries. |
+| SQ04 | Gallery 1440/390/320, source image clarity at DPR, stage size and text→action→media order | Distinct flagship vs asymmetric InForge/VaultDrive, no crop hiding core UI, honest public context/real proof, no fake metric. |
+| SQ05 | Experience dossier, disclosure, timeline line, optional sticky and mobile strips | Confirmed role/date/2 stories, no nested scroll or hidden focus, conceptual labels and no unsupported claims. |
+| SQ06 | VaultDrive technical diagram, keyboard/touch/reset/text/no JS | Meaningful source-qualified path; selected state beyond color; 2D equivalent; no false topology. |
+| SQ07 | About/Education and closing | Genuine portrait, #education accessible, no extra theme, huge type fits and CTA/email/arrow don't collide, useful copy result/fallback. |
+| SQ08 | Dock/menu and all seven section anchors at 899/900/901, 1199/1200, 719/720 height, 1599/1600, landscape, safe areas | No nav gap; current and focus states correct, no overlap, immediate resume/contact, native touch. Legacy 1500 threshold included. |
+| SQ09 | Five shots at six boundaries, DOM vs optional Canvas, fast/reverse scroll, resize/route/color/mode switch | One bounded pin, no extra spacers, native no-pin fallback, actual stage fits; same coordinates and readable content. |
+| SQ10 | Three complete distinct case pages and all UI states | Native route/next/back/404/error, meaningful source/evidence and mobile reading, no hidden links/stale data. |
+| SQ11 | Four-audience journeys at real devices, whole-page aesthetic rhythm and readability | Measured task completion/qualitative feedback, no fake rank; no redundant animation or filler; benchmark against same rubric. |
+| SQ12 | Cold/warm production trace with 3D off/on, low-power and reduced/failed modes | Existing CWV/asset budgets and actual GPU/scroll traces; if pilot fails, use static poster without losing story. |
+
+#### Signature Edition artistic and interaction acceptance gates
+Review actual layout exports alongside both new concept boards (not pixel-perfect blind imitation). Record concrete comparison by chapter: hierarchy, letter shape/weight/optical size, wraps/descenders, focal point, grid/proportion, image sharpness, density, surface and accent, alignment, helpful content/action and transition to next chapter. Hero baseline comparison is stricter than all other design reference comparisons.
+- Desktop 1440: clearly recognizable original opening; full gallery distinct from supporting asymmetric spreads; dossier Experience; full-width system exhibit; editorial genuine portrait; dramatic readable close.
+- Phone 390 and 320: all sections recognizable, no clipped serif descenders/italic, meaningful reading order; no stage requiring drag or pin; sufficient safe-area and stable touch hit zones. Test 200% zoom and short landscape; no hidden controls or squeezed multi-column cards.
+- Verify font render at 1×/2× DPR, high contrast and reduced preferences; compare actual screen visual quality, not font name alone. Confirm editorial copper does not reduce CTA readability.
+- Full-page composition must feel paced and deliberate: no filler gaps, repetitive giant headings or identical grid cards, no ornamental UI without a purpose. Compare quiet reading versus three dramatic scenes.
+- Storyboard review covers time, scroll, rapid interaction, reverse, breakpoints, failure and static variants. Native links, footer, contact and resume are immediately reachable. Prohibit animation from hiding the only text or control.
+- Use review-only real browser recordings and frame checks to adjudicate the “super smooth” ambition; static PNG cannot prove it. Where a richer effect doesn't outperform simple HTML, choose simpler. If tests unavailable, mark blocked, not passed.
+- Invite the owner to evaluate whether each audience can complete representative tasks and whether the whole site looks like Sahil's own product identity; use post-eight-phase studio plan for independent comparative feedback, not as excuse to defer Phase 3 basics.
+
+**Phase 7 stop:** any blocker (including loss of original hero identity, inaccessible/reflow failure, unverified claim, broken contact/resume, required visual state missing, major regression or skipped required gate) prevents launch. A static 2D fallback that meets quality and usability is valid; do not block release solely because optional 3D or shader is disabled. Store actual QA report with A/E/M/T IDs and supplemental SQ links, repeat failing scenarios and note device availability. No invented field data or performance success.
 
 ### 9. Accessibility, speed and operational quality
 
@@ -905,9 +1290,17 @@ Designers review screenshot and full interaction; engineers inspect code/case cl
 Output: signed release checklist, production smoke report, rollback record, maintenance calendar.
 Exit: owner-approved public site works across tested devices, all mandatory gates passed, known limitations disclosed.
 
+### Phase 8 Signature private preview and final release package
+
+- Enter only after actual Phase 7 acceptance (A01–A76/E01–E11/M01–M35/T01–T40 + SQ01–SQ12 applicable results), not merely completion of design documents. Confirm branch, exact preview revision and runtime dependency/asset manifest. Review-only prototypes are not the production deliverable. Keep live portfolio available for ongoing applications; no unsolicited publication.
+- Present the full desktop/mobile walkthrough (1440×900, 390×844, 320, tablet/short desktop and real phone where possible), original hero side-by-side normal + slow recording, six alternating chapters, 3 cases and all states. Show poster/DOM/qualified 3D, pin fast/reverse, touch/native and reduced/JS failure; actual typography and contrast, screen reader/keyboard, source/claim evidence and verified resume/contact, not just still images. Explain deviations from approved Signature art direction, proof constraints and optional effects left off. Owner checks visual, career identity, professional/evidence permission, privacy/security and every essential task.
+- Use original rollback checklist; private preview indexing and production env verify, explicit approval before merge/deploy. Final smoke at deployed URL plus direct anchors/#education, case routes, 404, sources/demos/resume, copy success/denied, share metadata, robots/sitemap, cache/security, mobile dock/hero and poster. Record current availability date, status and actual response (200 doesn't prove project internals).
+- Maintain brand system and approved assets as living source, don't reintroduce generic fonts/sections or add another homepage theme. Monitor 24–72h; monthly claims, employer date, resume/social/demo and dependency checks; quarterly real media/evidence; retain rollback and version references. No public inflated award or top 0.1% claim.
+- After Phase 8, execute the already separate Studio-Level Refinement Plan (comparative critique, independent review and targeted improvements), not a new creative reset. It does not postpone required accessibility, performance or evidence in this eight-phase plan.
+
 ### 16. Owner decisions before publishing
 
-1. Creative concept A/B/C and approved exact original hero keyframe comparison; whether full intro replay every refresh or once/session. Default preserve look, recommend once/session for repeat users, no block.
+1. A+ foundation (D022) and Signature Edition selected; no repeat A/B/C vote. Approve actual complete design at Gate B and original hero keyframe comparison; separately decide whether full intro replay every refresh or once/session, preserve look and no input block.
 2. Confirm current role/title, employment/availability, exact experience dates and employer permission; exact public resume, education wording and links. No other personal accounts/files accessed for this plan.
 3. Confirm approved authentic portraits, project screenshots and what public source/diagrams may be linked. Choose resume indexing and privacy; no client data.
 4. Approve metrics only when evidence is reproduced, or exclude them. Decide which optional project archive/notes, if any, after core launch.
@@ -1068,6 +1461,51 @@ Public sources consulted in research; URLs included for implementation review. S
 - [R53] MDN scroll-driven animation timelines: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines
 - [R54] W3C WAI, Understanding WCAG 2.3.3 Animation from Interactions: https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions
 
+### Signature Edition supplemental research sources (R55 onward; original IDs unchanged)
+Carried forward from V3 research, not newly browsed. Principles, not third-party layout or asset copying; verify exact documentation against installed versions when implementing. The earlier 54 references remain verbatim. Selected sources provide art direction (Locomotive/Instrument/Arqui9), cinematic scroll and motion (Codrops), type family sources/alternative comparisons, and contrast/font reading. Use the V3 specification for the exact research-to-design mapping.
+
+- [R55] Locomotive, Editorial New: https://locomotive.ca/en/work/editorial-new — Award-recognized editorial type experience, restrained identity.
+- [R56] Instrument, Oura: https://www.instrument.com/work/oura-smart-ring — Communicate complex technology through user value.
+- [R57] Production Type, Newsreader: https://productiontype.com/font/newsreader — Screen-oriented serif reading family.
+- [R58] Newsreader source/license: https://github.com/productiontype/Newsreader — Variable font, OFL and assets.
+- [R59] Google Fonts, Bodoni Moda source: https://github.com/google/fonts/tree/main/ofl/bodonimoda — Display serif and variable optical size.
+- [R60] Bodoni project source: https://github.com/indestructible-type/Bodoni — Typeface origins and license.
+- [R61] Courier Prime: https://quoteunquoteapps.com/courierprime/ — Readable screenplay-derived mono.
+- [R62] Courier Prime source: https://github.com/quoteunquoteapps/CourierPrime — License and files.
+- [R63] Typewolf, Dirty Vine: https://www.typewolf.com/site-of-the-day/dirty-vine — Editorial type pairing inspiration.
+- [R64] Typewolf, Elena Scott: https://www.typewolf.com/site-of-the-day/elena-scott — Serif character and personal editorial identity.
+- [R65] Typewolf, Every: https://www.typewolf.com/site-of-the-day/every-2025 — Typography-led publication composition.
+- [R66] Dokle, Huy Phan: https://dokle.design/awards/huy-phan-portfolio-typography-one-red-serif — Distinctive typography-led portfolio reference.
+- [R67] Instrument Serif: https://github.com/Instrument/instrument-serif — Considered alternative, not selected.
+- [R68] Source Serif: https://adobe-fonts.github.io/source-serif/ — Considered alternative, not selected.
+- [R69] Cormorant: https://github.com/CatharsisFonts/Cormorant — Considered alternative, not selected.
+- [R70] IBM Plex: https://github.com/IBM/plex — Considered alternative, not selected.
+- [R71] Fontsource Italiana: https://fontsource.org/fonts/italiana/about — Classification, display role; not selected.
+- [R72] Adobe Barlow Condensed: https://fonts.adobe.com/fonts/barlow-condensed — Protected original hero, not new body face.
+- [R73] Material layout: https://m2.material.io/design/layout/understanding-layout.html — Responsive column/grid concepts.
+- [R74] IBM Carbon typography: https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies — Productive vs expressive hierarchy.
+- [R75] Nielsen Norman Group UX portfolios: https://www.nngroup.com/articles/ux-design-portfolios/ — Process, responsibility, decisions beyond output.
+- [R76] Lenis: https://github.com/darkroomengineering/lenis — Smooth scrolling integration and native alternatives.
+- [R77] R3F docs: https://r3f.docs.pmnd.rs/ — React integration.
+- [R78] Drei: https://github.com/pmndrs/drei — Selective utility helpers.
+- [R79] Three.js manual: https://threejs.org/manual/ — Rendering and resource lifecycle.
+- [R80] WCAG: https://www.w3.org/TR/WCAG/ — Accessibility targets and requirements.
+- [R81] Font best practices: https://web.dev/articles/font-best-practices — Subsetting and critical fonts.
+- [R82] Next.js fonts (Pages): https://nextjs.org/docs/pages/getting-started/fonts — Research reference; check App Router equivalent.
+- [R83] Next.js fonts (App): https://nextjs.org/docs/app/getting-started/fonts — Self-hosting implementation reference.
+- [R84] MDN optical sizing: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-optical-sizing — Variable font opsz sizing.
+- [R85] N4 Studio — Arqui9 award: https://www.n4.studio/feed/arqui9-wins-awwwards-site-of-the-day — Architectural gallery art direction, distinct large media.
+- [R86] Codrops — Podium: https://tympanus.net/codrops/2026/06/23/podium-building-a-website-where-running-becomes-storytelling/ — Story-driven scroll sequencing.
+- [R87] Codrops — Two Portfolios, One Process: https://tympanus.net/codrops/2025/12/02/two-portfolios-one-process-where-design-motion-and-code-come-together/ — Art direction, motion and code together.
+- [R88] Codrops — The Spark: https://tympanus.net/codrops/2026/01/09/the-spark-engineering-an-immersive-story-first-web-experience/ — Story-first immersive engineering.
+- [R89] Codrops — Layered Zoom: https://tympanus.net/codrops/2025/10/29/building-a-layered-zoom-scroll-effect-with-gsap-scrollsmoother-and-scrolltrigger/ — Layer depth/zoom idea; retain Lenis, no duplicate scroll engine.
+- [R90] Bodoni Moda upstream info: https://github.com/google/fonts/blob/main/ofl/bodonimoda/upstream_info.md — Variable font source.
+- [R91] Bodoni Moda OFL: https://github.com/google/fonts/blob/main/ofl/bodonimoda/OFL.txt — Verify and retain font license.
+- [R92] Cormorant README: https://github.com/CatharsisFonts/Cormorant/blob/master/README.md — Considered classical alternative.
+- [R93] Adobe Source Serif 4 Display: https://fonts.adobe.com/fonts/source-serif-4-display — Considered alternative.
+- [R94] NN/g dark mode: https://www.nngroup.com/articles/dark-mode-users-issues/ — Avoid universal preference claims; test contrast, reading and glare.
+- [R95] W3C contrast minimum: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum — Validate actual text pairs and states.
+
 ## Appendix C — Audit ownership by implementation phase
 
 Every item has one primary phase and may require later regression testing in Phase 7. P0 findings cannot be silently deferred.
@@ -1090,3 +1528,18 @@ All phases re-test prior work where relevant; A41 and A42 are also implemented i
 **New advanced motion tasks (not original audit defects):** S01 motion identity and storyboard, design sign-off (Phase 3); S02 reusable poster/2D scene, sticky and control structure (Phase 4); S03 bounded pin and scroll coordination (Phase 5); S04 advanced reveals/masks/parallax and protected hero comparison (Phase 5); S05 micro-feedback, actual SVG flow and optional Flip/shader (Phase 5); S06 verify real feature shots and evidence (Phase 6); S07 T31–T40, physical devices and motion-off (Phase 7); S08 preview sign-off and feature flag/rollback (Phase 8). Keep optional effects disabled until approved; failure of an essential journey is P0 regardless of cause.
 
 **Completion rule:** every tracked issue has a clear pass result or a documented P2 deferral; any unresolved P0 blocks launch.
+
+
+## Appendix D — V5 implementation crosswalk and preservation verification
+
+| Phase | What V5 changes | What stays protected |
+|---|---|---|
+| 1–2 | Status clarification only, evidence authority | All prior research, baselines, audit and content/evidence planning |
+| 3 | Final Signature V3 reference and historic choices marked nonactive | All earlier creative artifacts and decision/rubric history; original hero; no repeated planning; Gate B |
+| 4 | §10.A actual type/colors/grid/system, §5.7 all chapters and static accessible implementation | Architecture, native routes, responsive device matrix, dependency policy, evidence constraints |
+| 5 | Signature chapter choreography, five-shot art direction and gated optional 3D | Original 35 M IDs and all original motion engineering, cleanup/fallback/pin budgets |
+| 6 | Three individual case studies and currently supported experience evidence | E01–E11 and all candidate claims as evidence gates, no unsupported promotion |
+| 7 | Additional SQ01–SQ12 and actual Signature visual review | T01–T40, WCAG, CWV, device/manual QA, security and independent rubric |
+| 8 | Signature review/checkpoint and maintenance | Existing deployment, approval, rollback, maintenance and separate post-eight-phase refinement |
+
+**Final laptop-agent instruction:** read this complete V5 and the full Signature Phase 3 V3 handoff, review current repository state, finish remaining Phase 3 execution without reopening creative planning, stop for explicit Gate B. Execute phases 4–8 in order; carry audit/evidence/motion/test IDs and actual evidence forward. Do not change live or commit/push without owner authorization. Every earlier finding remains trackable. No document itself establishes a runtime test pass or global ranking.

@@ -1,50 +1,49 @@
 # Current redesign status
 
+Updated: 27 December 2026. Branch: `redesign`; corrective review starts from `22b42d8`, the same revision as the supplied review. Working tree initially contained only the previous session's `corrective/reduced-320.png` capture. No user source edits were present.
+
 ## Current position
 
-- **Stage:** Three Phase 3 concept studies rendered; waiting for the owner to choose A/B/C.
-- **Branch:** `redesign`.
-- **Source checkout at start:** `3a173d7dac28591c3d9fc7d3b37561643de6b546`. Baseline application source hashes still match; no app changes.
-- **Authorization:** Owner requested Phase 3 execution and three concept pictures. Review prototypes and 27 captures were created; no production app change, opening-animation edit, agent commit, push, merge or deployment performed.
+**Phases 1–3 only.** The owner explicitly prohibited moving beyond Phase 3. No production redesign implementation has begun. The original application, portrait/name opening and V4 master plan remain unchanged.
 
-## Review first
+| Phase | Actual state |
+|---|---|
+| 1 | In progress: baseline exists; continuous opening recordings, complete baseline checks and defect resolutions remain open |
+| 2 | Working content preparation completed; corrective copy prepared for review. No runtime verification or publication approval |
+| 3 | Original A/B/C studies and 27 frames rendered. P3-03 A+ draft and 10 viewport exports prepared; refinement paused at owner request |
+| 4–8 | Not started; outside current authorization |
 
-Start with [homepage copy](content/copy.md), then [content map](content/content-map.md). The owner responded “just do” to the concrete copy/map approval request, including resume-based experience wording. Proceed with this working package; it remains editable during design. This is not publication approval or independent fact verification.
+P3-04 through P3-10 have not started. A+ is the owner-confirmed preferred direction (D020); the rendered slice and complete handoff are not approved. None of the previous concepts should be implemented unchanged.
 
-Other deliverables:
+## Current handoff — paused by owner
 
-- [Evidence ledger](content/evidence.md): all E01-E11 claims, reviewed sources/revisions, limits and publication decisions.
-- [Case outlines](content/case-study-outlines.md): PrepStack, InForge and VaultDrive detail-page briefs, not implemented routes.
-- [Asset brief](content/assets.md): real screenshot/diagram needs, inspected local image dimensions and consolidated owner questions.
-- [PHASE_2.md](PHASE_2.md): task states, exit gate and verification record. [TASKS.md](TASKS.md) owns the cross-phase roadmap.
+Maintenance complete: removed 13 redundant PNG versions and one unused zoom snapshot (14 files, 7.71 MiB). Kept ten JPEG previews, optimized product WebPs, unique test evidence and original concept/hero history. No application changes.
 
-## Confirmed direction
+Owner said “this much is enough.” Stop further design, browser work and expansion. No work beyond Phase 3.
 
-- Open to backend and full-stack opportunities; no joining-date/work-arrangement assumption.
-- Company content follows selected resume: Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026-Present; public resume scope only.
-- Simple natural English from master plan; preserve six-chapter ivory/charcoal/copper rhythm and existing portrait/name opening.
-- Public InForge repository discovered through owner's GitHub profile. Detailed file-body review remains pending after one declined fetch; not retried through another route.
+- Corrected contradictory STATUS/phase records, README coverage/source claims and audit evidence classifications. Preserved V4, A01–A76 and historical decisions.
+- Improved working copy and recorded current product captures/limits in the existing evidence and asset registers.
+- Created [A+ Work/Experience slice](design/concepts/refined/index.html), [review gallery](design/concepts/refined/review.html) and [10-frame manifest](design/concepts/refined/captures/manifest.json): desktop, phone, short desktop, 320px and tablet. Original hero reference remains unchanged.
+- Added actual Edge reduced-motion-load, JavaScript-disabled and 200% zoom observations to [FOLLOWUP](evidence/phase-1/FOLLOWUP.md). No application fix applied; tests with incomplete evidence stay open.
+- **Export caveat:** desktop Work/Experience were refreshed during the preview request and are now retained as current JPEGs. Phone, short-desktop, 320px and tablet captures still precede the final whitespace correction because the browser refresh was interrupted. Native disclosure testing remains incomplete.
 
-## What was checked
+Next design sequence: refresh remaining affected exports and review the A+ Work/Experience slice (P3-03); after its approval define typography/grid/spacing/states (P3-04), design the complete six-chapter homepage (P3-05), cases and interaction states (P3-06), motion/flagship storyboards (P3-07/P3-08), then constraint review and complete handoff approval (P3-09/P3-10). Keep baseline/media/input gaps visible. Further design remains paused until requested; no Phase 4 work.
 
-- All five expected content files exist and their local Markdown links resolve.
-- All eleven evidence groups, seven section anchors and three planned project case routes are mapped.
-- Unsupported legacy numerical result strings are absent from nine visitor-facing page-text blocks.
-- Source-manifest comparison found no application source changes; git diff --check passed.
-- Manual editorial consistency/privacy/source review performed. Existing image dimensions read without editing assets.
-- No application lint/type/build rerun for these Markdown-only changes. No project tests, benchmarks, authenticated flows or paid AI requests run. The ledger distinguishes source-reviewed statements from reproduced behavior.
+## Confirmed facts and superseded assumptions
 
-## Next action and remaining gates
+- Backend-focused software engineer who also builds full-stack applications; open to both kinds of opportunities. Joining/work-arrangement details are unknown.
+- Selected résumé: **Wazirz SM Pvt. Ltd. / Full Stack Intern / October 2026–Present**. Refresh employment status/end date before publication.
+- Two public-safe stories: leave-approval rules and shared file handling. These replace the master plan's four-story assumption; the résumé employer replaces its Mobiyantra assumption. See D010/D015/D019 in [DECISIONS.md](DECISIONS.md).
+- Six alternating ivory/charcoal chapters, seven anchors, genuine portraits and original opening remain protected.
+- InForge source is public; detailed review remains incomplete after declined access. Repository discovery does not verify retry/undo/audit guarantees.
 
-1. Follow [PHASE_3.md](PHASE_3.md). When design execution is requested, assemble the brief and create A/B/C concept studies before owner selection and detailed layouts. No concept has been rendered or selected, and no extra content questionnaire is needed.
-2. Keep unsupported InForge implementation guarantees and all performance/test counts out of publishable copy until appropriate evidence is available. Resume index/privacy choice remains open before release.
-3. Original continuous desktop/mobile opening recording and effective reduced-motion/zoom checks from Phase 1 remain open. Existing JPEG samples are partial references, not video; capture gate applies before intro edits. Known resume-link, hidden focus and copy-timer defects remain tracked for implementation.
-4. Physical-device/cross-browser/screen-reader/performance/CI/rollback and authenticated product verification remain later gates, not implied passes.
+## Evidence and approvals still required
 
-Historical baseline: [BASELINE.md](evidence/phase-1/BASELINE.md) and [FOLLOWUP.md](evidence/phase-1/FOLLOWUP.md). Current rationale: D014-D016 in [DECISIONS.md](DECISIONS.md). Audit progress is in [AUDIT.md](AUDIT.md). No application/source/dependency/media change or commit was made in this content task.
+- [Phase 1](TASKS.md): continuous opening references and normal/slow review; actual motion/zoom/reflow coverage; hidden focus targets, mobile hero résumé, 900px overlap, copy timer and opening interruption. Actual clipboard content remains inconclusive.
+- [Concept review](design/concepts/comparison.md): owner selects a refined rendered direction; full layouts, cases, states, M01–M35 storyboards and handoff approval remain required before Phase 4.
+- [E01–E11](content/evidence.md): source inspection differs from runtime reproduction. Unsupported benchmarks/timings/test counts/guarantees stay out of draft copy. The current app still contains legacy claims; a corrected draft does not fix the live site.
+- Before publication: refresh employment/availability, confirm résumé/contact privacy and indexing, approve authentic media, complete technical proof and release checks. Physical-device/cross-browser/screen-reader/performance/CI/rollback checks are unverified later gates.
 
-Final handoff: working content authorization recorded; all P2 preparation tasks and content checks complete. Application/config/media hashes unchanged. A final UTF-8 validation passed after correcting a Windows-default-encoding issue in the one-off checker. No application tests rerun for Markdown-only changes, and no commit or deployment performed.
+Task details: [TASKS.md](TASKS.md), [PHASE_2.md](PHASE_2.md), [PHASE_3.md](PHASE_3.md). Findings: [AUDIT.md](AUDIT.md), [BASELINE.md](evidence/phase-1/BASELINE.md). No commit, push, merge or deployment authorized.
 
-Latest planning handoff: PHASE_3.md specifies three concepts, the minimum 27 concept frames, visual system, full responsive homepage/cases/states, M01-M35 cards, PrepStack scene/fallback and two owner review gates. D017 records scope. Local documentation links and diff checked; no app checks rerun for this Markdown-only task. Existing staged content work was preserved; no staging/commit action taken.
-
-Latest handoff: [Concept comparison](design/concepts/comparison.md) and 27 static frames prepared. A editorial, B structured, C cinematic. Home uses the original frozen settled composition; no new animation or app changes. Owner requested faster, clearer pictures; pause expansion and await selection. No commit/deployment.
+Final handoff checks: saved baseline application/config/asset hashes unchanged; V4 has no diff; all A01–A76/D01–D06/S01–S08 rows retained once; changed Markdown local links resolve; ten capture files exist; git diff --check passed. No app build/lint/type rerun for documentation and review-only HTML/CSS changes. Full browser/input/overflow tests and non-desktop whitespace re-exports remain incomplete. All changes left uncommitted.

@@ -47,3 +47,8 @@ The existing generated reference snapshot is committed only if the owner explici
 ## Current gate
 
 Render/review the concepts and record actual viewport dimensions, fonts, image state and overflow; fix unintended defects before presenting. Provide comparison pictures in chat and a reasoned rubric. Owner selects a concept before P3-04 through P3-10. P1 original recording/motion/zoom and later production testing remain open.
+
+
+## Corrective A+ slice
+
+Current scope is one original Work/Experience refinement using the owner's four supplied references as inspiration. A+ preference is confirmed (D020); complete rendered design approval is pending. [Slice](concepts/refined/index.html), [review gallery](concepts/refined/review.html), [comparison](concepts/comparison.md). Current public captures replace the old product references; unsuccessful planner preview and missing authenticated workflows remain labeled. No extra portrait in Experience, no large empty timeline, no thick product mat, earlier phone actions and literal spaces around hidden line breaks. Exact source/media/capture limits are in the existing registers. Original frozen hero and app are untouched. Owner paused further design work; desktop JPEGs include the final whitespace changes, while the other eight exports still need refreshing. No P3-04 onward or Phase 4 work.

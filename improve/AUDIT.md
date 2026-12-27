@@ -4,6 +4,12 @@ Source: [master plan Appendix A](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.m
 
 Owner: Codex for Phase 1 review. Implementation owner remains unassigned until a task starts. Issue/PR: not created for every row unless linked later. Acceptance: corresponding A-ID in the source register. Evidence is historical unless a row explicitly says it was inspected or tested in this session. An observed working subcheck does not complete a larger redesign requirement. Source risks are not reproduced user-facing failures.
 
+## Evidence and resolution rules
+
+**Baseline observation** records a visual/geometry result under stated conditions. **Source finding** records inspected code without asserting a runtime failure. **Reproduced issue** requires saved steps/results. **Proposed fix** has scope/tests but no code applied. **Implemented fix** requires a diff. **Tested resolution** additionally requires relevant passing checks at the changed revision. These labels must not be interchanged.
+
+Corrective review at `22b42d8`: no application defect is marked resolved. A56 records a successful historical local baseline, not redesign/CI completion. A01/A06/A29/A55 have saved runtime evidence; A26 has confirmed inclusive-query overlap, without proof that every 900px layout is visually broken. P3 concept defects are documented in [comparison](design/concepts/comparison.md), not substituted for original A-ID acceptance criteria. All A01–A76, D01–D06 and S01–S08 remain below; the linked V4 register retains their acceptance criteria unchanged.
+
 | ID | Priority | Primary phase | Implementation state | Current evidence classification and result | Reference |
 |---|---|---|---|---|---|
 | A01 | P0 | 5 | Not started | Observed failure: Blank first desktop opening sample; later samples show finished composition. | [Evidence](evidence/phase-1/hero-desktop/frame-000.jpg) |
@@ -63,7 +69,7 @@ Owner: Codex for Phase 1 review. Implementation owner remains unassigned until a
 | A55 | P0 | 4 | Not started | Observed failure: Denial message correct; repeat copy resets early. Tool clipboard mismatch remains inconclusive. | [Evidence](evidence/phase-1/followup-interactions.json) |
 | A56 | P0 | 7 | Verified | Verified local baseline: Lint, TypeScript and production build exited 0; CI is separate. | [Evidence](evidence/phase-1/build.log) |
 | A57 | P0 | 7 | Not started | Confirmed absent: No committed interaction regression suite; baseline artifacts now exist. | [Evidence](../package.json) |
-| A58 | P0 | 7 | Not started | Partially tested: 27 forward Tab samples complete cycle; three hidden focus targets. Reduced motion/SR/zoom unverified. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
+| A58 | P0 | 7 | Not started | Partially tested: 27 forward Tab samples; three hidden targets. Corrective Edge checks sampled reduced-motion load, actual JS-disabled reading and 200% zoom; runtime preference, full reflow and SR remain open. No resolution. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
 | A59 | P0 | 7 | Not started | Untested: No Lighthouse, performance traces, or field CWV results collected. | [Evidence](evidence/phase-1/BASELINE.md) |
 | A60 | P0 | 7 | Not started | Confirmed absent: No CI workflow in starting commit. | [Evidence](evidence/phase-1/inventory.json) |
 | A61 | P1 | 7 | Not started | Source reviewed: Sitemap date remains 2026-10-03; update policy pending. | [Evidence](../src/app/sitemap.ts) |
@@ -72,7 +78,7 @@ Owner: Codex for Phase 1 review. Implementation owner remains unassigned until a
 | A64 | P0 | 7 | Not started | Owner decision needed: PDF header checked; indexing policy needs owner choice, not an automatic privacy fix. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A65 | P1 | 7 | Not started | Headers recorded: Response headers saved; absence is not an exploit finding. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A66 | P0 | 1 | Not started | Partially tested: HTTP results and native anchors tested; project auth workflows not tested. | [Evidence](evidence/phase-1/endpoint-results.json) |
-| A67 | P0 | 4 | Not started | Partially tested: Required content appears in raw HTML; actual JS-off/resource-failure browser tests unrun. | [Evidence](evidence/phase-1/endpoint-results.json) |
+| A67 | P0 | 4 | Not started | Partially tested: Actual Edge JavaScript-disabled load retained name/role/Work/résumé/project headings; copy inert. Earlier CSP/image-failure fixtures retained; complete fallback coverage unverified. | [Evidence](evidence/phase-1/FOLLOWUP.md) |
 | A68 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A69 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#11-traceable-audit-to-fix-register) |
 | A70 | P0 | 2 | Not started | Resume scope retained: No private employer records/source/screens accessed; working public-safe content authorized; no private employer access. | [Evidence](content/copy.md) |

@@ -40,7 +40,31 @@ The PDF was rendered to the system temporary directory for visual review. No sec
 
 Physical multi-browser QA, full screen-reader/axe audit, measured performance, authenticated product workflows, benchmark reproduction, CI, private preview and rollback are later-phase gates in the master plan. They remain unverified; do not silently turn them into requirements for completing every Phase 1 task, or report them passed. Current known failures are valid baseline findings to fix in their assigned phases.
 
-## Suggested single commit for the accumulated baseline work
+## Corrective reconciliation — 27 December 2026
+
+Revision: `22b42d8712c8b600fbbbf6fc827a44f25b4a3219`, unchanged production application. The new attachment is byte-identical to the original corrective brief. All 20 required Markdown files, source/motion modules, package/lock versions, 27 exploratory concept frames and existing media were reviewed. Current task/decision records supersede stale handoffs without rewriting V4.
+
+| Check | Method and actual result | Limitation / evidence |
+|---|---|---|
+| Reduced motion at load | Native Edge DevTools Rendering control visibly set to `prefers-reduced-motion: reduce`; reloaded at 320×568; no SKIP button observed and settled portrait/name composition appeared | [Native-window capture](corrective/reduced-320.png). Browser preference emulation, not an OS setting or physical phone. Continuous start-frame/timing verification and runtime transition test remain incomplete |
+| Runtime motion change | Rendering control changed from no emulation to reduce in the previous interrupted session | Controller's once-read motion flags confirmed in source. Complete lifecycle behavior was not instrumented/reproduced; no pass claimed |
+| Actual JavaScript-disabled browser | DevTools **Disable JavaScript**, fresh baseline navigation at 1440×900; name/role, Work/résumé links and project headings remained in accessibility tree; settled composition visible | [Viewport export](corrective/no-js-desktop.png). Copy button has no behavior without scripts. This extends the earlier CSP fixture; complete keyboard traversal in this mode was not run. JavaScript re-enabled afterward |
+| Effective 200% browser zoom | Closed DevTools, reset local page zoom, used five zoom increments; Edge menu explicitly displayed **200%**. Reloaded, then navigated Work and Contact | [Settled home](corrective/zoom-200-home-settled.png), [Work](corrective/zoom-200-work.png), [Contact](corrective/zoom-200-contact.png). Native window 1536×816 image pixels; exact CSS viewport/DPR not independently measured. Restored 100% afterward |
+| Zoom finding | Work heading was visually absent in repeated settled observations after its anchor, while other Work text remained. Contact navigation worked; its fixed dock covered part of the current reading area | Observed condition, not a proven cause or complete zoom/reflow failure diagnosis. Extend A06/A34/A58 investigation. Do not treat screenshots as an overflow/contrast pass |
+| 320px reflow | Edge responsive fields explicitly 320×568; protected composition visible in reduced-motion load | Existing small-screen hero résumé remains absent; fixed portrait and dock risks remain. Full page reflow/targets/landscape remain open |
+| Current product inspection | PrepStack landing and public planner, InForge landing, VaultDrive landing/sample area opened in native Edge | All three showed failing backend/session requests with 503/CORS errors in this session. PrepStack displayed “Can't reach the server” in its preview. Dated observation, not an uptime diagnosis or proof of the underlying deployment cause. See E11 and asset register |
+
+Native UI was used because the browser connector reported unavailable. Browser version was not captured; record Edge/Windows, not a guessed version. Exact screenshot pixel dimensions are encoded in files. Native window captures include browser chrome; product exports contain page content only. A failed UI click during disclosure review scrolled the page but did not verify open/close behavior; no interaction pass recorded.
+
+**Continuous recording blocker (P1-03):** still no continuous desktop or mobile-layout opening recording, complete normal/slow replay or owner timing comparison. Available CUA browser API was unavailable and native capture delivered still images. No working continuous capture pipeline was established; installed VLC was listed but not configured/tested. This does not assert screen recording is impossible on the laptop. Sparse existing JPEGs and the new stills do not satisfy this gate. No opening/motion changes applied.
+
+**Existing defect status:** hidden focus links (A06), mobile/tablet hero résumé (A29), inclusive 900px overlap (A26), repeated copy timer (A55) and early Escape behavior (A02) remain open with earlier evidence. Clipboard-content verification remains inconclusive. Prior keyboard loop/skip-link and resource-failure results are retained; they were not rerun in full. Touch targets, full reduced-motion runtime switch, 320px full-page/landscape and physical devices remain incomplete.
+
+**Isolated patch proposal; not applied:** `src/components/CopyEmailButton.tsx` would own one feedback timer, reset it after repeated results, clear on unmount and preserve failure/mailto feedback. `src/components/Hero.tsx` would add small-screen résumé access without altering portrait/name choreography. Checks: success/denial/repeat/unmount; 320/390/600/768/899/900/901 and short layouts; keyboard focus, label, PDF destination and comparison captures. Hero/common lifecycle changes require owner review of this exact proposal and original reference capture first. Hidden-focus/lifecycle work would separately touch `src/hooks/motion/reveals.ts`, `src/hooks/usePortfolioMotion.ts`, and, only if required after diagnosis, intro/layout/CSS; scope must be reviewed before applying it. No redesign work is folded into that patch. No application defect is reported fixed.
+
+Phase 1 remains **In progress**. Continuous recording and incomplete tests are explicit blockers; no physical-device, full accessibility, performance, CI or release pass is implied.
+
+### Historical commit suggestion
 
 From repository root (review staged content before committing):
 

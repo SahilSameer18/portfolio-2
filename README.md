@@ -7,10 +7,10 @@ An editorial, single-page site with scroll-driven motion, built to be fast, acce
 
 ## Highlights
 
-- **Editorial design, hand-built motion.** Cinematic hero intro, scroll reveals, a light-to-dark colour morph between sections, a trailing cursor ring and Lenis smooth scrolling. Everything respects `prefers-reduced-motion` and touch devices.
+- **Editorial design, hand-built motion.** Cinematic hero intro, scroll reveals, a light-to-dark colour morph, a trailing cursor ring and Lenis smooth scrolling. Reduced-motion handling exists, but runtime preference changes and touch behavior have outstanding checks and findings.
 - **Server-first Next.js.** The page and every section are React Server Components; only two small client islands ship JavaScript (`MotionController` and `CopyEmailButton`).
 - **Search-ready.** Metadata API, canonical URL, JSON-LD (`Person`, `WebSite`, `ProfilePage`), generated Open Graph / Twitter image, favicon and Apple icon, `sitemap.xml` (the résumé PDF is deliberately not listed), `robots.txt` and Google Search Console verification. Preview deployments are automatically `noindex`.
-- **Responsive and accessible.** Layout audited from 320 px to 2560 px (side dock on desktop, bottom dock on tablet and phone), skip link, semantic landmarks, keyboard-friendly links, screen-reader-safe arrows and "opens in new tab" hints.
+- **Responsive layouts and accessibility features.** Desktop side dock, phone/tablet bottom dock, skip link, semantic landmarks and new-tab hints. Baseline viewport samples cover 320–2560px; physical-device coverage and a complete accessibility audit remain outstanding. Hidden keyboard targets and missing small-screen hero résumé access are tracked defects.
 - **Content lives in one file.** Text, skills, education and projects are edited in `src/data/portfolioData.ts`; nothing is hard-coded across components.
 
 ## Featured projects
@@ -18,10 +18,12 @@ An editorial, single-page site with scroll-driven motion, built to be fast, acce
 | Project | What it is |
 |---|---|
 | [**PrepStack**](https://prepstack-ss.vercel.app) | An interview study planner that fits coding practice, CS notes, and reviews into the learner’s schedule. The Role Analyzer connects résumé gaps to study tasks. |
-| [**InForge**](https://inforge-s.vercel.app) | Rules-based Gmail triage with AI suggestions, an approval flow, and an audit log that supports undo for label changes. Code available on request. |
-| [**VaultDrive**](https://vaultdrive-s.vercel.app) | Cloud storage with direct-to-cloud uploads, nested folders, trash recovery and secure sharing. |
+| [**InForge**](https://inforge-s.vercel.app) | AI-assisted Gmail triage. [Public source](https://github.com/SahilSameer18/InForge); detailed rules, audit and undo verification remains pending. |
+| [**VaultDrive**](https://vaultdrive-s.vercel.app) | File storage and organization, with a source-reviewed direct-upload confirmation and Trash workflow. Hosted workflows remain unverified. |
 
 ## Tech stack
+
+Current baseline evidence and limitations are recorded in [improve/evidence/phase-1/BASELINE.md](improve/evidence/phase-1/BASELINE.md) and [FOLLOWUP.md](improve/evidence/phase-1/FOLLOWUP.md). A successful baseline build does not establish accessibility conformance, demo functionality or redesign completion. The redesign is still in creative review; new Experience/case pages and navigation are not implemented.
 
 | Area | Tools |
 |---|---|

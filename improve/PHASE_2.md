@@ -1,6 +1,6 @@
 # Phase 2 — Content, structure and evidence preparation
 
-**Status:** Content-preparation phase complete. Owner authorized proceeding with the proposed working content; no site publication or design implementation.
+**Status:** Working content preparation completed. Corrective copy prepared for review; further work paused by owner; no site publication, runtime verification or final publication approval.
 **Purpose in plain words:** Decide what the portfolio will say, what each page contains, and what proof supports it before designing the new layouts.
 **Source:** [Master plan Phase 2](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#phase-2--information-architecture-content-and-evidence-preparation), chapter briefs, evidence queue E01-E11, and [D010 company decision](DECISIONS.md#d010---use-the-resume-for-company-information).
 
@@ -9,7 +9,7 @@
 ### Owner answers recorded during planning
 
 - **Target roles and availability:** owner confirmed being open to both backend and full-stack opportunities. Joining date/notice period, work arrangement and location preferences were not specified; omit these details until provided rather than inferring them.
-- **Main strengths to emphasize:** unresolved. The earlier question was unclear to the owner; explain with concrete skill/project examples if needed, rather than guessing an answer.
+- **Positioning clarified by corrective brief:** primarily a backend-focused software engineer who can also build full-stack applications. Show specific project evidence; no personal skill ranking is inferred.
 - **Tone:** follow the master plan's simple, natural English, specific work instead of generic self-praise, and clear personal/team ownership. No separate tone questionnaire is needed for an already specified requirement.
 - **Questions:** ask a few short, concrete questions at a time; the initial long questionnaire was too much. Use the authorized resume/GitHub sources and flag gaps without inventing facts.
 
@@ -156,3 +156,6 @@ One additional raw-source request for InForge implementation and VaultDrive stor
 Final validation reran successfully with explicit UTF-8 decoding after the initial combined checker hit the Windows default-encoding limitation. All content links, E01-E11 groups, P2-00 through P2-08 task rows and application/config/asset hashes passed; no unsupported legacy metric string was found in proposed page-text blocks.
 
 Next: Phase 3 original visual concepts based on this content package, when requested. Do not publish content, edit the protected opening or claim complete project verification from these documents alone. Keep later evidence/capture/QA gates explicit. No dependencies, commits, pushes or deployments were made.
+
+
+Corrective handoff: working copy now emphasizes software engineering with a backend focus, clearer product benefits and the two résumé-supported contributions. Current public-product inspection and media are recorded in evidence/assets; failed backend requests are not a successful workflow pass. Final publication wording, employment currency and media/privacy approval remain open. No further expansion after the owner requested a pause.

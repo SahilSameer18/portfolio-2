@@ -1,6 +1,6 @@
 # Phase 3 — Creative direction and complete visual design
 
-**Status:** Three concept studies rendered; owner selection pending before detailed design.
+**Status:** Three exploratory studies rendered; corrective A+ slice In progress under P3-03. Owner prefers A+ (D020); slice approval pending. Paused by owner; P3-04–P3-10 not started.
 **Purpose in plain words:** Decide exactly how the portfolio looks, behaves on different screens, and tells its story through motion before building the new site.
 **Authority:** [Master plan Phase 3 and visual specifications](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#phase-3--creative-direction-and-complete-visual-design), chapter briefs, responsive specification, motion 7.5–7.13, and [working content package](content/copy.md).
 
@@ -23,8 +23,8 @@ Owner: Codex unless explicitly assigned otherwise. Current task states are in th
 |---|---|---|---|
 | P3-00 | Prepare this plan | Sequence, outputs, source requirements, review gates and limits documented; local links/diff checked | Verified |
 | P3-01 | Assemble the design brief | Approved working content, source/asset inventory, reference frames, known baseline issues, viewport targets and pending gates indexed; no missing material treated as ready | Verified |
-| P3-02 | Create three original concept studies | A/B/C each show Home, Work and Experience at desktop, phone and short desktop sizes; same protected opening; real text/media or explicitly labeled missing assets | Verified |
-| P3-03 | Compare concepts and obtain a direction | Weighted rubric completed with reasons, strengths and risks; owner selects one direction or provides specific revisions | Ready for review |
+| P3-02 | Create three original concept studies | A/B/C each show Home, Work and Experience at desktop, phone and short desktop sizes; same protected opening; real text/media or explicitly labeled missing assets | Ready for review |
+| P3-03 | Compare concepts and obtain a direction | Refine one A+ Work/Experience slice, show actual responsive previews beside original hero, reassess honestly; owner selects or gives revisions | In progress |
 | P3-04 | Define the visual system | Typography, grid, spacing, palette/contrast, borders, icons, images, layering and component states specified with actual values and examples; font source/license/availability recorded | Not started |
 | P3-05 | Design the full homepage | All six chapters at desktop/phone, tablet reflow and 320px/short-height examples; content hierarchy, anchors and obvious resume/contact actions preserved | Not started |
 | P3-06 | Design deep pages and interaction states | Three project-case designs using one coherent template; navigation/menu, disclosures, copy states, diagram alternatives, 404/error and applicable empty/loading/failure states shown | Not started |
@@ -43,7 +43,7 @@ Dependency order: inputs → three concepts → owner selection → visual syste
 | B — Systems in Motion | More structured alignment, charcoal/ivory emphasis and disciplined technical annotation; copper remains a restrained identity cue | Avoid a cold dashboard, unreadable diagrams or decorative fake architecture |
 | C — Cinematic Dossier | More generous space, portrait-led supporting compositions and scene-like editorial pacing | Avoid oversized empty sections, hidden evidence or an unauthorized hero crop/choreography change |
 
-The master plan recommends A; all three studies are rendered, but **no concept is selected**. Recommendation is not owner approval. Show all three honestly at comparable fidelity with identical content so style does not hide content differences.
+The master plan recommends A; all three studies are rendered, but **no concept is selected**. The corrective brief requests one A+ refinement using A's editorial identity, B's hierarchy and selected cinematic scale from C. Keep the previous studies as history; do not build three more complete alternatives. Recommendation is not owner approval.
 
 For each concept, prepare Home/Work/Experience frames at **1440x900**, **390x844** and **1366x768**: a minimum comparison set of 27 frames (three concepts x three chapters x three screen targets). Shared protected hero elements must remain consistent. Record requested and actual viewport dimensions, since the baseline browser rounded some boundary sizes. Use rendered previews/screenshots and simple motion reference frames; no continuous new hero animation is required just to present the static concepts.
 
@@ -125,8 +125,18 @@ We do not need another questionnaire about target roles, availability, company o
 - [ ] Readability, content truth, accessibility design, image detail and performance feasibility reviewed with documented limits.
 - [ ] Reviewable handoff exported, owner approves complete direction, docs updated and next implementation tasks clear.
 
-Planning this phase does not complete its design gate. No rendered concept, chosen design, visual approval or runtime-quality result exists merely because this plan is written.
+Planning this phase does not complete its design gate. The 27 exploratory frames exist; chosen direction, complete design approval and production runtime quality remain unverified.
 
 Planning checks completed: all local links in the affected tracking/plan files resolve; P3-00 through P3-10 each appears once; the concept comparison count is 27; application/configuration/media hashes match the saved baseline; git diff --check passed. No application lint/type/build rerun for this Markdown-only change. Previously staged content work was not modified or unstaged by this task; no Git staging or commit command was executed by the agent.
 
-Current handoff: [brief](design/brief.md), [concept comparison](design/concepts/comparison.md), [27-frame manifest](design/concepts/captures/manifest.json). Three Work pictures will be shown directly in chat. Await direction; P3-04 onward has not started. Original app/config/assets unchanged.
+Corrective handoff: [brief](design/brief.md), [concept comparison](design/concepts/comparison.md), [original 27-frame manifest](design/concepts/captures/manifest.json). Owner rejected implementing the studies unchanged and authorized A+ refinement. P3-04 onward has not started. Phase 4 is prohibited until explicit complete Phase 3 approval. See D019; original app/config/assets remain protected.
+
+
+## Corrective milestone handoff
+
+Owner paused further work. A+ is now the explicitly preferred direction, using the supplied visual references as inspiration rather than replicated layouts. [Slice](design/concepts/refined/index.html), [review gallery](design/concepts/refined/review.html), [ten viewport exports](design/concepts/refined/captures/manifest.json). Source uses new real public-product captures; hosted workflow failures and missing authenticated states are labeled. Existing hero is unchanged. Display/story spacing, earlier phone actions and restrained Experience contributions are rendered; no cinematic motion or production site is implemented.
+
+Desktop Work/Experience exports now include the final literal-space correction and are retained as JPEGs. The other eight exports remain older and need refreshing before final review. Disclosure/menu keyboard/state testing, full matrix/overflow review and successful workflow media remain open. The subjective rubric does not meet the aspirational quality target and does not authorize advancement. P3-03 stays In progress; P3-04–P3-10 not started. No further work until the owner resumes.
+
+
+Housekeeping completed at owner request: removed 13 redundant PNG versions and one unused initial zoom snapshot, retaining ten JPEG previews, three optimized product WebPs and five unique corrective evidence images. Updated desktop JPEGs from the newest already-captured PNGs before deleting duplicates. Gallery/manifest reflect the mixed capture revisions; no additional browser session, production implementation or approval is implied. Next sequence remains P3-03 review → P3-04 visual system → P3-05 homepage → P3-06 cases/states → P3-07/P3-08 storyboards → P3-09/P3-10 review/handoff.

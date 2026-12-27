@@ -1,6 +1,6 @@
 # Screenshot, portrait and diagram brief
 
-**Status:** P2-06 preparation complete; no new product screenshots, diagrams or image edits created. See [content map](content-map.md), [copy](copy.md), [case outlines](case-study-outlines.md), and [evidence ledger](evidence.md).
+**Status:** P2-06 preparation complete; corrective public-product captures and optimized review images added. Successful authenticated workflow media and diagrams remain pending. See [content map](content-map.md), [copy](copy.md), [case outlines](case-study-outlines.md), and [evidence ledger](evidence.md).
 
 ## Existing files inspected
 
@@ -79,3 +79,18 @@ Questions are batched briefly when the package is ready; no need to repeat alrea
 | Q3: Working content authorization | Owner responded “just do” to the copy/map approval request | Proceed with the proposed working content; accept later corrections during design. This is not publication approval or an independent fact audit |
 
 Optional joining/work-arrangement facts and additional personal interests are omitted unless supplied. Media will be chosen from verified actual product states; unavailable captures remain explicitly pending. Review does not approve deployment or release.
+
+
+## Corrective capture register — 27 December 2026
+
+Portfolio revision `22b42d8`; native Edge on Windows; public product deployment revisions unknown. Viewport fields explicitly 1440×900; exported images 2880×1800 (2× output pixels, not a verified physical-device DPR). Local review retains only the 1920×1200 WebP conversions under `improve/design/concepts/refined/media/`; redundant raw PNG copies were removed at the owner’s request. Original capture dimensions remain recorded below. No fabricated UI, private inbox, uploads, account creation or employer imagery. The owner authorized authentic project imagery for these local studies; final public image/third-party asset permissions still need release review.
+
+| Asset / source | Permission and date | Dimensions / ratio | Intended use / focal point | Alt or caption / readiness | Optimization |
+|---|---|---|---|---|---|
+| `sahil-hero.webp` / existing public/assets | Owner explicitly protects original genuine portrait; retained source, not newly captured | 1402×1122 / 1.25:1 | Original hero / existing center 38% composition | Sahil Sameer Siddique portrait / source ready; choreography recording blocked | No change; final responsive crops still require approval |
+| `sahil-about.png` / existing public/assets | Existing owner portrait, retained; no new treatment approved | 1086×1322 / 0.82:1 | About only / face and upper body; no Experience duplication | Sahil Sameer Siddique / source ready; final crop pending | Existing 773,809-byte PNG; future WebP/crop review, no production edit |
+| `prepstack-planner.webp` / [public planner](https://prepstack-ss.vercel.app/my-plan?weeks=8) | Owner project local-review scope / 27 Dec 2026 | Raw 2880×1800; review 1920×1200 / 1.6:1 | Flagship / planner form and real preview status | Actual planner with server-unavailable preview / captured failure state; **successful preview pending** | 85,400 bytes; preserve truthful error context; phone uses CSS framing, not fake output |
+| `inforge-public.webp` / [public landing](https://inforge-s.vercel.app/) | Owner project local-review scope / 27 Dec 2026 | Raw 2880×1800; review 1920×1200 / 1.6:1 | Supporting product / actual title and UI | Public landing; authenticated inbox capture pending / landing ready only | 64,196 bytes; no altered safety specification or invented inbox |
+| `vaultdrive-sample.webp` / [public landing/sample area](https://vaultdrive-s.vercel.app/#workspace) | Owner project local-review scope / 27 Dec 2026 | Raw 2880×1800; review 1920×1200 / 1.6:1 | Supporting product / product title and illustrative sample | Public landing with labeled sample workspace; authenticated upload pending / landing ready only | 104,632 bytes; filename is a capture target, not proof of completed upload; no invented file data |
+
+The three existing `public/assets` product images remain historical references. New public interfaces were inspected before refinement. The A+ slice uses these new captures; none verifies successful backend work. All three public sites showed failing session/backend requests in this inspection; see E11. Missing completed-plan, inbox, upload/recovery and engineering-diagram frames stay pending rather than being replaced with AI-generated screens. No new diagram is represented as verified architecture.

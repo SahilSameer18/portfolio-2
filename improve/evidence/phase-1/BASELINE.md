@@ -2,7 +2,7 @@
 
 Date: 27 December 2026. Owner: Codex. Source commit: `9f3ea0ecf5a59e031362d368dc91de82ac79aedc`, branch `redesign`. Application source matches the original audit commit `2974cbe`; intervening commits add the plan and working documents. Application files and the protected opening were not changed during this baseline work.
 
-Follow-up: see [remaining-check results and owner handoff](FOLLOWUP.md) for clipboard denial/repeat timing, a complete forward keyboard cycle, opening interruption, 404, resume/company verification and the current remaining gates. The tables below preserve the first-pass results.
+Follow-up: see [remaining-check results and owner handoff](FOLLOWUP.md) for clipboard/keyboard/intro findings and the **corrective reconciliation** covering actual Edge reduced-motion emulation, JavaScript disabled, effective 200% zoom and remaining limitations. The tables below preserve historical first-pass results; their untested labels are not the latest consolidated state. No application fixes have been applied.
 
 **Status: baseline artifacts and initial checks prepared; Phase 1 is not fully verified.** Continuous opening video, remaining accessibility/device checks, content confirmation, and urgent-patch review are still outstanding. Read the limitations before using these artifacts as release evidence.
 

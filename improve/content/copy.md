@@ -14,11 +14,11 @@ Preserve the existing portrait/name composition and opening choreography. These 
 SAHIL
 SAMEER
 
-Backend-focused full-stack developer
+Software engineer · Backend-focused
 Delhi, India
 
-I build web applications, with a focus on APIs, data,
-and the workflows behind the interface.
+I build the APIs, data flows and interfaces
+that turn a workflow into a working product.
 
 Open to backend and full-stack opportunities.
 
@@ -35,10 +35,11 @@ Support: current site positioning, chosen resume and explicitly confirmed role t
 ```text
 SELECTED WORK
 
-Three projects. Different engineering problems.
+Useful products.
+Considered engineering.
 
-Study planning, email workflows, and file storage—
-with the decisions behind each project explained.
+A study plan, an inbox workflow, a place for your files.
+Explore the products and the decisions behind them.
 ```
 
 The heading describes the selected set, not the total number of projects or an impact metric. Case-study links below are planned routes and must only become public links when their destinations exist. Do not show a perpetual green live indicator.
@@ -51,8 +52,9 @@ The heading describes the selected set, not the total number of projects or an i
 PrepStack
 Interview preparation that fits your schedule.
 
-A study-planning platform that brings interview preparation
-into one place and helps learners organize the time they have.
+Deciding what to study can become a task of its own.
+PrepStack brings interview material and a study plan together,
+so learners can organize the time they have.
 
 Engineering focus
 • Planning logic separate from AI assistance
@@ -74,8 +76,7 @@ Support: E02/E03 public product documentation and reviewed source as qualified i
 InForge
 AI-assisted Gmail triage.
 
-A project focused on using AI assistance to organize
-email workflows in Gmail.
+AI assistance for organizing email workflows in Gmail.
 
 Read case study ↗
 Live demo ↗
@@ -114,14 +115,15 @@ Support: E06/E07 source-reviewed behavior; wording does not promise permanent re
 ```text
 EXPERIENCE
 
-Building software for everyday workflows.
+The rules behind
+everyday work.
 
 Full Stack Intern
 Wazirz SM Pvt. Ltd.
 October 2026–Present
 
-I work on HR web modules using Node.js, Express.js,
-and MongoDB, supporting employee and admin workflows.
+I contribute to HR web modules using Node.js, Express.js
+and MongoDB, working on employee and admin workflows.
 
 Leave approval rules
 Worked on checks for overlapping leave requests and
@@ -132,7 +134,7 @@ Worked on shared upload validation and access checks
 for documents and equipment photos across modules.
 ```
 
-Support: E09, the owner's chosen resume facts and scope. Personal ownership wording must be reviewed against actual contribution. Avoid employer-wide impact, time saved, concurrency guarantees, payslip internals, transactional claims or named extra modules not supported by the chosen source. Two substantive contribution rows are preferable to inventing four because an earlier layout brief proposed four. Do not add a company logo, private screenshot or internal URL without appropriate public-use confirmation.
+Support: E09, the owner's chosen resume facts and scope. Refresh current employment status/end date before publication; “Present” is the selected résumé's wording, not a fresh employer confirmation. Personal ownership wording must be reviewed against actual contribution. Avoid employer-wide impact, time saved, concurrency guarantees, payslip internals, transactional claims or named extra modules not supported by the chosen source. Two substantive contribution rows replace the earlier four-story assumption. Do not add a company logo, private screenshot or internal URL without appropriate public-use confirmation.
 
 ## 4. Expertise — #skills
 

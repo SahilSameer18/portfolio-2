@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-27",
+  "sourceCommit": "22b42d8712c8b600fbbbf6fc827a44f25b4a3219",
+  "kind": "Review-only A+ static slice; production code unchanged",
+  "checks": [
+    {
+      "file": "a-plus-experience-320.jpg",
+      "cssViewport": {
+        "width": 320,
+        "height": 568
+      },
+      "originalPixels": {
+        "width": 640,
+        "height": 1136
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "8d9c1c3510065f5f0e17f367171aec1c4570864e1451cac385ed360416ca8cdb",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-experience-desktop.jpg",
+      "cssViewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "originalPixels": {
+        "width": 2880,
+        "height": 1800
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "d84f9206bea2cc48348dde20126f1ee1a0997de054235fce293bd7256d28ca44",
+      "reviewRevision": "review=4; final whitespace correction included"
+    },
+    {
+      "file": "a-plus-experience-phone.jpg",
+      "cssViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "originalPixels": {
+        "width": 780,
+        "height": 1688
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "cff4ba950ba33a960e08436b322cbc5481c1edd6478db23f574cb4095f6a24fc",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-experience-short.jpg",
+      "cssViewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "originalPixels": {
+        "width": 2732,
+        "height": 1536
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "48e13439c8c33f3a02439a6de26a6a949fd4ff2eb6663949c44698776e77ebe6",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-experience-tablet.jpg",
+      "cssViewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "originalPixels": {
+        "width": 1536,
+        "height": 2048
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "7a9fa37f20d37be789047d917975b8a917c0934e5bd91a3c83335b9aef7eab2b",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-work-320.jpg",
+      "cssViewport": {
+        "width": 320,
+        "height": 568
+      },
+      "originalPixels": {
+        "width": 640,
+        "height": 1136
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "9884c0732f954f10e9b904fc05b52ceb9fbaa420631dc24fc0e06dbcd139078e",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-work-desktop.jpg",
+      "cssViewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "originalPixels": {
+        "width": 2880,
+        "height": 1800
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "469038c012581f2ee8b0b90723fd51c61847ac3ae809ebd0b796f07b8a768988",
+      "reviewRevision": "review=4; final whitespace correction included"
+    },
+    {
+      "file": "a-plus-work-phone.jpg",
+      "cssViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "originalPixels": {
+        "width": 780,
+        "height": 1688
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "c33937cf8db066119617a0fe87255bae27cc4fa1f669d0574fe59831388caf04",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-work-short.jpg",
+      "cssViewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "originalPixels": {
+        "width": 2732,
+        "height": 1536
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "de5e2db74788cb642f092b615b5e1787a5ca87db5a522e0456d107afc015602c",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    },
+    {
+      "file": "a-plus-work-tablet.jpg",
+      "cssViewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "originalPixels": {
+        "width": 1536,
+        "height": 2048
+      },
+      "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
+      "physicalDevice": false,
+      "sha256": "954e1a276fec49bd851cccd98f975ef3c9ba97ab1c9209f02e38e61ff68deb41",
+      "reviewRevision": "review=3; final whitespace correction not included"
+    }
+  ],
+  "sourceCaveat": "Desktop Work/Experience were refreshed from review=4 and retained as JPEGs. Phone, short, 320px and tablet remain review=3, preceding the final whitespace fix; refresh pending after interrupted browser work. No complete input/overflow/physical-device pass.",
+  "retention": "One JPEG per viewport; redundant 2x PNG exports removed at owner request. Original export pixel dimensions retained as metadata."
+}

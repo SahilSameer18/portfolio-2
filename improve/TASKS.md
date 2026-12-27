@@ -17,7 +17,7 @@ For each started task record owner, changed files, checks/results, evidence link
 | Phase | Outcome | Status |
 |---|---|---|
 | 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
-| 2 | Content, evidence preparation, information architecture | Verified |
+| 2 | Working preparation complete; revised copy/evidence ready for review | Ready for review |
 | 3 | Visual concepts, layouts, motion storyboards | In progress |
 | 4 | Stable responsive implementation | Not started |
 | 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
@@ -27,7 +27,7 @@ For each started task record owner, changed files, checks/results, evidence link
 
 Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 3: [PHASE_3.md](PHASE_3.md) owns concept/layout/storyboard tasks and the two visual review gates. Three concepts and 27 static frames are prepared; owner selection is pending. Detailed layouts, motion storyboards and site implementation have not started.
+Phase 3: [PHASE_3.md](PHASE_3.md) owns concept/layout/storyboard tasks and the two visual review gates. Three concepts and 27 static frames exist but need correction. P3-03 is In progress for one refined A+ slice; selection is pending. P3-04–P3-10 and production implementation have not started. Owner explicitly limits current work to Phases 1–3.
 
 Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 
@@ -43,7 +43,7 @@ Owner for Phase 1 tasks: Codex (benchmark subtask: research agent). Owner for la
 | P1-04 | Save the current page layouts | Every chapter and navigation state has settled screenshots at representative phone/tablet/desktop and short-height sizes; actual conditions recorded | Ready for review | 18 chapter captures at three widths, six home layouts, full scroll captures; [baseline](evidence/phase-1/BASELINE.md) |
 | P1-05 | Record code-quality checks | Actual package scripts run; lint/type/build outputs, environment, failures, and workarounds are saved (A56) | Verified | [Lint](evidence/phase-1/lint.log), [types](evidence/phase-1/type-check.log), [build](evidence/phase-1/build.log): exit 0 |
 | P1-06 | Check the main visitor actions | Anchors, Back/Forward, project/resume/contact links, copy success/failure, and current content checks have results; unrun paths are labeled (A22, A29, A66; E10-E11; T02-T07) | Ready for review | [Follow-up](evidence/phase-1/FOLLOWUP.md): denial, repeat timer, actual clipboard mismatch (inconclusive), 404 and resume/company checked; product auth remains later work |
-| P1-07 | Check reading, keyboard, and small-screen access | Initial keyboard/focus, reduced-motion, no-JS, zoom, overflow, touch-target, and resource-failure checks are recorded with limits (A01, A06, A26-A38, A58, A67, A74) | Blocked | [Follow-up](evidence/phase-1/FOLLOWUP.md): 27-step Tab loop exposes three hidden focus targets; real reduced-motion and effective zoom checks still needed |
+| P1-07 | Check reading, keyboard, and small-screen access | Initial keyboard/focus, reduced-motion, no-JS, zoom, overflow, touch-target, and resource-failure checks are recorded with limits (A01, A06, A26-A38, A58, A67, A74) | Blocked | [Follow-up](evidence/phase-1/FOLLOWUP.md): 27-step Tab loop exposes three hidden focus targets; reduced-motion load, actual JS-disabled and effective 200% zoom sampled in corrective follow-up; full runtime/reflow/input coverage still incomplete |
 | P1-08 | Turn the plan's audit into a usable worklist | A01-A76 each has current evidence classification, priority, owner/status, planned phase, acceptance reference, and evidence/PR fields; D01-D06 and S01-S08 are tracked separately | Verified | [Audit tracker](AUDIT.md): A01-A76 plus D01-D06 and S01-S08, states and evidence classifications |
 | P1-09 | Choose useful design principles from references | Focused benchmark matrix and original moodboard explain what applies; copied assets/layouts are excluded | Ready for review | [Eight-source research](evidence/phase-1/benchmark-review.md), [original board](evidence/phase-1/moodboard.html); owner review pending |
 | P1-10 | Prepare the urgent-fix proposal and phase review | Confirmed visitor blockers have concrete proposed scope and checks; missing owner facts listed; baseline, capture, tracker, and reference outputs reviewed | Ready for review | [Findings, proposed urgent patch, and open checks](evidence/phase-1/BASELINE.md); no application fixes or release action |
@@ -86,4 +86,10 @@ Follow-up: user chose the local resume as company source (Wazirz SM Pvt. Ltd., F
 
 Current handoff: Phase 2 content preparation complete. Codex prepared map/copy/outlines/assets; the research agent prepared E01-E11 source review. Owner responded “just do” to content approval; no further preference gate is invented. Full technical verification, asset captures and all site implementation remain later work. No deployment. Full results remain in [PHASE_2.md](PHASE_2.md).
 
-Concept handoff: P3-01/P3-02 verified for brief and 27 static captures; P3-03 awaits owner selection. See [comparison](design/concepts/comparison.md). P3-04 onward not started.
+Corrective work (owner: Codex): documentation reconciliation and content corrections In progress; P1-03 remains Blocked; P1-07 checks resume where tools permit; P3-02 rendered studies retained as Ready for review, not accepted design; P3-03 In progress. See [comparison](design/concepts/comparison.md). No urgent application patch has been applied. P3-04 onward not started.
+
+
+Corrective milestone paused by owner (“this much is enough”): records/README reconciled, working copy refined, current public project media captured/qualified, A+ slice and ten viewport exports saved. P3-03 remains In progress; draft refinement and export refresh are unfinished. A+ is the preferred direction (D020), not approval of complete frames or handoff. P3-04–P3-10 and Phase 4 remain Not started. The desktop JPEGs now include the last whitespace fix; the remaining eight exports still need a refresh. No application code, dependency, protected hero, commit or deployment changed. See STATUS and FOLLOWUP for explicit checks/blockers.
+
+
+Cleanup task — Verified (Codex): removed 14 redundant/unreferenced image files (7.71 MiB), kept all unique records/evidence and ten canonical JPEG captures, updated desktop JPEGs/manifest/gallery notes, checked retained image dimensions and replacement assets. No production source/dependency or protected-hero change. All uncommitted work remains in README.md and improve/; no staging/commit performed.

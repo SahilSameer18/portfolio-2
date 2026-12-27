@@ -23,11 +23,11 @@ Detailed technical sources and publication eligibility belong in [evidence.md](e
 | Display identity | Existing SAHIL / SAMEER portrait/name composition | P1/M1; keep current visual identity and opening |
 | Target roles | Backend and full-stack | O1, explicitly confirmed |
 | Availability | Open to backend and full-stack opportunities | O1, explicitly confirmed; do not imply immediate start |
-| Public positioning | Backend-focused full-stack developer | Existing P1 positioning, consistent with both role targets; draft wording still reviewable |
+| Public positioning | Software engineer · Backend-focused | Corrective brief: primarily backend engineering, with full-stack application capability; target roles remain both |
 | Location | Delhi, India | R1/P1; no inference about relocation, work authorization or remote preference |
 | Employer | Wazirz SM Pvt. Ltd. | O1 selects R1; replaces master-plan Mobiyantra assumption |
 | Employment title | Full Stack Intern | R1/O1; keep distinct from target-role headline; no seniority inflation |
-| Employment dates | October 2026-Present | R1/O1; do not derive total experience in years or claim future duration |
+| Employment dates | October 2026-Present | R1/O1; refresh current status/end date before publication; do not infer duration |
 | Experience scope | HR web modules; leave rules; shared private file handling | R1; use resume-level descriptions only; private screens/data/source are excluded |
 | Degree | B.Tech in Computer Science & Engineering, 2021-2025 | R1/P1 |
 | Institution | International Institute of Technology and Management, Sonipat | R1/P1; retain full readable name |

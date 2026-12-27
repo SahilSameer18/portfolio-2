@@ -148,7 +148,18 @@ All review attempts below occurred on **27 December 2026**. Public API/raw-sourc
 - [Saved endpoint results](../evidence/phase-1/endpoint-results.json) and [baseline follow-up](../evidence/phase-1/FOLLOWUP.md). Original check date/times are in each JSON row; these were **read**, not rerun, during this subtask. Saved method is HEAD (home SSR separately inspected with GET).
 - HTTP 200 indicates a response at that time only. LinkedIn HEAD 405 remains inconclusive. Do not republish elapsed HEAD milliseconds as product latency or cold-start duration.
 
-## Handoff checks for this ledger
+## Corrective inspection supplement — E02/E04/E06/E11
+
+27 December 2026, portfolio checkout `22b42d8`, native Microsoft Edge on Windows. Public pages inspected: PrepStack `/` and `/my-plan?weeks=8`, InForge `/`, VaultDrive `/` and its sample-workspace anchor. Captures are recorded in [assets.md](assets.md). Product deployment commit is unknown for all three; do not equate these pages with pinned source revisions.
+
+- **E11a / E02:** PrepStack public planner UI rendered. Preview/options/session requests failed with 503/CORS console messages; the preview panel visibly reported that it could not reach the server. Successful generated preview/save/rebuild was **not reproduced**. Source-reviewed qualitative copy remains a draft; remove any implication that this inspection verified the workflow.
+- **E11b / E04–E05:** InForge public landing rendered; session bootstrap request failed with 503/CORS. No Gmail connection, private inbox, policy execution, queue retry, audit or undo was accessed. Landing safety claims remain claims, not newly verified guarantees. Earlier declined detailed-source access was not retried.
+- **E11c / E06–E08:** VaultDrive public landing and its labeled illustrative sample area rendered; session request failed with 503/CORS. No actual upload, sharing, trash or restoration run. A sample file is not a real account upload.
+- **Method/result limits:** temporary browser-session observations, not uptime measurements, diagnosis of backend configuration or evidence that all users experience the same failure. No credentials, account creation, paid AI operation or private data used. Owner-authorized project media is used in local review only; final public media approval remains pending.
+
+All E01–E11 rows and historical source pins are retained. Unsupported numbers remain omitted. The new source of career positioning is the owner's corrective brief: **Software engineer · Backend-focused**, with full-stack capability and both role targets. Employment “Present” must be refreshed before publication.
+
+### Original handoff checks
 
 - E01–E11 are accounted for; compound claims are split. No numerical project performance/test result enters the proposed wording.
 - Source-reviewed, owner biography, historical reports and untested workflows remain distinct. No row is labelled Reproduced.

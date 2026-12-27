@@ -145,3 +145,28 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Keep original Home as a frozen static reference, vary Work/Experience structurally, and export 27 viewport frames. Show three direct pictures; pause further work for selection.
 - **Why:** Let the owner compare concrete visuals without altering the site or spending effort on an unselected direction.
 - **Consequence:** Review artifacts use existing images/build fonts, no new dependency, app change or animation rewrite. Detailed design waits. No commit/push/deploy. Keep future explanations short.
+
+## D019 - Reconcile and refine within Phases 1–3
+
+- **Status:** Accepted corrective scope; A+ creative selection still pending.
+- **Source:** Owner-supplied corrective brief, reattached with identical SHA-256 `F55AAEFB1AE13A616500DA4F459FEF13229EA9A4F822587CDA79C842B2317D79`, and explicit instruction not to move beyond Phase 3.
+- **Decision:** Reconcile records, extend outstanding baseline checks, correct existing content and develop one A+ Work/Experience slice. Preserve the three exploratory concepts as history; none is accepted unchanged. A+ combines A's editorial identity with B's readable hierarchy and selected cinematic scale from C.
+- **Why:** Existing frames show mobile words joined across hidden line breaks, weak supporting-project treatment, excessive mats/space and insufficient current workflow media. Earlier author ratings overstated the readiness of static exploration.
+- **Supersedes:** D018's instruction to pause all refinement for A/B/C selection. It does not select the final direction or authorize P3-04 onward before the refined direction review. D010 supersedes the master plan's employer assumption; D015's two supported contribution stories supersede its four-story layout assumption. Historical decisions remain recorded.
+- **Consequences:** Keep V4 intact; record corrections here. Show exact files/behavior/tests before any hero/common-motion-lifecycle fix, preserve baseline first, isolate any urgent patch from redesign, and require explicit complete Phase 3 approval before Phase 4. No packages, commit, push, merge or deployment authorized.
+
+## D020 - Use the owner's A+ references as art direction
+
+- **Status:** A+ preference explicitly confirmed; approval of the rendered slice and full Phase 3 handoff still pending.
+- **Source:** Owner supplied four visual references and requested Engineering Atelier A+: A's luxury editorial identity, B's engineering precision and C's cinematic storytelling. The owner explicitly says inspiration, not exact layouts to replicate.
+- **Decision:** Refine one original Work/Experience slice in this direction. Retain the original hero animation, genuine product imagery and evidence-qualified copy. Treat the reference's 50/25/25 mix as descriptive emphasis, not a measurable formula.
+- **Why:** The references clarify the desired composition and restraint. Their generic product labels and contribution examples are illustrative, not facts about InForge or employment scope.
+- **Consequence:** Supersedes D019's uncertainty about the preferred direction, but does not approve current frames, new hero treatment, detailed full-page expansion or Phase 4 implementation. Show desktop/mobile previews before proceeding further.
+
+
+## D021 - Retain one canonical image version per review purpose
+
+- **Status:** Applied; owner explicitly requested unnecessary file/picture cleanup and a commit suggestion for all uncommitted work.
+- **Decision:** Keep ten viewport JPEGs, three optimized product WebPs, unique corrective evidence and the historical A/B/C/hero references. Remove ten duplicate 2× viewport PNGs, three raw product PNG copies and the unreferenced initial zoom snapshot. Convert the newest desktop PNGs to canonical JPEGs before removal.
+- **Why:** Avoid duplicated image payloads and stale desktop gallery exports without deleting useful design history or required baseline evidence. Removed 14 untracked files totaling 8,084,829 bytes (7.71 MiB); tracked source/assets and V4 remain intact.
+- **Consequence:** Manifest retains original pixel dimensions and records current desktop versus older non-desktop revisions. Final non-desktop refresh and input/physical-device checks remain open. No generated build/cache/dependency directories or user temporary/Downloads files were touched. No commit/push authorized.

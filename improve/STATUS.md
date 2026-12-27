@@ -1,5 +1,11 @@
 # Current portfolio handoff
 
+## Current action — Phase 5 planned, implementation not started
+
+Owner refined the [Phase 5 plan](PHASE_5.md) under D031: first P5-00 → 01 → 02 → 03 → 06 → 07; separately gate P5-04/05 until Phase 6 provides genuine workflow captures. Keep/fix the existing desktop cursor, wire Signature hooks, preserve Phase 4 navigation fixes, and apply explicit M11/M15 typography/timing. Core delivery is not full Phase 5 completion or public deployment. Optional-only test portions get explicit deferred/not-applicable outcomes; baseline tests still apply. Render troubleshooting stays set aside.
+
+Planning only: no application changes, downloads/installations or runtime tests. Existing Phase 4 results remain unchanged. Next: obtain implementation authorization, then record hero before intro work.
+
 ## Current result — Phase 4 local functional acceptance verified
 
 Approved six-chapter design, original portrait/intro choreography, Barlow name, eight skills and SS side dock preserved. Fixed overlapping responsive boundaries, narrow-phone portrait/name positioning, native scrollbar access and same-page anchor inertia; case dock now follows its visible chapter palette. Copy/diagram enhancements stay disabled until hydrated with native/text alternatives. Typed shared chapter IDs and exhaustive case destinations added. Two unused images removed with explicit owner approval.

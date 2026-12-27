@@ -18,6 +18,8 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
+**Phase 5 — Planning (Codex).** Owner refinements D031 recorded in [PHASE_5.md](PHASE_5.md). Core order P5-00 → 01 → 02 → 03 → 06 → 07; P5-04/05 separately evidence-gated until Phase 6 captures. Existing cursor kept/fixed; fresh Signature hooks and explicit M11/M15 details; Phase 4 navigation reused. Implementation has not started; no packages installed. First action after authorization: P5-00 recording, then P5-01 lifecycle work. Core acceptance does not close deferred flagship work.
+
 **Phase 4 — Verified local functional acceptance (Codex).** Focused fixes and 29 browser checks complete; build/lint/types pass after owner dependency updates and approved unused-asset removal. [Task results](PHASE_4.md) · [Evidence](evidence/phase-4/RESULTS.md). Phase 5–8 and earlier missing film/reference gates are not closed by this result.
 
 D029: owner accepted the current design at 8b7814d and authorized moving forward after the manual checklist. Continue remaining Phase 4 static implementation/verification; do not repeat completed design. Owner-reported acceptance is separate from formal missing exports/reference/hero-film and runtime evidence.
@@ -33,7 +35,7 @@ D024 authorizes actual application implementation now; prior review-only/Gate B 
 | 2 | Working preparation complete; revised copy/evidence ready for review | Ready for review |
 | 3 | Visual concepts, layouts, motion storyboards | Design accepted; evidence follow-up open |
 | 4 | Stable responsive implementation | Verified local functional acceptance |
-| 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
+| 5 | Protected intro, cinematic motion, bounded flagship scene | Planning; implementation not started |
 | 6 | Case studies and professional proof | Not started |
 | 7 | Performance, accessibility, SEO, complete QA | Not started |
 | 8 | Reviewed preview, approved release, maintenance | Not started |

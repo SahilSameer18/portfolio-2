@@ -10,6 +10,7 @@ Start here when returning to the redesign. This folder holds the plan and a smal
 | [Concept pictures](design/concepts/gallery.html) | Where are the three visual studies and 27 frames? |
 | [PHASE_3.md](PHASE_3.md) | How will concepts, responsive layouts, motion storyboards and design approval be prepared? |
 | [PHASE_4.md](PHASE_4.md) | What foundation work was completed and which local checks passed? |
+| [PHASE_5.md](PHASE_5.md) | What is the motion implementation order, package policy and verification gate? |
 | [Homepage copy](content/copy.md) | What text is proposed for the six chapters? |
 | [Content map](content/content-map.md) | What facts, audiences, anchors and routes support the draft? |
 | [Evidence ledger](content/evidence.md) | Which project claims are supported, limited or excluded? |

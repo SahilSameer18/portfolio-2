@@ -247,3 +247,13 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Concurrent owner work:** Owner confirmed an independent dependency update and asked to preserve/test it. Keep Next 16.5.3 and the updated lockfile. Owner supplied npm audit fix output reporting zero findings; do not substitute that for an independent final audit. Build/lint/types and browser tests ran against the updated installation.
 - **Cleanup:** Owner explicitly approved removing only public/assets/skillbridgeAI.png and public/assets/sahil-about2.png after no current code references were found. Other assets/history retained.
 - **Verification:** [Phase 4 results](evidence/phase-4/RESULTS.md): 29 local browser checks pass; production build/lint/types pass. Keep original continuous film, reference comparison, project evidence and later motion/device/performance/release checks open. No commit/push/deploy or Phase 5 implementation.
+
+## D031 - Tighten Phase 5 and split core motion from evidence-dependent flagship
+
+- **Status:** Explicit owner refinement of the Phase 5 plan; implementation not started.
+- **Sequence:** Deliver P5-00 → P5-01 → P5-02 → P5-03 → P5-06 → P5-07 first. Gate P5-04/05 separately until Phase 6 supplies E01–E03-qualified workflow captures. This changes V5 execution order for evidence collection without replacing the eight-phase roadmap, waiving mandatory flagship acceptance or authorizing deployment. Repeat affected P5-07 checks after the flagship resumes; core delivery is not complete Phase 5 closure.
+- **Motion:** Lock M11 masked baseline lines to 550–700ms / 45–70ms stagger, Bodoni descender/italic clearance, reverted SplitText on completion/reflow and a single accessible heading, never split links/body. M15 closing composition uses line masks and subtle scale 1.015 → 1 over 900–1400ms; contact immediately usable.
+- **Cursor:** Keep/fix M07 on eligible desktop, consistent with current code: quickTo, relatedTarget delegation and cleanup; native pointer/focus preserved, touch/reduced disabled. It is not currently globally off.
+- **Reuse:** Wire actual Signature data-motion hooks, drop dead selectors, and verify residual A24/mode/lifecycle behavior rather than redo the Phase 4 active-section/anchor changes.
+- **Tests:** Explicitly defer or mark not applicable optional-only portions of T25–T30/T39–T40 while their effects are off. Retain applicable baseline, fallback, touch, hero and pacing coverage; no blanket exemption or invented pass.
+- **Verification:** Documentation/source inspection and diff check only. No application/dependency change or browser run.

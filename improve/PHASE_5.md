@@ -1,0 +1,51 @@
+# Phase 5 — Motion implementation plan
+
+Status: **Planning; implementation not started**. Owner: Codex. Checkpoint: `4958179`, clean `redesign` branch. Authority: [V5 Phase 5 / §7](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#phase-5--cinematic-motion-scroll-storytelling-and-interactive-experience-system), V3 detailed specification, [existing M01–M35 cards](design/motion-storyboard.md), owner refinements D028–D030.
+
+## Goal
+
+Add smooth, purposeful movement to the approved design. Preserve original portrait/name choreography, Barlow hero, reduced type/spacing, SS laptop dock, six alternating chapters, eight visible skill categories and compact collapsed file example. Reuse existing hooks/controller, cards and packages; no new creative direction or storyboard regeneration.
+
+This plan does not authorize implementation. No application changes, downloads, package installation or browser tests in this session. [Phase 4's 29 passing checks](evidence/phase-4/RESULTS.md) are the baseline, not Phase 5 results.
+
+## Execution order
+
+All implementation tasks below are **Not started**. Mark In progress when authorized and started; attach actual evidence before Verified.
+
+**Owner-approved sequencing refinement (D031):** deliver the core cinematic pass first: **P5-00 → P5-01 → P5-02 → P5-03 → P5-06 → P5-07**. This milestone needs no new product assets or packages; the original hero recording remains its own prerequisite. “Deliver” means branch implementation/review, not public deployment. Separately gate **P5-04 → P5-05** until Phase 6 evidence collection supplies E01–E03-qualified workflow captures. This explicitly changes V5's execution order for the evidence-dependent flagship work, not the eight-phase roadmap or its requirements. Core motion can be accepted independently; do not claim all Phase 5 mandatory work complete while P5-04 remains deferred. P5-07 runs again for the affected flagship scope when it resumes.
+
+| Task | Plain-language work | Acceptance / dependencies |
+|---|---|---|
+| P5-00 | Record the opening before touching animation internals | Continuous desktop/mobile-layout video, keyframes and normal/slow comparison at matching viewport conditions. Retain historical samples and distinguish current approved framing. Missing original film stays open until actually completed (A04, M01–M02, T31). |
+| P5-01 | Make existing animations reliable | One scoped owner and shared tokens; full desktop, light touch and reduced/static modes; live preference changes; native touch scroll; owned cleanup. Verify initial-only flags, global trigger cleanup, nested reveals, async work and input locking (A01–A03, A05–A20). Phase 4 already fixed native anchor inertia and scroll-derived navigation/theme, including bottom handling. For A24, inspect/profile only remaining scroll scans, refresh after layout changes and lifecycle/mode integration; reuse activeSection.ts/smoothScroll.ts and their passing regressions rather than rebuild them. |
+| P5-02 | Preserve the same hero while improving input/fallback behavior | After P5-00, preserve visual timing/portrait/name. Test skip, wheel, touch, keyboard, direct hash, reload and resource failures. No hidden essential SSR content or scroll lock. Before/after recording comparison; owner approval before any visible creative retiming/crop change (M01–M02; T01–T02, T10–T12, T31). |
+| P5-03 | Refine chapter entrances and controls | Wire fresh data-motion hooks onto the actual Signature components, map them to the existing registry and remove dead legacy selectors. M11: masked baseline line reveals, 550–700ms with 45–70ms stagger; allow Bodoni Moda descender/italic overhang clearance. Revert SplitText after completion and before reflow/re-splitting; preserve one accessible heading, never split links/body. Coordinate readable themes, selective image masks and fixed hit targets with inner arrow/fill/magnetic feedback; progress/copy/back-to-top. Focus/deep links/fast scroll settle immediately; no pulse/blanket blur (M03–M16, M20, M25–M28; relevant T03–T15, T34–T37). |
+| P5-04 | Build PrepStack's scroll story after evidence arrives | Deferred from the first delivery until Phase 6 provides E01–E03-qualified workflow captures. Keep existing normal-flow poster/text/actions now. Later: one short reversible fitting-desktop pin, native touch/phone/short/reduced fallback, five verified shots and six progress boundaries; reverse/fast scroll, anchors/history/focus and spacer cleanup (M29–M30, S03, T31–T33). |
+| P5-05 | Evaluate the optional PrepStack 3D pilot | After DOM gate passes and pilot implementation is authorized, check exact package compatibility/licenses/security/cost before installation. One lazy demand-rendered scene follows the same progress; no hero/shared initial renderer imports. Poster on failure/reduced/touch/poor measured performance (M21, D01/D03, T25–T30). Not automatic installation or guaranteed shipping. |
+| P5-06 | Add quieter chapter details | Experience line draws once; native disclosure state is immediate; sticky role only if it fits. Eight skills stay visible; intentional path feedback stays inside the opened example. Restrained About/Education. M15 closing frame: masked lines with subtle scale 1.015 → 1 over a 900–1400ms composition; CTA immediately usable, static final frame for reduced motion (M14–M15, M17–M18, M31–M33; T36–T38). |
+| P5-07 | Verify each delivery and update evidence | First review the core cinematic milestone before Phase 6 evidence collection; repeat affected integration checks when the flagship resumes. Compare hero and all M01–M35 cards; record tested, rejected, conditional-off or evidence-deferred outcomes. Save recordings/traces, targeted tests and final foundation/build results. Mark 3D/shader/shared-route portions of T25–T30 / T39–T40 Deferred or Not applicable with reasons while M21/M34/M35 remain off; retain applicable baseline/fallback/touch/hero/pacing checks. No blanket pass or whole-test exemption; no deployment implied. |
+
+## PrepStack constraints and evidence gate
+
+Preserve V5 §7.9: entrance 0–15%, learning journey 15–40%, intelligence 40–65%, engineering 65–85%, release 85–100%. Check 0/15/40/65/85/100% forward/reverse and poster modes.
+
+Current public landing imagery does not prove authenticated feature success. Phase 6 must supply E01–E03-qualified captures/diagrams before P5-04 starts; do not build speculative shot transitions or install P5-05 dependencies during the core pass. Retain the existing poster/normal-flow layout. No fabricated UI/metrics or claimed complete sequence; request only missing public-safe assets when needed. Render troubleshooting stays set aside; the working-product assumption is not runtime evidence.
+
+One homepage pin maximum. Initial qualification: roughly ≥1024px wide / ≥720px high, fine pointer, hover, full motion and actual stage fit. This is separate from the approved 900px/520px dock rule. Start with 0.8–1.2 viewport heights additional scroll, scrub 0.3–0.5s, no snap; no extension past 1.2 without owner review. One normalized progress model for DOM/optional 3D. Bad fit or failed enhancement returns to normal flow; phone/touch stays stacked/native.
+
+## Cost and packages
+
+- Most work needs **no new package**: reuse installed GSAP, ScrollTrigger, SplitText, Lenis, existing hooks, cards and Playwright/axe tests. No second motion library, new test runner, paid service or generated product assets.
+- Only the gated 3D pilot may add `three`, `@react-three/fiber`, `@react-three/drei`, and `@types/three` if needed. Explain purpose, compatibility and size before installation; verify current Next/React/peer ranges and licenses/security, no forced overrides/alphas. Existing Flip/DrawSVG only if a qualified effect needs them.
+- Pilot targets: scene JS ≤500KB compressed; additional assets ≤500KB; one Canvas, DPR ≤1.5, ≤30 draw calls, ≤50k visible triangles as initial limits. No idle/offscreen loop or hero-competing requests. Measure frame timing and downgrade/retain poster on failure; do not claim guaranteed FPS.
+- **M07 decision: keep and fix the existing cursor ring.** Current usePortfolioMotion.ts already enables it on fine-pointer desktops. Reuse GSAP quickTo for movement, relatedTarget/closest delegation to prevent nested-target flicker, and owned tween/listener cleanup; reset on leave/blur/mode change. Keep native pointer/focus/selection, with ring disabled on touch/coarse/reduced modes. Verify this behavior rather than describe it as currently off.
+- M16 pulse is rejected. Optional additions M19/M22–M24/M28/M34/M35 remain off unless useful, qualified and approved where required. Preserve their IDs; 35 cards do not mean 35 compulsory new effects. M21/M29/M30 stay separately gated, not silently removed.
+- Work in focused batches. Run relevant targeted checks after changes; full suite at integration/end. Repeat only for changes, failures or unresolved concerns. Keep one canonical evidence set per milestone, reuse baseline exports.
+
+## Completion gate
+
+Core milestone: unchanged recognizable hero comparison; no input lock/permanent hidden content; native touch and instant reduced/static alternatives; live mode cleanup; no orphan triggers/tickers/timers/splits after resize/routes/re-entry; stable keyboard targets. Sample transition contrast at 0/25/50/75/100%, using a readable discrete switch if needed. Flagship milestone later: eligible pin reverses/releases and disappears when disqualified; links and failure alternatives remain usable. Deferred flagship acceptance remains open after core delivery.
+
+Extend existing tests for relevant T01–T15, T21–T22 and T25–T40, including normal/reduced/touch, fast/reverse scroll, keyboard/hash/history, resource failures and lifecycle. Record actual hardware/modes; emulation is not physical-device proof. Review all M01–M35 outcomes and update existing motion records with recordings/results. Conditional effects can remain disabled with reasons; mandatory hero/feature evidence cannot be silently waived. Full Phase 7/device/performance QA, missing reference comparisons, project proof and release approval stay separate.
+
+First action when implementation is authorized: P5-00 recording, then P5-01 lifecycle work. No further planning loop needed.

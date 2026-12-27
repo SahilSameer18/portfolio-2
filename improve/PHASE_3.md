@@ -1,6 +1,6 @@
 # Phase 3 — Creative direction and complete visual design
 
-**Status:** Three exploratory studies rendered; corrective A+ slice In progress under P3-03. Owner prefers A+ (D020); slice approval pending. Refreshed slice ready for visual review; P3-04–P3-10 not started.
+**Status:** A+ foundation approved at `8ebe222` (D022); review corrections In progress, then P3-04–P3-10 in order. Complete visual handoff not approved.
 **Purpose in plain words:** Decide exactly how the portfolio looks, behaves on different screens, and tells its story through motion before building the new site.
 **Authority:** [Master plan Phase 3 and visual specifications](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#phase-3--creative-direction-and-complete-visual-design), chapter briefs, responsive specification, motion 7.5–7.13, and [working content package](content/copy.md).
 
@@ -17,14 +17,14 @@
 
 ## Work order and completion checks
 
-Owner: Codex unless explicitly assigned otherwise. Current task states are in the table: brief and concepts are prepared; direction selection is pending; detailed design remains unstarted. P3-00 covers planning only. Full implementation remains Phase 4; advanced motion/3D integration is Phase 5; production QA is Phase 7.
+Owner: Codex unless explicitly assigned otherwise. Current state: foundation selected; review corrections active; visual-system work follows them. P3-00 covers planning only. Full implementation remains Phase 4; advanced motion/3D integration is Phase 5; production QA is Phase 7.
 
 | Task | What we will do | Concrete result and completion check | Status |
 |---|---|---|---|
 | P3-00 | Prepare this plan | Sequence, outputs, source requirements, review gates and limits documented; local links/diff checked | Verified |
 | P3-01 | Assemble the design brief | Approved working content, source/asset inventory, reference frames, known baseline issues, viewport targets and pending gates indexed; no missing material treated as ready | Verified |
 | P3-02 | Create three original concept studies | A/B/C each show Home, Work and Experience at desktop, phone and short desktop sizes; same protected opening; real text/media or explicitly labeled missing assets | Ready for review |
-| P3-03 | Compare concepts and obtain a direction | Refine one A+ Work/Experience slice, show actual responsive previews beside original hero, reassess honestly; owner selects or gives revisions | Ready for review |
+| P3-03 | Compare concepts and obtain a direction | Owner approved A+ foundation at 8ebe222; twelve corrections tracked below, not final visual-design approval | Verified |
 | P3-04 | Define the visual system | Typography, grid, spacing, palette/contrast, borders, icons, images, layering and component states specified with actual values and examples; font source/license/availability recorded | Not started |
 | P3-05 | Design the full homepage | All six chapters at desktop/phone, tablet reflow and 320px/short-height examples; content hierarchy, anchors and obvious resume/contact actions preserved | Not started |
 | P3-06 | Design deep pages and interaction states | Three project-case designs using one coherent template; navigation/menu, disclosures, copy states, diagram alternatives, 404/error and applicable empty/loading/failure states shown | Not started |
@@ -142,3 +142,8 @@ All ten exports now include the final literal-space correction and are retained 
 Housekeeping completed at owner request: removed 13 redundant PNG versions and one unused initial zoom snapshot, retaining ten JPEG previews, three optimized product WebPs and five unique corrective evidence images. Updated desktop JPEGs from the newest already-captured PNGs before deleting duplicates. Gallery/manifest reflect the mixed capture revisions; no additional browser session, production implementation or approval is implied. Next sequence remains P3-03 review → P3-04 visual system → P3-05 homepage → P3-06 cases/states → P3-07/P3-08 storyboards → P3-09/P3-10 review/handoff.
 
 Latest P3-03 handoff: owner resumed the four-step Phase 3 sequence. All remaining previews refreshed; <=359px Work spacing/type tightened after the 320×568 capture showed the dock partly covering project actions. Re-capture places actions above it. Ten canonical JPEG dimensions/hashes verified, source maps recorded in the manifest, duplicate PNGs removed. This is visual-slice review, not approval of the full design or a complete accessibility test. Await owner approval before P3-04; no production or hero changes.
+
+
+## Active owner review corrections — D022
+
+In progress, Codex: fix nav gap (900–1199), scroll-derived theme/current chapter, targets/clearance, image fitting, complete Work exports, repetitive labels/thin supporting typography and disclosure controls. Preserve Experience composition. Employment is owner-reconfirmed; technical claims follow E01–E11. Successful planner capture depends on real access; diagnostics remain separate evidence work. No application defect is resolved. Original continuous hero recording remains blocked. Continue P3-04–P3-10 after corrections; complete handoff approval required before Phase 4. Earlier paused/foundation-pending handoffs above are history, superseded here.

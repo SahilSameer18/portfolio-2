@@ -5,13 +5,15 @@ import path from 'node:path';
 
 const conceptRoot = path.resolve('improve/design/concepts');
 const assetRoot = path.resolve('public/assets');
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.pdf': 'application/pdf' };
+const designRoot = path.resolve('improve/design');
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.pdf': 'application/pdf', '.svg': 'image/svg+xml' };
 http.createServer(async (request, response) => {
   let pathname;
   try { pathname = decodeURIComponent(new URL(request.url, 'http://127.0.0.1').pathname); }
   catch { response.writeHead(400); response.end(); return; }
   const isAsset = pathname.startsWith('/assets/');
-  const base = isAsset ? assetRoot : conceptRoot;
+  const isDesign = pathname.startsWith('/layouts/') || pathname === '/system.css';
+  const base = isAsset ? assetRoot : isDesign ? designRoot : conceptRoot;
   const relative = isAsset ? pathname.slice('/assets/'.length) : pathname.slice(1) || 'index.html';
   const target = path.resolve(base, relative);
   if (!target.startsWith(`${base}${path.sep}`)) { response.writeHead(403); response.end(); return; }

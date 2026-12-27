@@ -27,7 +27,7 @@ For each started task record owner, changed files, checks/results, evidence link
 
 Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 3: [PHASE_3.md](PHASE_3.md) owns concept/layout/storyboard tasks and the two visual review gates. Three concepts and 27 static frames exist but need correction. P3-03 is In progress for one refined A+ slice; selection is pending. P3-04–P3-10 and production implementation have not started. Owner explicitly limits current work to Phases 1–3.
+Phase 3: [PHASE_3.md](PHASE_3.md) owns design work. Owner approved the A+ foundation at `8ebe222` (D022), with twelve corrections before proceeding. Review corrections In progress; P3-04 follows in order. Complete design/handoff approval remains pending. Earlier paused/selection-pending entries below are historical, superseded by D022. Production implementation is not authorized.
 
 Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 

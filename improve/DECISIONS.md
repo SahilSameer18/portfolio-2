@@ -170,3 +170,12 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Keep ten viewport JPEGs, three optimized product WebPs, unique corrective evidence and the historical A/B/C/hero references. Remove ten duplicate 2× viewport PNGs, three raw product PNG copies and the unreferenced initial zoom snapshot. Convert the newest desktop PNGs to canonical JPEGs before removal.
 - **Why:** Avoid duplicated image payloads and stale desktop gallery exports without deleting useful design history or required baseline evidence. Removed 14 untracked files totaling 8,084,829 bytes (7.71 MiB); tracked source/assets and V4 remain intact.
 - **Consequence:** Manifest retains original pixel dimensions and records current desktop versus older non-desktop revisions. Final non-desktop refresh and input/physical-device checks remain open. No generated build/cache/dependency directories or user temporary/Downloads files were touched. No commit/push authorized.
+
+
+## D022 - Approve A+ as the foundation and continue Phase 3
+
+- **Status:** Owner-approved creative foundation at review commit `8ebe222`; final visual design/handoff not approved.
+- **Source:** Owner reviewed ten responsive frames and prototype HTML/CSS, approved the foundation, supplied twelve corrections and authorized P3-04 through P3-10 in order.
+- **Decision:** Correct review navigation, dock targets/clearance, image framing, complete Work coverage, typography and disclosures before visual-system completion. Preserve Experience composition; use scroll-derived navigation theme/current state. Continue design outside production source, without new production dependencies or deployment.
+- **Employment:** Owner answered “Yes, these details are still current” for Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present, on 27 December 2026. Two selected public-safe résumé contribution stories remain the scope.
+- **Supersedes:** Earlier selection-pending/paused/wait-for-foundation-approval handoffs. Historical records remain. Continuous hero recording, incomplete Phase 1 checks and production defects remain unresolved. P3-10 still requires complete visual-handoff approval before Phase 4.

@@ -1,0 +1,48 @@
+{
+  "portfolioRevision": "8ebe222",
+  "scope": "Read-only public endpoint diagnostics; no deployment changes, credentials or workflow mutation",
+  "rows": [
+    {
+      "product": "PrepStack",
+      "url": "https://prepstack-doaw.onrender.com/api/auth/current-user",
+      "checkedAt": "2026-12-27T09:31:34.393Z",
+      "method": "GET",
+      "credentials": "none",
+      "status": 503,
+      "contentType": "text/html; charset=utf-8",
+      "allowOrigin": null,
+      "renderRouting": "suspend-by-user",
+      "serviceUnavailableText": false,
+      "suspendedText": true,
+      "bodySaved": false
+    },
+    {
+      "product": "PrepStack options",
+      "url": "https://prepstack-doaw.onrender.com/api/plan/options",
+      "checkedAt": "2026-12-27T09:31:34.547Z",
+      "method": "GET",
+      "credentials": "none",
+      "status": 503,
+      "contentType": "text/html; charset=utf-8",
+      "allowOrigin": null,
+      "renderRouting": "suspend-by-user",
+      "serviceUnavailableText": false,
+      "suspendedText": true,
+      "bodySaved": false
+    },
+    {
+      "product": "InForge",
+      "url": "https://inforge-fgdb.onrender.com/api/me",
+      "checkedAt": "2026-12-27T09:31:34.958Z",
+      "method": "GET",
+      "credentials": "none",
+      "status": 503,
+      "contentType": "text/html; charset=utf-8",
+      "allowOrigin": null,
+      "renderRouting": "suspend-by-user",
+      "serviceUnavailableText": false,
+      "suspendedText": true,
+      "bodySaved": false
+    }
+  ]
+}

@@ -1,9 +1,13 @@
 # Phase 3 — Signature Edition design delivery
 
 **Authority:** [V3 specification](PORTFOLIO_3_0_PHASE_3_SIGNATURE_EDITION_SPECIFICATION_V3.md), [V5 master](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md), D022–D026.
-**Current result:** Remaining system/state/motion/flagship documentation and actual homepage/case layouts exist. **Phase 3 is not closed:** reference comparison, final responsive exports/runtime coverage, protected-hero film and owner approval remain open.
+**Current result:** Remaining system/state/motion/flagship documentation and actual homepage/case layouts exist. **Phase 3 is not closed:** reference comparison, final responsive exports/runtime coverage, protected-hero film remain open. Owner accepted the current design under D029.
 
 Owner: Codex. No new direction/research, dependency, commit, push or deployment. D024 authorized actual app edits; this does not retroactively pass design/evidence gates or authorize further phase expansion.
+
+## Owner acceptance checkpoint
+
+D029 records acceptance of the current actual design at `8b7814d`, after owner-reported manual review, and permission to continue remaining Phase 4 work. Complete owner approval is no longer a pending question. This does not pass missing exports, reference comparisons, continuous hero film or formal runtime/evidence checks. Current Barlow name/type scale and skills-first presentation supersede earlier proposed compositions.
 
 ## Canonical task state
 
@@ -19,7 +23,7 @@ Owner: Codex. No new direction/research, dependency, commit, push or deployment.
 | P3-07 | Ready for review with protected-reference gap | 35 individual cards, three-frame strips, timing, ownership, interruption, touch/reduced/static/failure, cleanup, budgets and T IDs. M01/M02 original start/midpoint footage still missing; no running-animation pass |
 | P3-08 | Ready for review, public-poster design | Five-shot story at six boundaries, authentic poster, normal-flow fallback, conditional desktop pin/renderer budgets and cleanup; authenticated feature stills remain evidence-gated |
 | P3-09 | Partial verification | Lint/type/build pass; 13 functional/static checks pass, seven normal-text color pairs pass; limited Edge observations and anchor-focus fix; final browser matrix incomplete |
-| P3-10 | Handoff prepared; approval pending | Linked system/home/cases/states/motion/flagship sources, manifest, verification and blockers. Owner has not approved the complete design |
+| P3-10 | Current design owner-approved; evidence follow-up open | Linked system/home/cases/states/motion/flagship sources, manifest, verification and blockers. Owner accepted current design (D029); missing formal evidence remains open |
 
 ## Open the result
 

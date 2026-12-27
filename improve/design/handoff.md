@@ -38,7 +38,11 @@ Desktop 1440×900 and phone 390×844 are the main review targets; 320×568, 768�
 
 All links and reading content exist in SSR. Native routes/disclosures/text equivalents are the baseline; actual disabled-JavaScript testing is still open. Immediate focus and stable click bounds are specified; see quality record for tests actually run. Copy outcomes, media/scene loading and failure, route error/retry and 404 have dedicated state definitions; speculative accounts/forms are excluded.
 
-## Review and approval
+## Current owner approval
+
+Owner accepted the current design at commit 8b7814d after the manual checklist and authorized continuing remaining Phase 4 work (D029). This supersedes approval-pending wording below. Missing formal viewport/export/reference/film and project proof remain open; no independent checklist or release pass is inferred.
+
+## Earlier review and approval notes
 
 - Selected foundation: D022. Signature V3 direction/execution: D023. Actual application authorization: D024. V5 master: D025. Font/hero/laptop SS navigation updates: D027.
 - **Complete design approval: pending.** No final visual sign-off inferred from “build it,” successful build, source preservation or the existence of these artifacts.

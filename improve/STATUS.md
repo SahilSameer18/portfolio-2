@@ -4,13 +4,21 @@
 
 All eight categories from portfolioData.skills are visible again, in two columns on desktop and one on phone. Repetitive capability paragraphs removed. Existing VaultDrive file journey is a compact native disclosure below the skills, closed by default, with plus/minus indication. No dependencies or new claim/data changes. Lint and production build (including TypeScript) pass; generated SSR checked for all eight categories, reading order and closed disclosure. Browser visual/input checks were not rerun for this focused change.
 
+## Current checkpoint — owner accepted design
+
+Owner accepted the current design at `8b7814d` after the manual checklist and authorized moving forward (D029). Treat this as owner-reported review, not independently reproduced matrix results. Current design includes Barlow Condensed hero name, reduced type/spacing, laptop SS side dock and all eight skills with an optional compact file journey.
+
+**Next: finish existing V5 Phase 4 static implementation and verification.** No repeat design/concept work. Missing reference comparisons/complete exports, continuous original hero film and formal runtime/project evidence remain open. No further hero-motion changes before recording/comparison. No new dependencies, advanced scene work or deployment.
+
+## Earlier results (historical verification)
+
 ## Result
 
 Signature V3 / master V5. Actual homepage and three case routes exist, with the original hero/intro source and portrait preserved. Design deliverables now include a canonical system guide, light/dark component/state boards, 35 three-frame motion cards, six five-shot flagship boundaries, contrast results, verification and handoff. No new creative direction, dependency, commit, push or deployment.
 
-**Phase 3 is not closed.** Both Signature PNGs are missing; final responsive exports/input coverage and continuous hero film are incomplete; complete owner approval is pending. Browser capture retries stopped after Edge became unresponsive. No blocked test is called passed.
+**Design approval is now recorded under D029.** Missing Signature PNGs, complete responsive export/input evidence and continuous hero film remain outstanding; not all Phase 3 acceptance evidence is complete. Browser capture retries stopped after Edge became unresponsive. No blocked test is called passed.
 
-## Current adjustment — In progress
+## Earlier typography adjustment — implemented; owner accepted current result
 
 Restore exact existing Barlow Condensed 800 for SAHIL/SAMEER only; reduce excessive headings/body/section spacing. Keep intro source unchanged, reuse local assets, check desktop/mobile and update design records. Owner requested a cost-effective focused pass.
 
@@ -34,7 +42,7 @@ Downloaded and connected licensed Bodoni Moda, Newsreader and Courier Prime usin
 |---|---|
 | 1 | Open: continuous hero film and remaining baseline/accessibility checks |
 | 2 | Working content/evidence preparation retained; publication and project proof limits remain |
-| 3 | Deliverable package prepared; fonts/reference inputs, final responsive/browser verification and owner sign-off outstanding |
+| 3 | Current design accepted by owner (D029); missing archival/reference/runtime evidence remains open |
 | 4 | Actual functional source work started under explicit D024 authorization; not a completed phase or design approval |
 | 5–8 | Not started; no optional renderer/advanced scene or release work |
 

@@ -230,3 +230,11 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Decision:** Render portfolioData.skills directly, preserving every existing technology and category. Two-column desktop list, one-column phone list; 22px category headings and 18px skill names. Remove duplicated four-capability prose and its unused CSS. Keep existing FileJourney controls, source qualification and text equivalent inside a native details element, closed by default. No new package or unrelated changes.
 - **Precedence:** This owner instruction supersedes V3 §3.4’s four-paragraph/large-diagram arrangement; preserve V3/V5 as historical specifications and record this focused refinement here.
 - **Verification:** Lint and production build including TypeScript pass. Actual generated SSR contains eight categories, no removed paragraph links, correct list-before-example order, and a closed native disclosure. Diff checked. Browser interaction/visual checks were not rerun; full Phase 3 approval remains open.
+
+
+## D029 - Owner accepts the current design and authorizes moving forward
+
+- **Status:** Owner said “i think everything is good, we can move forward now” after receiving the manual-review checklist. Accepted design checkpoint: `8b7814d` on `redesign`, initially clean working tree.
+- **Decision:** Record owner acceptance of the current design and reported manual review; continue the remaining V5 Phase 4 static implementation/verification without repeating design work. Current accepted presentation includes restored Barlow Condensed hero name, smaller type/spacing, laptop SS side navigation and eight visible skill categories with a collapsed engineering example.
+- **Evidence limits:** Owner-reported acceptance is not an independent pass for every checklist item, viewport, browser or accessibility test. Missing reference-image comparison, complete archived exports, original continuous hero recording and project-evidence checks remain open. No waiver or fabricated result is inferred. Preserve intro source; recording/comparison remains required before further hero-motion changes.
+- **Next:** Review existing Phase 4 output and complete remaining functional/responsive/fallback checks. No new design direction, dependency, advanced 3D, commit/push or deployment authorized by this checkpoint.

@@ -18,6 +18,9 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
+D029: owner accepted the current design at 8b7814d and authorized moving forward after the manual checklist. Continue remaining Phase 4 static implementation/verification; do not repeat completed design. Owner-reported acceptance is separate from formal missing exports/reference/hero-film and runtime evidence.
+
+
 D024 authorizes actual application implementation now; prior review-only/Gate B start restriction is superseded. Owner: Codex. Functional static homepage/navigation/cases first, preserving original hero. Selected fonts are now locally installed under D027; reference PNGs and remaining design/motion/evidence checks stay open. No deployment/push/commit.
 
 ## Roadmap
@@ -26,7 +29,7 @@ D024 authorizes actual application implementation now; prior review-only/Gate B 
 |---|---|---|
 | 1 | Baseline, verified findings, references, urgent-fix proposal | In progress |
 | 2 | Working preparation complete; revised copy/evidence ready for review | Ready for review |
-| 3 | Visual concepts, layouts, motion storyboards | In progress |
+| 3 | Visual concepts, layouts, motion storyboards | Design accepted; evidence follow-up open |
 | 4 | Stable responsive implementation | In progress |
 | 5 | Protected intro, cinematic motion, bounded flagship scene | Not started |
 | 6 | Case studies and professional proof | Not started |

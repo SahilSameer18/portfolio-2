@@ -37,4 +37,6 @@ Provisional author rubric (10 = exceptional, not a pass threshold; master weight
 | Motion potential | 7.5 | Product field can support the planned bounded scene; static slice does not prove cinematic execution |
 | Implementation ease / risk | 8 | Simple DOM/CSS and existing assets; later lifecycle/motion work remains substantial |
 
-Weighted score **6.875/10**, subjective and limited to this slice. This is a stronger draft, not a claim that the quality target is reached. Do not advance into full design/implementation on the basis of this score. Show pictures, take focused owner feedback, replace pending product media when safe access exists, then refine. P3-03 remains In progress; P3-04–P3-10 not started.
+Weighted score **6.875/10**, subjective and limited to this slice. This is a stronger draft, not a claim that the quality target is reached. Do not advance into full design/implementation on the basis of this score. Show pictures, take focused owner feedback, replace pending product media when safe access exists, then refine. P3-03 is Ready for visual review; P3-04–P3-10 not started.
+
+Refresh verification: all ten canonical JPEGs are current for their applicable layout. The 320×568 capture exposed project actions partially behind the dock; a <=359px rule reduces only Work display sizes/gaps and re-capture shows actions above the dock. Other sizes are visually unchanged by that rule. No complete keyboard/menu/overflow or physical-device pass is claimed; owner slice approval remains pending.

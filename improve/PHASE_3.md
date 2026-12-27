@@ -1,6 +1,6 @@
 # Phase 3 — Creative direction and complete visual design
 
-**Status:** Three exploratory studies rendered; corrective A+ slice In progress under P3-03. Owner prefers A+ (D020); slice approval pending. Paused by owner; P3-04–P3-10 not started.
+**Status:** Three exploratory studies rendered; corrective A+ slice In progress under P3-03. Owner prefers A+ (D020); slice approval pending. Refreshed slice ready for visual review; P3-04–P3-10 not started.
 **Purpose in plain words:** Decide exactly how the portfolio looks, behaves on different screens, and tells its story through motion before building the new site.
 **Authority:** [Master plan Phase 3 and visual specifications](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md#phase-3--creative-direction-and-complete-visual-design), chapter briefs, responsive specification, motion 7.5–7.13, and [working content package](content/copy.md).
 
@@ -24,7 +24,7 @@ Owner: Codex unless explicitly assigned otherwise. Current task states are in th
 | P3-00 | Prepare this plan | Sequence, outputs, source requirements, review gates and limits documented; local links/diff checked | Verified |
 | P3-01 | Assemble the design brief | Approved working content, source/asset inventory, reference frames, known baseline issues, viewport targets and pending gates indexed; no missing material treated as ready | Verified |
 | P3-02 | Create three original concept studies | A/B/C each show Home, Work and Experience at desktop, phone and short desktop sizes; same protected opening; real text/media or explicitly labeled missing assets | Ready for review |
-| P3-03 | Compare concepts and obtain a direction | Refine one A+ Work/Experience slice, show actual responsive previews beside original hero, reassess honestly; owner selects or gives revisions | In progress |
+| P3-03 | Compare concepts and obtain a direction | Refine one A+ Work/Experience slice, show actual responsive previews beside original hero, reassess honestly; owner selects or gives revisions | Ready for review |
 | P3-04 | Define the visual system | Typography, grid, spacing, palette/contrast, borders, icons, images, layering and component states specified with actual values and examples; font source/license/availability recorded | Not started |
 | P3-05 | Design the full homepage | All six chapters at desktop/phone, tablet reflow and 320px/short-height examples; content hierarchy, anchors and obvious resume/contact actions preserved | Not started |
 | P3-06 | Design deep pages and interaction states | Three project-case designs using one coherent template; navigation/menu, disclosures, copy states, diagram alternatives, 404/error and applicable empty/loading/failure states shown | Not started |
@@ -136,7 +136,9 @@ Corrective handoff: [brief](design/brief.md), [concept comparison](design/concep
 
 Owner paused further work. A+ is now the explicitly preferred direction, using the supplied visual references as inspiration rather than replicated layouts. [Slice](design/concepts/refined/index.html), [review gallery](design/concepts/refined/review.html), [ten viewport exports](design/concepts/refined/captures/manifest.json). Source uses new real public-product captures; hosted workflow failures and missing authenticated states are labeled. Existing hero is unchanged. Display/story spacing, earlier phone actions and restrained Experience contributions are rendered; no cinematic motion or production site is implemented.
 
-Desktop Work/Experience exports now include the final literal-space correction and are retained as JPEGs. The other eight exports remain older and need refreshing before final review. Disclosure/menu keyboard/state testing, full matrix/overflow review and successful workflow media remain open. The subjective rubric does not meet the aspirational quality target and does not authorize advancement. P3-03 stays In progress; P3-04–P3-10 not started. No further work until the owner resumes.
+All ten exports now include the final literal-space correction and are retained as JPEGs. Both 320px frames were also refreshed after a local narrow-viewport spacing correction. Disclosure/menu keyboard/state testing, full matrix/overflow review and successful workflow media remain open. The subjective rubric does not meet the aspirational quality target and does not authorize advancement. P3-03 stays In progress; P3-04–P3-10 not started. No further work until the owner resumes.
 
 
 Housekeeping completed at owner request: removed 13 redundant PNG versions and one unused initial zoom snapshot, retaining ten JPEG previews, three optimized product WebPs and five unique corrective evidence images. Updated desktop JPEGs from the newest already-captured PNGs before deleting duplicates. Gallery/manifest reflect the mixed capture revisions; no additional browser session, production implementation or approval is implied. Next sequence remains P3-03 review → P3-04 visual system → P3-05 homepage → P3-06 cases/states → P3-07/P3-08 storyboards → P3-09/P3-10 review/handoff.
+
+Latest P3-03 handoff: owner resumed the four-step Phase 3 sequence. All remaining previews refreshed; <=359px Work spacing/type tightened after the 320×568 capture showed the dock partly covering project actions. Re-capture places actions above it. Ten canonical JPEG dimensions/hashes verified, source maps recorded in the manifest, duplicate PNGs removed. This is visual-slice review, not approval of the full design or a complete accessibility test. Await owner approval before P3-04; no production or hero changes.

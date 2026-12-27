@@ -15,8 +15,9 @@
       },
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
-      "sha256": "8d9c1c3510065f5f0e17f367171aec1c4570864e1451cac385ed360416ca8cdb",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "sha256": "cef099a386f27a7a635fd398552499f980facb79d03de89ea0acbb6eaade7fd4",
+      "reviewRevision": "review=6; final whitespace fix and <=359px action-placement correction",
+      "sourceCssSha256AtCapture": "2f9031cb1e55338a155d79e1fc3d74aa069332ff9e316c2b08bcb2c35807c352"
     },
     {
       "file": "a-plus-experience-desktop.jpg",
@@ -31,7 +32,8 @@
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
       "sha256": "d84f9206bea2cc48348dde20126f1ee1a0997de054235fce293bd7256d28ca44",
-      "reviewRevision": "review=4; final whitespace correction included"
+      "reviewRevision": "review=4; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-experience-phone.jpg",
@@ -45,8 +47,9 @@
       },
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
-      "sha256": "cff4ba950ba33a960e08436b322cbc5481c1edd6478db23f574cb4095f6a24fc",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "sha256": "a656fdfa9ba2dfb7ebdcc6fca65d4c2c66285a5314c24e4e4bd9a0a2e1e103ca",
+      "reviewRevision": "review=5; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-experience-short.jpg",
@@ -61,7 +64,8 @@
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
       "sha256": "48e13439c8c33f3a02439a6de26a6a949fd4ff2eb6663949c44698776e77ebe6",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "reviewRevision": "review=5; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-experience-tablet.jpg",
@@ -75,8 +79,9 @@
       },
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
-      "sha256": "7a9fa37f20d37be789047d917975b8a917c0934e5bd91a3c83335b9aef7eab2b",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "sha256": "64f00f1f615989326b5b98bbf8127a7d5d2c8b2b8bed63d85fc3d25669ae2b31",
+      "reviewRevision": "review=5; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-work-320.jpg",
@@ -90,8 +95,9 @@
       },
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
-      "sha256": "9884c0732f954f10e9b904fc05b52ceb9fbaa420631dc24fc0e06dbcd139078e",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "sha256": "98a9321f6c2e8063c4e00025d4ebc7f66cc1b862fd3b4dcf3a035f6a3633b712",
+      "reviewRevision": "review=6; final whitespace fix and <=359px action-placement correction",
+      "sourceCssSha256AtCapture": "2f9031cb1e55338a155d79e1fc3d74aa069332ff9e316c2b08bcb2c35807c352"
     },
     {
       "file": "a-plus-work-desktop.jpg",
@@ -106,7 +112,8 @@
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
       "sha256": "469038c012581f2ee8b0b90723fd51c61847ac3ae809ebd0b796f07b8a768988",
-      "reviewRevision": "review=4; final whitespace correction included"
+      "reviewRevision": "review=4; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-work-phone.jpg",
@@ -120,8 +127,9 @@
       },
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
-      "sha256": "c33937cf8db066119617a0fe87255bae27cc4fa1f669d0574fe59831388caf04",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "sha256": "0b8b2fbc110a3f1b6d4c416521beaa93b2f60a34bb9319694c9174695fd9b5ed",
+      "reviewRevision": "review=5; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-work-short.jpg",
@@ -136,7 +144,8 @@
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
       "sha256": "de5e2db74788cb642f092b615b5e1787a5ca87db5a522e0456d107afc015602c",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "reviewRevision": "review=5; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     },
     {
       "file": "a-plus-work-tablet.jpg",
@@ -150,10 +159,21 @@
       },
       "method": "Edge DevTools responsive viewport; screenshot export at 2x; JPEG downsample to CSS dimensions",
       "physicalDevice": false,
-      "sha256": "954e1a276fec49bd851cccd98f975ef3c9ba97ab1c9209f02e38e61ff68deb41",
-      "reviewRevision": "review=3; final whitespace correction not included"
+      "sha256": "5ff456358a8a27c4eba291de42e4c8f4075032d1177ccf1e801b6e65378d158b",
+      "reviewRevision": "review=5; final whitespace correction included",
+      "sourceCssSha256AtCapture": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
     }
   ],
-  "sourceCaveat": "Desktop Work/Experience were refreshed from review=4 and retained as JPEGs. Phone, short, 320px and tablet remain review=3, preceding the final whitespace fix; refresh pending after interrupted browser work. No complete input/overflow/physical-device pass.",
-  "retention": "One JPEG per viewport; redundant 2x PNG exports removed at owner request. Original export pixel dimensions retained as metadata."
+  "sourceCaveat": "All ten JPEGs include the final whitespace correction. Desktop: review=4; phone/tablet/short: review=5; 320px: review=6. The latest CSS change applies only at widths <=359px, so larger frames retain the same layout. Viewport screenshots are not complete input, overflow, motion or physical-device passes; product-media limitations remain.",
+  "retention": "One JPEG per viewport; redundant 2x PNG exports removed at owner request. Original export pixel dimensions retained as metadata.",
+  "artifactSourceCommit": "95a5c5cbd067f2892eec2cc087c4ca2fb36dd42e",
+  "artifactSourceSha256": {
+    "index.html": "68333e2dfa4ebcbe9c1c11fc9e3d0e120112799ea2633c30e1d5a3504a71c28a",
+    "refined.css": "f96ff5c4d78d5a25c4a54f80f0af3e6a3f9d831bc904b4e16359cb6132352296"
+  },
+  "refreshedAt": "2026-12-27T09:21:13.739Z",
+  "latestArtifactSourceSha256": {
+    "index.html": "68333e2dfa4ebcbe9c1c11fc9e3d0e120112799ea2633c30e1d5a3504a71c28a",
+    "refined.css": "2f9031cb1e55338a155d79e1fc3d74aa069332ff9e316c2b08bcb2c35807c352"
+  }
 }

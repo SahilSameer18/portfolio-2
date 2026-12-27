@@ -93,3 +93,5 @@ Corrective milestone paused by owner (“this much is enough”): records/README
 
 
 Cleanup task — Verified (Codex): removed 14 redundant/unreferenced image files (7.71 MiB), kept all unique records/evidence and ten canonical JPEG captures, updated desktop JPEGs/manifest/gallery notes, checked retained image dimensions and replacement assets. No production source/dependency or protected-hero change. All uncommitted work remains in README.md and improve/; no staging/commit performed.
+
+P3-03 preview refresh — Ready for review: all eight remaining exports refreshed; two 320px frames recaptured after correcting narrow first-viewport action/dock overlap in review CSS. Ten JPEG sizes/hashes and source/asset links checked; no duplicate PNG retained. Owner visual approval still pending before P3-04. Source comparison confirms no production/hero changes. Earlier export-refresh blockers above are historical and now resolved; baseline/media/input gates remain open.

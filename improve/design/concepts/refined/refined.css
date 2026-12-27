@@ -13,3 +13,5 @@ html::-webkit-scrollbar{display:block;width:8px;height:8px}
 body:has(#experience:target) .desktop-nav{color:var(--muted)}
 body:has(#experience:target) .desktop-nav a:focus-visible{outline-color:var(--copper)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* Keep the flagship actions above the dock on a 320×568 first viewport. */
+@media(max-width:359px){.work-intro{padding:20px 0;gap:14px}.work-intro h1{font-size:38px}.work-intro p{font-size:12px}.project-title h2{font-size:50px}.project-title>p{font-size:22px}.actions{margin-top:12px}}

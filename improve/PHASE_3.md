@@ -17,7 +17,7 @@
 
 ## Work order and completion checks
 
-Owner for future execution: Codex unless explicitly assigned otherwise. All design tasks below are Not started. P3-00 is this plan only. Full implementation remains Phase 4; advanced motion/3D integration is Phase 5; production QA is Phase 7.
+Owner: Codex unless explicitly assigned otherwise. Current task states are in the table: brief and concepts are prepared; direction selection is pending; detailed design remains unstarted. P3-00 covers planning only. Full implementation remains Phase 4; advanced motion/3D integration is Phase 5; production QA is Phase 7.
 
 | Task | What we will do | Concrete result and completion check | Status |
 |---|---|---|---|

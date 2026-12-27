@@ -27,7 +27,7 @@ For each started task record owner, changed files, checks/results, evidence link
 
 Full requirements and acceptance gates: [master plan](PORTFOLIO_3_0_ENGINEERING_ATELIER_MASTER_PLAN.md). Phase 2 tasks and exit gate: [PHASE_2.md](PHASE_2.md). Planning can proceed while Phase 1 gates remain open; no incomplete test is reclassified as passed. Later phase tasks will be expanded when their inputs are ready.
 
-Phase 3 planning: [PHASE_3.md](PHASE_3.md) owns the concept/layout/storyboard tasks, two visual review gates and handoff requirements. The plan is prepared; no visual concept or site implementation has started.
+Phase 3: [PHASE_3.md](PHASE_3.md) owns concept/layout/storyboard tasks and the two visual review gates. Three concepts and 27 static frames are prepared; owner selection is pending. Detailed layouts, motion storyboards and site implementation have not started.
 
 Phase 2 handoff: the owner confirmed availability for both backend and full-stack roles. The five content artifacts are prepared and internally checked; owner authorized proceeding with the proposed copy/map package. P2-00 through P2-08 are complete for content preparation. See [PHASE_2.md](PHASE_2.md) for results and [homepage copy](content/copy.md) to begin the review.
 

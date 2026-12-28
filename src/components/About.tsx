@@ -19,12 +19,16 @@ export function About() {
           <em>Human purpose.</em>
         </h2>
         <figure data-motion="media" data-reveal="portrait-wipe">
+          <div className="portrait-depth-frame">
+          <div className="media-depth" data-media-depth="about">
           <Image
             src={personal.aboutPhoto}
             alt="Sahil Sameer, outdoors"
             sizes="(max-width: 899px) 100vw, 48vw"
             placeholder="blur"
           />
+          </div>
+          </div>
           <figcaption>Sahil Sameer · Software engineer</figcaption>
         </figure>
         <div className="about-narrative">

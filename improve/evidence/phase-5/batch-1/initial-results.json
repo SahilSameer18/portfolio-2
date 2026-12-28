@@ -1,0 +1,513 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/motion-batch-1.spec.ts",
+      "--project=chromium"
+    ],
+    "configFile": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\playwright.config.ts",
+    "rootDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3104",
+          "reducedMotion": "reduce",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "msedge"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "motion-batch-1.spec.ts",
+      "file": "motion-batch-1.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "hero exit begins after the protected opening and does not move name or frame",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7174,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:30.311Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-307cb17d567c307728b8",
+          "file": "motion-batch-1.spec.ts",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "inforge has bounded reversible media depth with a fixed frame",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2802,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:39.376Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-389a338c3134e9f9ce66",
+          "file": "motion-batch-1.spec.ts",
+          "line": 37,
+          "column": 3
+        },
+        {
+          "title": "vaultdrive has bounded reversible media depth with a fixed frame",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2914,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:42.184Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-56effb1d1b86d9b092e4",
+          "file": "motion-batch-1.spec.ts",
+          "line": 37,
+          "column": 3
+        },
+        {
+          "title": "about has bounded reversible media depth with a fixed frame",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2455,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:45.105Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-456732ac2d08c0223d6f",
+          "file": "motion-batch-1.spec.ts",
+          "line": 37,
+          "column": 3
+        },
+        {
+          "title": "product tilt keeps native link bounds stable and resets on keyboard focus",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2506,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:47.565Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-e8559ca29be9d5a34edb",
+          "file": "motion-batch-1.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "Work curtain runs once without hiding the chapter or its controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2196,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:50.078Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-c8e89e3dbbbe9923dd86",
+          "file": "motion-batch-1.spec.ts",
+          "line": 75,
+          "column": 1
+        },
+        {
+          "title": "Experience expansion is native, gradual, reversible and immediate for keyboard/reduced motion",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1784,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m147.578\u001b[39m\nReceived:   \u001b[31m147.578\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m147.578\u001b[39m\nReceived:   \u001b[31m147.578\u001b[39m\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts:101:18",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts",
+                      "column": 18,
+                      "line": 101
+                    },
+                    "snippet": " \u001b[90m  99 |\u001b[39m   \u001b[36mconst\u001b[39m final \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m height()\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m   expect(midway)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 101 |\u001b[39m   expect(midway)\u001b[33m.\u001b[39mtoBeLessThan(final)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 102 |\u001b[39m   \u001b[36mawait\u001b[39m summary\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 103 |\u001b[39m   expect(\u001b[36mawait\u001b[39m details\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'open'\u001b[39m))\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m 104 |\u001b[39m   \u001b[36mawait\u001b[39m summary\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts",
+                        "column": 18,
+                        "line": 101
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m147.578\u001b[39m\nReceived:   \u001b[31m147.578\u001b[39m\n\n   99 |   const final = await height();\n  100 |   expect(midway).toBeGreaterThan(0);\n> 101 |   expect(midway).toBeLessThan(final);\n      |                  ^\n  102 |   await summary.click();\n  103 |   expect(await details.getAttribute('open')).toBeNull();\n  104 |   await summary.click();\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts:101:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:52.283Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-batch-1-Experience--4a054-for-keyboard-reduced-motion-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-batch-1-Experience--4a054-for-keyboard-reduced-motion-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-batch-1-Experience--4a054-for-keyboard-reduced-motion-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts",
+                    "column": 18,
+                    "line": 101
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-eceeaa140523fd3f4923",
+          "file": "motion-batch-1.spec.ts",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "mode changes and phone layout remove desktop depth and tilt without hiding imagery",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6516,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCSS\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-media-depth=\"inforge\"]')\nExpected: \u001b[32m\"none\"\u001b[39m\nReceived: \u001b[31m\"matrix(1.06, 0, 0, 1.06, 0, 0)\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCSS\" locator('[data-media-depth=\"inforge\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-media-depth=\"inforge\"]')\u001b[22m\n\u001b[2m    3 × locator resolved to <span class=\"media-depth\" data-media-depth=\"inforge\">…</span>\u001b[22m\n\u001b[2m      - unexpected value \"matrix(1.06, 0, 0, 1.06, 0, -9.525)\"\u001b[22m\n\u001b[2m    11 × locator resolved to <span class=\"media-depth\" data-media-depth=\"inforge\">…</span>\u001b[22m\n\u001b[2m       - unexpected value \"matrix(1.06, 0, 0, 1.06, 0, 0)\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCSS\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-media-depth=\"inforge\"]')\nExpected: \u001b[32m\"none\"\u001b[39m\nReceived: \u001b[31m\"matrix(1.06, 0, 0, 1.06, 0, 0)\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCSS\" locator('[data-media-depth=\"inforge\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-media-depth=\"inforge\"]')\u001b[22m\n\u001b[2m    3 × locator resolved to <span class=\"media-depth\" data-media-depth=\"inforge\">…</span>\u001b[22m\n\u001b[2m      - unexpected value \"matrix(1.06, 0, 0, 1.06, 0, -9.525)\"\u001b[22m\n\u001b[2m    11 × locator resolved to <span class=\"media-depth\" data-media-depth=\"inforge\">…</span>\u001b[22m\n\u001b[2m       - unexpected value \"matrix(1.06, 0, 0, 1.06, 0, 0)\"\u001b[22m\n\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts:120:25",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts",
+                      "column": 25,
+                      "line": 120
+                    },
+                    "snippet": " \u001b[90m 118 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mlet\u001b[39m index \u001b[33m=\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m index \u001b[33m<\u001b[39m \u001b[35m2\u001b[39m\u001b[33m;\u001b[39m index\u001b[33m++\u001b[39m) {\n \u001b[90m 119 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'reduce'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 120 |\u001b[39m     \u001b[36mawait\u001b[39m expect(depth)\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'transform'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'none'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 121 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-media-tilt]'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'transform'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'none'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 122 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-work-curtain]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'display'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'none'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 123 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'no-preference'\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts",
+                        "column": 25,
+                        "line": 120
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCSS\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-media-depth=\"inforge\"]')\nExpected: \u001b[32m\"none\"\u001b[39m\nReceived: \u001b[31m\"matrix(1.06, 0, 0, 1.06, 0, 0)\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCSS\" locator('[data-media-depth=\"inforge\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-media-depth=\"inforge\"]')\u001b[22m\n\u001b[2m    3 × locator resolved to <span class=\"media-depth\" data-media-depth=\"inforge\">…</span>\u001b[22m\n\u001b[2m      - unexpected value \"matrix(1.06, 0, 0, 1.06, 0, -9.525)\"\u001b[22m\n\u001b[2m    11 × locator resolved to <span class=\"media-depth\" data-media-depth=\"inforge\">…</span>\u001b[22m\n\u001b[2m       - unexpected value \"matrix(1.06, 0, 0, 1.06, 0, 0)\"\u001b[22m\n\n\n  118 |   for (let index = 0; index < 2; index++) {\n  119 |     await page.emulateMedia({ reducedMotion: 'reduce' });\n> 120 |     await expect(depth).toHaveCSS('transform', 'none');\n      |                         ^\n  121 |     await expect(page.locator('[data-media-tilt]').first()).toHaveCSS('transform', 'none');\n  122 |     await expect(page.locator('[data-work-curtain]')).toHaveCSS('display', 'none');\n  123 |     await page.emulateMedia({ reducedMotion: 'no-preference' });\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts:120:25"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:51:55.387Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-batch-1-mode-change-2b193-tilt-without-hiding-imagery-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-batch-1-mode-change-2b193-tilt-without-hiding-imagery-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-batch-1-mode-change-2b193-tilt-without-hiding-imagery-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion-batch-1.spec.ts",
+                    "column": 25,
+                    "line": 120
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f6c36ce1ef9d01ac13ad-ded4013a1797f4675e37",
+          "file": "motion-batch-1.spec.ts",
+          "line": 115,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-28T09:51:28.762Z",
+    "duration": 34472.148,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

@@ -27,15 +27,15 @@ V5/V3 card IDs retained. This register records the core implementation, not full
 | M21 | Deferred pilot; no 3D dependency/import/canvas. Requires evidence and DOM gate. |
 | M22 | Optional off, HTML/SVG example remains primary. |
 | M23 | Optional off, contact remains clear. |
-| M24 | Optional off; no new hero exit depth. |
+| M24 | Batch 1: photo-only −18px / ≤1.015 exit after original intro settles; desktop full mode, independent wrapper, static touch/reduced. Local behavior checks pass; owner comparison open. |
 | M25 | Stable control geometry, decorative inner arrow/press/fill; foreground/background switch together for contrast. |
-| M26 | Selective image masks via M10; no extra chapter curtain/overlay. |
-| M27 | Not implemented. V5 calls for measured low-distance media parallax; earlier tracking called it conditional. V5 takes precedence: unfinished work, not waived by an optional label. [Audit](remaining-motion.md). |
-| M28 | Optional tilt off. |
+| M26 | Batch 1: one finite, pointer-inert 32–64px Work seam/curtain; .8s desktop / .65s touch, skipped/settled for direct/visible/focused entry; no global overlay. Existing M10 image masks retained. |
+| M27 | Batch 1: InForge/VaultDrive/About have bounded reversible wrapper parallax, opposing VaultDrive direction, 1.06 edge overscan; fixed frames/captions; disabled on touch/reduced. [Results](batch-1/RESULTS.md). |
+| M28 | Batch 1: fine-pointer product inner tilt ≤2.5° (flagship ≤1.5°), .3s quickTo; links stationary, focus/leave/blur/scroll reset, owned mode cleanup. |
 | M29 | Evidence-deferred P5-04; no pin/spacer or artificial mobile scroll distance. |
 | M30 | Evidence-deferred until Phase 6 supplies E01–E03 qualified captures; existing authentic public poster retained. |
 | M31 | Native role sticky only on fine/hover full mode ≥900×720 when measured height fits viewport minus 96px; otherwise normal flow. |
-| M32 | Native disclosures update immediately; no expensive height tween or forced auto-close. |
+| M32 | Batch 1: native disclosure state immediate; supported browsers interpolate intrinsic height for 240ms with reversible close; instant keyboard/reduced/unsupported fallback. Final transition refresh coordinates scroll geometry. No forced auto-close. |
 | M33 | Decorative source-qualified SVG path follows explicit stage selection, .28s full/touch, immediate reduced state; buttons/text remain primary. |
 | M34 | Conditional shared-element transitions off; native routes/history. |
 | M35 | Shader experiment off. |

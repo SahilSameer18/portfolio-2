@@ -92,6 +92,7 @@ export const Hero: React.FC = () => {
             className="group relative z-1 m-0 h-[570px] w-full [align-self:start] wide:h-[680px] tablet:h-[500px] phone:order-0 phone:ml-auto phone:h-[var(--hero-photo-height)] phone:w-[84%]"
             data-motion="hero-photo"
           >
+            <div className="hero-depth" data-hero-depth>
             <Image
               src={personal.heroPhoto}
               alt={labels.photoAlt}
@@ -100,6 +101,7 @@ export const Hero: React.FC = () => {
               priority
               className="h-full w-full object-cover object-[center_38%] [transition:filter_.6s_var(--ease-expo)] group-hover:[filter:grayscale(1)]"
             />
+            </div>
             <figcaption
               className={`${meta} absolute left-[18px] top-[18px] text-white [text-shadow:0_1px_3px_rgba(0,0,0,.85),0_0_14px_rgba(0,0,0,.6)] [writing-mode:vertical-rl] phone:text-[11px]`}
               data-motion="hero-caption"

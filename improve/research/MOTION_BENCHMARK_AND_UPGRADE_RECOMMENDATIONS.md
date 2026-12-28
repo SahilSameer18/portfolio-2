@@ -1,5 +1,7 @@
 # Motion benchmark and upgrade recommendations
 
+Research baseline preserved below. Subsequent D036 implements Batch 1 M27/M24/M28/M26/M32; [results](../evidence/phase-5/batch-1/RESULTS.md). Read STATUS for current progress; this original gap analysis is not a claim those effects are still absent.
+
 Authority: owner-requested research and intent to implement every entry in the supplied effect table. V5 remains the master, V3 remains the detailed design authority, eight phases remain intact. This report supplements their execution; it does not replace the creative foundation or declare implementation complete.
 
 ## Honest assessment

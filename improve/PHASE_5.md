@@ -1,5 +1,7 @@
 # Phase 5 — Motion implementation plan
 
+**Batch 1 implementation result (D036):** M27/M24/M28/M26/M32 implemented and locally checked. [Results](evidence/phase-5/batch-1/RESULTS.md) and [desktop/phone motion review](evidence/phase-5/batch-1/review.html). Production 53 checks plus the separately run development check pass; build/lint/types pass. Owner visual/device review remains open. Batch 2 onward have not started; no package installation, pin or 3D in this delivery. Historical core/unfinished-M27 statements below are superseded for these five effects, not erased.
+
 ## Owner-requested cinematic completion queue (D035)
 
 [Researched comparison and implementation briefs](research/MOTION_BENCHMARK_AND_UPGRADE_RECOMMENDATIONS.md) supplements V5/V3. Owner requests every entry in the supplied remaining-effects table: all 12 rows / 13 IDs stay tracked for implementation, including previously conditional experiments. Current visual ambition has not been met by the core milestone. No new creative direction, master-plan replacement, application work or dependency installation occurred in this research pass.

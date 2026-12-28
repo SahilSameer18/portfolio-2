@@ -4,6 +4,7 @@ import { ProjectMedia } from './ProjectMedia';
 export function SelectedWork() {
     const [flagship, ...supporting] = portfolioData.projects;
     return <section id="work" className="signature chapter work-chapter" data-theme="dark" aria-labelledby="work-title" tabIndex={-1}>
+ <svg className="work-curtain" data-work-curtain viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H1000V64Q500 8 0 64Z" /></svg>
  <div className="chapter-heading">
     <span className="eyebrow">Selected work</span>
     <h2 id="work-title" data-motion="heading">Useful products.<br />

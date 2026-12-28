@@ -12,6 +12,7 @@
   --signature-max:1440px;
   --signature-gutter:clamp(20px,5.3vw,76px);
   --signature-space:80px;
+  --signature-disclosure-duration:240ms;
   --dock-clearance:0px;
   --dock-bg:var(--signature-paper);
   --dock-fg:var(--signature-ink);
@@ -57,6 +58,12 @@ body[data-nav-theme='dark'] { --dock-bg:var(--signature-night); --dock-fg:var(--
 .product-image-fallback { aspect-ratio:1.6; display:grid; align-content:center; gap:12px; padding:24px; border:1px solid var(--accent); }
 .flagship-gallery .product-image-fallback { width:82%; }
 .product-image-link { display:block; min-width:0; }
+.media-depth,.media-tilt { display:block; }
+.product-image-link,.portrait-depth-frame { overflow:clip; }
+.hero-depth { width:100%; height:100%; }
+.work-chapter { position:relative; }
+.work-curtain { display:none; position:absolute; inset:0 0 auto; width:100%; height:clamp(32px,5vw,64px); pointer-events:none; z-index:1; }
+.work-curtain path { fill:var(--signature-paper); stroke:var(--signature-copper); stroke-width:1; vector-effect:non-scaling-stroke; }
 .flagship-gallery { position:relative; display:grid; place-items:center; padding:72px 0 48px; background:radial-gradient(ellipse at 55% 28%,#554237 0,#302923 38%,#191a17 72%); border-bottom:1px solid #95715b; }
 .flagship-gallery .product-image-link { width:82%; border:1px solid #95715b; box-shadow:0 26px 38px #0003; z-index:1; }
 .signature .product-media figcaption { color:var(--secondary); font:400 14px/1.5 var(--signature-reading); display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; margin-top:16px; }
@@ -94,6 +101,16 @@ body[data-nav-theme='dark'] { --dock-bg:var(--signature-night); --dock-fg:var(--
 .disclosure-indicator::after { content:'+'; color:var(--accent); font-size:25px; }
 .contribution-disclosure[open] .disclosure-indicator::after { content:'−'; }
 .contribution-disclosure>div { padding-bottom:16px; }
+/* Native state changes immediately; capable browsers animate the content in both directions.
+   Older browsers keep instant native disclosures. Keyboard focus/reduced motion stay immediate. */
+@supports (interpolate-size:allow-keywords) and (transition-behavior:allow-discrete) {
+  @media(prefers-reduced-motion:no-preference) {
+    .contribution-disclosure { interpolate-size:allow-keywords; }
+    .contribution-disclosure::details-content { height:0; overflow:clip; transition:height var(--signature-disclosure-duration) var(--ease-expo),content-visibility var(--signature-disclosure-duration) allow-discrete; }
+    .contribution-disclosure[open]::details-content { height:auto; }
+    .contribution-disclosure:has(>summary:focus-visible)::details-content { transition:none; }
+  }
+}
 .file-journey { padding:32px; border:1px solid var(--separator); background-color:#20211d; background-image:linear-gradient(#34342e40 1px,transparent 1px),linear-gradient(90deg,#34342e40 1px,transparent 1px); background-size:32px 32px; }
 .file-journey h3 { font-size:clamp(28px,3vw,40px); }
 .diagram-intro { color:var(--secondary); margin-top:16px!important; }

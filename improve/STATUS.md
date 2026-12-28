@@ -1,5 +1,11 @@
 # Current portfolio handoff
 
+## Latest implementation — Motion Batch 1
+
+M27/M24/M28/M26/M32 implemented: reversible InForge/VaultDrive/About depth; hero photo exit after the protected opening; restrained product tilt with fixed links; one small decorative Work boundary curtain; native Experience disclosures with 240ms intrinsic-size transition where supported. Separate depth/tilt/reveal layers avoid transform conflicts. Pointer depth is desktop-only; phone retains a finite Work entry and existing image reveals; reduced/no-JS content remains usable. Existing hero choreography, typography, content and rounded dock preserved.
+
+Production 53 browser checks pass, with one development-only skip; that check passes separately on localhost:3000. Build, lint, types and diff check pass. Before/after clips and normal/half-speed player: [review](evidence/phase-5/batch-1/review.html); exact checks/limits: [results](evidence/phase-5/batch-1/RESULTS.md). Local technical verification is not owner visual acceptance or physical-device smoothness certification. No new dependencies or later-batch work. Next: Batch 2, M19/M34 case continuity. Full Phase 5 and the original evidence/device/release gates remain open.
+
 ## Latest research — cinematic motion gap and complete requested queue
 
 Owner requested award-level portfolio/studio/product-motion research and asked whether every supplied effect will be implemented. [Benchmark and recommendations](research/MOTION_BENCHMARK_AND_UPGRADE_RECOMMENDATIONS.md) compares the current running desktop/phone chapters with V5 and primary creator/studio sources. [Reference notes](research/award-motion-reference-notes.md) distinguish verified award records from maker descriptions and untested live performance. Current source/visual inspection supports the owner's concern: repeated short entrances, static product scenes, weak chapter continuity and missing planned depth/storytelling. This is not an independently measured percentile rating.

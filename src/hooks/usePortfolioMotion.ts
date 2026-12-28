@@ -8,6 +8,7 @@ import { initCursor } from './motion/cursor';
 import { initMagnetic } from './motion/magnetic';
 import { initIntro } from './motion/intro';
 import { createReveals } from './motion/reveals';
+import { initDepthMotion } from './motion/depth';
 import { initProgress } from './motion/progress';
 import { motion, type MotionMode } from './motion/tokens';
 
@@ -32,7 +33,7 @@ export function usePortfolioMotion() {
       const context = gsap.context(() => {
         if (mode === 'full') cleanups.push(initSmoothScroll().cleanup, initCursor(), initMagnetic());
         cleanups.push(initIntro(root, mode !== 'reduced', first), initProgress());
-        if (mode !== 'reduced') cleanups.push(createReveals(mode).disconnect);
+        if (mode !== 'reduced') cleanups.push(createReveals(mode).disconnect, initDepthMotion(mode));
       });
       first = false;
       fitRole();
@@ -55,11 +56,15 @@ export function usePortfolioMotion() {
       }, 80);
     };
     const onResource = (event: Event) => { if (event.target instanceof HTMLImageElement) refresh(); };
+    const onTransition = (event: TransitionEvent) => {
+      if (event.propertyName === 'height' && event.target instanceof Element && event.target.matches('.contribution-disclosure')) refresh();
+    };
     reduced.addEventListener('change', mount);
     desktop.addEventListener('change', mount);
     window.addEventListener('resize', refresh);
     document.addEventListener('load', onResource, true);
     document.addEventListener('toggle', refresh, true);
+    document.addEventListener('transitionend', onTransition);
     document.fonts.addEventListener('loadingdone', refresh);
     void document.fonts.ready.then(() => { if (!disposed) refresh(); });
     return () => {
@@ -70,6 +75,7 @@ export function usePortfolioMotion() {
       window.removeEventListener('resize', refresh);
       document.removeEventListener('load', onResource, true);
       document.removeEventListener('toggle', refresh, true);
+      document.removeEventListener('transitionend', onTransition);
       document.fonts.removeEventListener('loadingdone', refresh);
       cleanup();
       delete root.dataset.motionMode;

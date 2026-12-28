@@ -257,3 +257,11 @@ Record choices that affect scope, design, behavior, dependencies, content policy
 - **Reuse:** Wire actual Signature data-motion hooks, drop dead selectors, and verify residual A24/mode/lifecycle behavior rather than redo the Phase 4 active-section/anchor changes.
 - **Tests:** Explicitly defer or mark not applicable optional-only portions of T25–T30/T39–T40 while their effects are off. Retain applicable baseline, fallback, touch, hero and pacing coverage; no blanket exemption or invented pass.
 - **Verification:** Documentation/source inspection and diff check only. No application/dependency change or browser run.
+
+## D032 - Implement the authorized Phase 5 core without flagship expansion
+
+- **Status:** Owner explicitly requested core implementation under V5 and D031, preserving approved design and original hero and keeping cost low.
+- **Scope:** P5-00/01/02/03/06/07 core implemented using existing packages/hooks. No 3D, pin, screenshot fabrication, new dependency, deployment, commit or push. P5-04/05 remain deferred to Phase 6 evidence.
+- **Preservation:** Original hero component/portrait/geometry and choreography values retained. Before/after continuous recordings saved; owner visual approval still pending. Replace pre-JS hiding with bounded initialized-client staging, remove input lock and cancel pending/active work safely. Theme changes discrete and opaque for contrast; decorative fill and inner-arrow effects keep hit targets fixed.
+- **Development bug:** Owner saw no animation on localhost:3000. Reproduced StrictMode cleanup consuming offscreen reveals; fixed pending/running cleanup distinction and added a real development-server regression. Confirmed address, refreshed the tab; native screenshot unavailable, so no visual playback pass inferred.
+- **Verification:** Integrated 36 tests pass; final 10 focused hardening tests pass, with overlapping coverage. Production build/lint/types pass. Actual evidence, test failures/fixes and remaining owner/device/performance gates in [Phase 5 results](evidence/phase-5/RESULTS.md). No full Phase 5 completion or release approval claimed.

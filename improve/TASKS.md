@@ -18,7 +18,7 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
-**Phase 5 — Planning (Codex).** Owner refinements D031 recorded in [PHASE_5.md](PHASE_5.md). Core order P5-00 → 01 → 02 → 03 → 06 → 07; P5-04/05 separately evidence-gated until Phase 6 captures. Existing cursor kept/fixed; fresh Signature hooks and explicit M11/M15 details; Phase 4 navigation reused. Implementation has not started; no packages installed. First action after authorization: P5-00 recording, then P5-01 lifecycle work. Core acceptance does not close deferred flagship work.
+**Phase 5 core — Implemented, local checks passed; owner review pending (Codex).** [Results](evidence/phase-5/RESULTS.md), [M01–M35 outcomes](evidence/phase-5/motion-outcomes.md), D032. Integrated 36 checks plus final 10 targeted checks pass (overlap), with build/lint/types. Before/after hero films saved; localhost:3000 StrictMode issue reproduced/fixed and tab refreshed. P5-04/05 remain deferred to Phase 6 evidence. Next: owner visual/pacing/hero comparison review; no full Phase 5 or release closure.
 
 **Phase 4 — Verified local functional acceptance (Codex).** Focused fixes and 29 browser checks complete; build/lint/types pass after owner dependency updates and approved unused-asset removal. [Task results](PHASE_4.md) · [Evidence](evidence/phase-4/RESULTS.md). Phase 5–8 and earlier missing film/reference gates are not closed by this result.
 
@@ -35,7 +35,7 @@ D024 authorizes actual application implementation now; prior review-only/Gate B 
 | 2 | Working preparation complete; revised copy/evidence ready for review | Ready for review |
 | 3 | Visual concepts, layouts, motion storyboards | Design accepted; evidence follow-up open |
 | 4 | Stable responsive implementation | Verified local functional acceptance |
-| 5 | Protected intro, cinematic motion, bounded flagship scene | Planning; implementation not started |
+| 5 | Protected intro, cinematic motion, bounded flagship scene | Core ready for review; flagship deferred |
 | 6 | Case studies and professional proof | Not started |
 | 7 | Performance, accessibility, SEO, complete QA | Not started |
 | 8 | Reviewed preview, approved release, maintenance | Not started |
@@ -54,7 +54,7 @@ Owner for Phase 1 tasks: Codex (benchmark subtask: research agent). Owner for la
 |---|---|---|---|---|
 | P1-01 | Save our exact starting point | Current branch/SHA, installed versions, environment, routes, assets, configuration, and deployment identity or its unavailable status are recorded | Verified | [Inventory](evidence/phase-1/inventory.json); source SHA 9f3ea0e; production deployment SHA unavailable and recorded |
 | P1-02 | Open a reliable browser preview | Correct local or deployed version is identified; available capture tools and device limits are recorded | Verified | Local production browser access works; [baseline](evidence/phase-1/BASELINE.md) |
-| P1-03 | Save the opening we want to protect | Desktop and mobile-layout recordings, normal/slow review, key frames, timings, and source references exist; emulation is labeled (A04) | Blocked | [Sampled references](evidence/phase-1/hero-reference.html) exist; continuous video and complete normal/slow review still required before intro edits |
+| P1-03 | Save the opening we want to protect | Desktop and mobile-layout recordings, normal/slow review, key frames, timings, and source references exist; emulation is labeled (A04) | Ready for review | Historical sampled references retained; current approved desktop/phone continuous before/after films and speed-control player now saved in [Phase 5 evidence](evidence/phase-5/review.html). Original comparison/owner review remain open; not Phase 1 closure. |
 | P1-04 | Save the current page layouts | Every chapter and navigation state has settled screenshots at representative phone/tablet/desktop and short-height sizes; actual conditions recorded | Ready for review | 18 chapter captures at three widths, six home layouts, full scroll captures; [baseline](evidence/phase-1/BASELINE.md) |
 | P1-05 | Record code-quality checks | Actual package scripts run; lint/type/build outputs, environment, failures, and workarounds are saved (A56) | Verified | [Lint](evidence/phase-1/lint.log), [types](evidence/phase-1/type-check.log), [build](evidence/phase-1/build.log): exit 0 |
 | P1-06 | Check the main visitor actions | Anchors, Back/Forward, project/resume/contact links, copy success/failure, and current content checks have results; unrun paths are labeled (A22, A29, A66; E10-E11; T02-T07) | Ready for review | [Follow-up](evidence/phase-1/FOLLOWUP.md): denial, repeat timer, actual clipboard mismatch (inconclusive), 404 and resume/company checked; product auth remains later work |

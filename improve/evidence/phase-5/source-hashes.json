@@ -1,0 +1,14 @@
+[
+  {
+    "Path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\public\\assets\\sahil-hero.webp",
+    "Hash": "C43DF9E201A92A406E8C5AC4F978CC5FF7E3B7B8AAA3F4D772845D8E1C158B0E"
+  },
+  {
+    "Path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\src\\components\\Hero.tsx",
+    "Hash": "953D57F90D963CD00D364943AB875D4D2DB32F6467A755EEBB772C7829909439"
+  },
+  {
+    "Path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\src\\hooks\\motion\\intro.ts",
+    "Hash": "BC769684541455D2FEF10424E719869722A20D4E2EC9DB75A652BC9F3FED8139"
+  }
+]

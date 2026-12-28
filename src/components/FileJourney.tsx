@@ -10,13 +10,19 @@ const stages = [
 export function FileJourney() {
     const [selected, setSelected] = useState(0);
     const hydrated = useHydrated();
-    return <div className="file-journey">
+    return <div className="file-journey" data-selected={selected}>
     <h3>A file’s journey</h3>
     <p className="diagram-intro">A source-qualified VaultDrive lifecycle, from application checks to stored file.</p>
+    <div className="journey-diagram">
+    <svg className="journey-path" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path className="journey-path-track" d="M 0 50 H 100" vectorEffect="non-scaling-stroke" />
+      <path className="journey-path-active" d="M 0 50 H 100" pathLength="100" vectorEffect="non-scaling-stroke" />
+    </svg>
     <ol className="journey-nodes">{stages.map((stage, index) => <li key={stage.title}>
         <button type="button" disabled={!hydrated} aria-pressed={selected === index} aria-controls="journey-explanation" onClick={() => setSelected(index)}>{stage.title}<span aria-hidden="true">{selected === index ? '−' : '+'}</span>
         </button>
         </li>)}</ol>
+    </div>
     <div id="journey-explanation" className="journey-explanation" role="region" aria-label="Selected upload stage" aria-live="polite">
     <h4>{stages[selected].title}</h4>
     <p>{stages[selected].text}</p>

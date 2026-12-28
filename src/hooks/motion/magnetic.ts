@@ -1,52 +1,33 @@
 import gsap from 'gsap';
 
-const PULL = 0.12; // fraction of the pointer's offset from the element's centre
-const DEFAULT_CAP = 5; // max drift in px; data-magnetic="9" raises it for big targets
-
-/**
- * Main links drift a few pixels toward the pointer (fine pointers and full motion only; the caller gates that).
- * Elements opt in with `data-magnetic`. Uses GSAP x/y, so it composes with the CSS `scale`/`translate`
- * hover styles on the same elements.
- */
+/** Move a decorative inner arrow; keep the link's hit rectangle stationary. */
 export function initMagnetic(): () => void {
   const cleanups: Array<() => void> = [];
-
-  document.querySelectorAll<HTMLElement>('[data-magnetic]').forEach((el) => {
-    const cap = Number(el.dataset.magnetic) || DEFAULT_CAP;
-    const clamp = gsap.utils.clamp(-cap, cap);
-    const xTo = gsap.quickTo(el, 'x', { duration: 0.4, ease: 'power3.out' });
-    const yTo = gsap.quickTo(el, 'y', { duration: 0.4, ease: 'power3.out' });
-
-    const reset = () => {
-      xTo(0);
-      yTo(0);
+  document.querySelectorAll<HTMLElement>('[data-magnetic],.signature-button').forEach(target => {
+    const inner = target.querySelector<HTMLElement>('[aria-hidden="true"]');
+    if (!inner) return;
+    let bounds: DOMRect | undefined;
+    const xTo = gsap.quickTo(inner, 'x', { duration: 0.38, ease: 'power3.out' });
+    const yTo = gsap.quickTo(inner, 'y', { duration: 0.38, ease: 'power3.out' });
+    const measure = () => { bounds = target.getBoundingClientRect(); };
+    const reset = () => { bounds = undefined; xTo(0); yTo(0); };
+    const move = (event: PointerEvent) => {
+      if (event.pointerType === 'touch' || target.matches(':focus-visible')) return;
+      if (!bounds) measure();
+      xTo(gsap.utils.clamp(-5, 5, (event.clientX - bounds!.left - bounds!.width / 2) * 0.12));
+      yTo(gsap.utils.clamp(-5, 5, (event.clientY - bounds!.top - bounds!.height / 2) * 0.12));
     };
-
-    const onMove = (e: PointerEvent) => {
-      if (e.pointerType === 'touch' || el.matches(':focus-visible')) return;
-      const box = el.getBoundingClientRect();
-      // measure from the element's resting centre, not its displaced one, so the pull cannot feed back on itself
-      const cx = box.left + box.width / 2 - Number(gsap.getProperty(el, 'x'));
-      const cy = box.top + box.height / 2 - Number(gsap.getProperty(el, 'y'));
-      xTo(clamp((e.clientX - cx) * PULL));
-      yTo(clamp((e.clientY - cy) * PULL));
-    };
-
-    el.addEventListener('pointermove', onMove, { passive: true });
-    el.addEventListener('pointerleave', reset);
-    el.addEventListener('pointercancel', reset);
-    el.addEventListener('click', reset);
-    el.addEventListener('blur', reset);
-
+    target.addEventListener('pointerenter', measure);
+    target.addEventListener('pointermove', move, { passive: true });
+    const events = ['pointerleave', 'pointercancel', 'focus', 'click'] as const;
+    events.forEach(event => target.addEventListener(event, reset));
+    addEventListener('resize', reset); addEventListener('scroll', reset, { passive: true }); addEventListener('blur', reset);
     cleanups.push(() => {
-      el.removeEventListener('pointermove', onMove);
-      el.removeEventListener('pointerleave', reset);
-      el.removeEventListener('pointercancel', reset);
-      el.removeEventListener('click', reset);
-      el.removeEventListener('blur', reset);
-      gsap.set(el, { clearProps: 'x,y' });
+      target.removeEventListener('pointerenter', measure); target.removeEventListener('pointermove', move);
+      events.forEach(event => target.removeEventListener(event, reset));
+      removeEventListener('resize', reset); removeEventListener('scroll', reset); removeEventListener('blur', reset);
+      xTo.tween.kill(); yTo.tween.kill();
     });
   });
-
-  return () => cleanups.forEach((fn) => fn());
+  return () => cleanups.forEach(stop => stop());
 }

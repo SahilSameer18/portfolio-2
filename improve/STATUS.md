@@ -1,10 +1,10 @@
 # Current portfolio handoff
 
-## Current action — Phase 5 planned, implementation not started
+## Current result — Phase 5 core implemented; ready for owner review
 
-Owner refined the [Phase 5 plan](PHASE_5.md) under D031: first P5-00 → 01 → 02 → 03 → 06 → 07; separately gate P5-04/05 until Phase 6 provides genuine workflow captures. Keep/fix the existing desktop cursor, wire Signature hooks, preserve Phase 4 navigation fixes, and apply explicit M11/M15 typography/timing. Core delivery is not full Phase 5 completion or public deployment. Optional-only test portions get explicit deferred/not-applicable outcomes; baseline tests still apply. Render troubleshooting stays set aside.
+Core implementation completed under D031/D032; [results, evidence and limits](evidence/phase-5/RESULTS.md). The [Phase 5 plan](PHASE_5.md) retains the split: first P5-00 → 01 → 02 → 03 → 06 → 07; separately gate P5-04/05 until Phase 6 provides genuine workflow captures. Keep/fix the existing desktop cursor, wire Signature hooks, preserve Phase 4 navigation fixes, and apply explicit M11/M15 typography/timing. Core delivery is not full Phase 5 completion or public deployment. Optional-only test portions get explicit deferred/not-applicable outcomes; baseline tests still apply. Render troubleshooting stays set aside.
 
-Planning only: no application changes, downloads/installations or runtime tests. Existing Phase 4 results remain unchanged. Next: obtain implementation authorization, then record hero before intro work.
+Desktop/phone hero films saved; geometry/choreography retained with safer initialization/input. Signature reveals, cursor, fixed-target feedback, native progress, Experience and file-stage effects connected. Development StrictMode bug reproduced/fixed, and localhost:3000 refreshed. Integrated 36 checks and final 10 targeted checks pass (overlapping coverage); build/lint/types pass. No package installs. Next: owner visual/pacing and hero comparison review. P5-04/05 remain deferred; full Phase 5/device/performance/release gates are not closed.
 
 ## Current result — Phase 4 local functional acceptance verified
 
@@ -56,11 +56,12 @@ Downloaded and connected licensed Bodoni Moda, Newsreader and Courier Prime usin
 
 | Phase | State |
 |---|---|
-| 1 | Open: continuous hero film and remaining baseline/accessibility checks |
+| 1 | Open: hero reference review and remaining baseline/accessibility checks |
 | 2 | Working content/evidence preparation retained; publication and project proof limits remain |
 | 3 | Current design accepted by owner (D029); missing archival/reference/runtime evidence remains open |
 | 4 | Local functional acceptance verified; 29 browser checks, build/lint/types pass; later release gates remain open |
-| 5–8 | Not started; no optional renderer/advanced scene or release work |
+| 5 | Core implemented, local checks passed; owner review and evidence-gated flagship remain |
+| 6–8 | Not started; no optional renderer or release work |
 
 Current next action is recorded at the top; this section retains earlier verification history. Employer remains D022-confirmed Wazirz SM Pvt. Ltd., Full Stack Intern, October 2026–Present; refresh before publication. Product-working assumption is design-only, not a new runtime pass; Render checks remain set aside.
 

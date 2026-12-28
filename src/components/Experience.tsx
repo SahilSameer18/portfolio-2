@@ -7,12 +7,12 @@ export function Experience() {
     return <section id="experience" className="signature chapter experience-chapter" data-theme="light" aria-labelledby="experience-title" tabIndex={-1}>
     <div className="chapter-heading">
     <span className="eyebrow">Professional experience</span>
-    <h2 id="experience-title">The rules behind<br />
+    <h2 id="experience-title" data-motion="heading">The rules behind<br />
     <em>everyday work.</em>
     </h2>
     </div>
     <div className="experience-spread">
-    <div className="role-dossier">
+    <div className="role-dossier" data-motion="role">
     <p className="eyebrow">October 2026–Present</p>
     <h3>Full Stack Intern</h3>
     <p className="employer">Wazirz SM Pvt. Ltd.</p>
@@ -20,7 +20,7 @@ export function Experience() {
     <a className="editorial-link" href={portfolioData.personal.resumePdf} target="_blank" rel="noopener noreferrer">Read my résumé ↗<span className="sr-only"> (opens in new tab)</span>
     </a>
     </div>
-    <div className="contribution-list">{contributions.map(item => <article key={item.title}>
+    <div className="contribution-list" data-motion="timeline">{contributions.map(item => <article key={item.title}>
         <h3>{item.title}</h3>
         <p>{item.description}</p>
         <ol className="workflow-strip" aria-label={`${item.title}, conceptual workflow`}>{item.steps.map(step => <li key={step}>{step}</li>)}</ol>

@@ -53,3 +53,7 @@ Owner accepted the current design at commit 8b7814d after the manual checklist a
 ## Expertise update (D028)
 
 Current Skills.tsx renders all eight categories directly from the unchanged portfolio data. The native collapsed FileJourney follows, with its existing interactive nodes and static text equivalent. Two-column desktop / one-column phone skills; no repeated capability paragraphs. Lint/build and generated SSR category/order/default-state checks pass. No new dependency or claim; browser checks not rerun.
+
+## Phase 5 core follow-through
+
+[Core implementation/results](../evidence/phase-5/RESULTS.md) and [motion outcomes](../evidence/phase-5/motion-outcomes.md) now record connected Signature hooks, safe lifecycle and before/after hero films. Local checks pass; owner visual/pacing approval and later device/performance gates stay open. P5-04/05 remain separately evidence-deferred under D031; this does not replace design history or grant publication approval.

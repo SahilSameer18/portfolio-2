@@ -137,6 +137,7 @@ test('native disclosures and keyboard-operable file example', async ({ page }) =
   await page.keyboard.press('Enter');
   await expect(confirm).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#journey-explanation h4')).toHaveText('Confirm upload');
+  await expect(page.locator('.journey-path-active')).toHaveCSS('stroke-dashoffset', '0px');
   await page.locator('.diagram-text > summary').click();
   await expect(page.locator('.diagram-text li')).toHaveCount(3);
   const disclosure = page.locator('.contribution-disclosure').first();
@@ -240,6 +241,7 @@ test('no JavaScript: native navigation, complete text and contact remain usable'
 test('normal motion settles into the approved readable hero', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await ready(page);
+  await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');
   await expect(page.locator('html')).not.toHaveClass(/intro/, { timeout: 6000 });
   await expect(page.locator('[data-motion="hero-title"]')).toHaveCSS('opacity', '1');
   await expect(page.locator('[data-motion="hero-photo"]')).toHaveCSS('opacity', '1');

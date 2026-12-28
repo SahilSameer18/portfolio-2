@@ -5,7 +5,7 @@ export function Contact() {
     const { personal } = portfolioData;
     return <section id="contact" className="signature chapter contact-chapter" data-theme="dark" aria-labelledby="contact-title" tabIndex={-1}>
     <span className="eyebrow">Contact</span>
-    <h2 id="contact-title">Let’s build<br />
+    <h2 id="contact-title" data-motion="closing">Let’s build<br />
     <em>something useful.</em>
     </h2>
     <p>Open to backend and full-stack opportunities.</p>

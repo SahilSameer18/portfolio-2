@@ -6,10 +6,10 @@ export function About() {
     return <section id="about" className="signature chapter about-chapter" data-theme="light" aria-labelledby="about-title" tabIndex={-1}>
     <span className="eyebrow">About</span>
     <div className="about-spread">
-    <h2 id="about-title">Thoughtful systems.<br />
+    <h2 id="about-title" data-motion="heading">Thoughtful systems.<br />
     <em>Human purpose.</em>
     </h2>
-    <figure>
+    <figure data-motion="media">
     <Image src={personal.aboutPhoto} alt="Sahil Sameer, outdoors" sizes="(max-width: 899px) 100vw, 48vw" placeholder="blur"/>
     <figcaption>Sahil Sameer · Software engineer</figcaption>
     </figure>

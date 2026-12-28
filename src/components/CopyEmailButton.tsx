@@ -28,7 +28,7 @@ export function CopyEmailButton({ email }: {
         finally {
             pending.current = false;
             if (mounted.current)
-                timer.current = setTimeout(() => setStatus('idle'), 5000);
+                timer.current = setTimeout(() => setStatus('idle'), 2000);
         }
     };
     return <div className="copy-email-control">

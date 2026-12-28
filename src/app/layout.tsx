@@ -105,21 +105,6 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${heroName.variable} ${bodoniModa.variable} ${newsreader.variable} ${courierPrime.variable}`}
     >
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              try {
-                var h = document.documentElement;
-                if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches && (window.scrollY || 0) === 0) {
-                  h.classList.add("intro");
-                  setTimeout(function() { h.classList.remove("intro"); }, 3500);
-                }
-              } catch (e) {}
-            `,
-          }}
-        />
-      </head>
       <body>
         <JsonLd />
         {children}

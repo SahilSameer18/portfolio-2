@@ -8,7 +8,7 @@ export function ProjectMedia({ project, stage = false }: {
     stage?: boolean;
 }) {
     const [failed, setFailed] = useState(false);
-    return <figure className={stage ? 'product-media flagship-gallery' : 'product-media'}>
+    return <figure data-motion="media" className={stage ? 'product-media flagship-gallery' : 'product-media'}>
     {failed ? <div className="product-image-fallback" role="img" aria-label={`${project.title} preview unavailable`}>
       <p>Product image unavailable.</p>
       <p>Read the case study or open the public demo using the links above.</p>

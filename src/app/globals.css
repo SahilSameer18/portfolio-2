@@ -80,11 +80,6 @@
     transition: color .2s, transform .15s var(--ease-expo);
   }
 
-  a:active,
-  button:active {
-    transform: scale(0.975);
-  }
-
   a:focus-visible,
   button:focus-visible {
     outline: 2px solid var(--color-accent);
@@ -166,7 +161,7 @@
 
 /* --- Intro sequence (state classes are toggled on <html> by hooks/motion/intro.ts) --- */
 .intro [data-motion="hero-photo"] { will-change: clip-path; }
-.intro-lift [data-motion="hero-photo"] { z-index: 60; }
+.intro-lift [data-motion="hero-photo"] { z-index: 60; pointer-events:none; }
 .intro [data-motion="hero-photo"] img { will-change: transform; }
 .intro:not(.intro-go) [data-motion="hero-photo"] { opacity: 0; }
 .intro [data-motion="dock"],

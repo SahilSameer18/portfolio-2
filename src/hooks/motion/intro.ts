@@ -1,6 +1,5 @@
 import gsap from 'gsap';
 import { SplitText } from 'gsap/SplitText';
-import type Lenis from 'lenis';
 import { m } from './selector';
 
 const HOLD = 0.2;
@@ -8,24 +7,25 @@ const DUR = 0.95;
 
 /**
  * Hero opening sequence (photo reveal, then staged fade-ins). Skippable by any input.
- * Returns a cleanup that cancels this run (the intro state is left for a re-run to pick up).
+ * Returns a cleanup that settles and cancels only this run.
  */
-export function initIntro(root: HTMLElement, lenis: Lenis, isMotionOk: boolean): () => void {
+export function initIntro(root: HTMLElement, isMotionOk: boolean, allowIntro = true): () => void {
   gsap.registerPlugin(SplitText);
   const fig =document.querySelector('[data-motion="hero-photo"]') as HTMLElement | null;
   const heroImg = fig?.querySelector('img') as HTMLImageElement | null;
-  const runIntro = isMotionOk && root.classList.contains('intro') && fig && heroImg && window.scrollY === 0;
+  const runIntro = isMotionOk && allowIntro && !location.hash && fig && heroImg && window.scrollY === 0;
 
   const introDone = () => {
     root.classList.remove('intro', 'intro-go', 'intro-lift');
-    lenis.start();
   };
 
   if (!runIntro) {
-    if (root.classList.contains('intro')) introDone();
-    else lenis.start();
+    introDone();
     return () => {};
   }
+
+  // Only initialized client code may stage the opening; no pre-JS hidden SSR state.
+  root.classList.add('intro');
 
   let over = false;
   let tl: gsap.core.Timeline | null = null;
@@ -37,12 +37,16 @@ export function initIntro(root: HTMLElement, lenis: Lenis, isMotionOk: boolean):
   };
   let skipBtn: HTMLButtonElement | null = null;
   let fallback: ReturnType<typeof setTimeout> | undefined;
-  const skipEvents = ['wheel', 'touchmove', 'keydown', 'pointerdown'];
+  let readyTimeout: ReturnType<typeof setTimeout> | undefined;
+  let frame: number | undefined;
+  const skipEvents = ['wheel', 'touchmove', 'keydown', 'pointerdown', 'focusin'];
 
   const finishIntro = () => {
     if (over) return;
     over = true;
     clearTimeout(fallback);
+    clearTimeout(readyTimeout);
+    if (frame !== undefined) cancelAnimationFrame(frame);
     skipEvents.forEach((t) => window.removeEventListener(t, finishIntro));
     if (tl) {
       tl.progress(1);
@@ -59,7 +63,8 @@ export function initIntro(root: HTMLElement, lenis: Lenis, isMotionOk: boolean):
 
   const startIntro = () => {
     if (over || window.scrollY > 0) return finishIntro();
-    lenis.stop();
+    if (!heroImg.naturalWidth) return finishIntro();
+    root.classList.add('intro');
 
     const r = fig.getBoundingClientRect();
     const vw = window.innerWidth;
@@ -132,7 +137,6 @@ export function initIntro(root: HTMLElement, lenis: Lenis, isMotionOk: boolean):
     skipBtn.addEventListener('click', finishIntro);
     document.body.appendChild(skipBtn);
 
-    skipEvents.forEach((t) => window.addEventListener(t, finishIntro, { once: true, passive: true }));
     fallback = setTimeout(finishIntro, (HOLD + DUR) * 1000 + 1500);
   };
 
@@ -140,18 +144,26 @@ export function initIntro(root: HTMLElement, lenis: Lenis, isMotionOk: boolean):
     heroImg.decode ? heroImg.decode().catch(() => {}) : Promise.resolve(),
     document.fonts ? document.fonts.ready : Promise.resolve(),
   ]);
-  Promise.race([ready, new Promise((r) => setTimeout(r, 350))]).then(() => requestAnimationFrame(startIntro));
+  // Input also interrupts while resources are pending. SSR remains visible until ready.
+  skipEvents.forEach((t) => window.addEventListener(t, finishIntro, { once: true, passive: true }));
+  Promise.race([ready, new Promise((resolve) => { readyTimeout = setTimeout(resolve, 350); })]).then(() => {
+    clearTimeout(readyTimeout);
+    if (!over) frame = requestAnimationFrame(startIntro);
+  });
 
-  // Cleanup only cancels this run. It must not end the intro: React StrictMode (dev) runs the
-  // effect twice, and the second run needs the "intro" state still in place to replay it.
+  // StrictMode may mount again; each run has its own cancellation and settled cleanup.
   return () => {
     over = true;
     clearTimeout(fallback);
+    clearTimeout(readyTimeout);
+    if (frame !== undefined) cancelAnimationFrame(frame);
     skipEvents.forEach((t) => window.removeEventListener(t, finishIntro));
-    tl?.kill();
+    tl?.progress(1).kill();
     tl = null;
     revertSplits();
     skipBtn?.remove();
     skipBtn = null;
+    gsap.set([fig, heroImg], { clearProps: 'transform,clipPath' });
+    introDone();
   };
 }

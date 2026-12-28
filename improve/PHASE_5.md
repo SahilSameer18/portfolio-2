@@ -1,16 +1,16 @@
 # Phase 5 — Motion implementation plan
 
-Status: **Planning; implementation not started**. Owner: Codex. Checkpoint: `4958179`, clean `redesign` branch. Authority: [V5 Phase 5 / §7](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#phase-5--cinematic-motion-scroll-storytelling-and-interactive-experience-system), V3 detailed specification, [existing M01–M35 cards](design/motion-storyboard.md), owner refinements D028–D030.
+Status: **Core implemented; local checks passed; owner review pending**. Owner: Codex. Checkpoint: `4958179`, clean `redesign` branch. Authority: [V5 Phase 5 / §7](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#phase-5--cinematic-motion-scroll-storytelling-and-interactive-experience-system), V3 detailed specification, [existing M01–M35 cards](design/motion-storyboard.md), owner refinements D028–D032.
 
 ## Goal
 
 Add smooth, purposeful movement to the approved design. Preserve original portrait/name choreography, Barlow hero, reduced type/spacing, SS laptop dock, six alternating chapters, eight visible skill categories and compact collapsed file example. Reuse existing hooks/controller, cards and packages; no new creative direction or storyboard regeneration.
 
-This plan does not authorize implementation. No application changes, downloads, package installation or browser tests in this session. [Phase 4's 29 passing checks](evidence/phase-4/RESULTS.md) are the baseline, not Phase 5 results.
+The owner subsequently authorized core implementation under D032. No dependency installation, deployment or deferred flagship work is included. [Phase 4's 29 passing checks](evidence/phase-4/RESULTS.md) are the baseline, not Phase 5 results.
 
 ## Execution order
 
-All implementation tasks below are **Not started**. Mark In progress when authorized and started; attach actual evidence before Verified.
+Core tasks P5-01/02/03/06 are implemented with local checks passed. P5-00 recordings/comparison and P5-07 technical verification are prepared for owner review; visual/pacing/performance limits remain explicit. P5-04/05 remain evidence-deferred. Mark In progress when authorized and started; attach actual evidence before Verified.
 
 **Owner-approved sequencing refinement (D031):** deliver the core cinematic pass first: **P5-00 → P5-01 → P5-02 → P5-03 → P5-06 → P5-07**. This milestone needs no new product assets or packages; the original hero recording remains its own prerequisite. “Deliver” means branch implementation/review, not public deployment. Separately gate **P5-04 → P5-05** until Phase 6 evidence collection supplies E01–E03-qualified workflow captures. This explicitly changes V5's execution order for the evidence-dependent flagship work, not the eight-phase roadmap or its requirements. Core motion can be accepted independently; do not claim all Phase 5 mandatory work complete while P5-04 remains deferred. P5-07 runs again for the affected flagship scope when it resumes.
 
@@ -48,4 +48,6 @@ Core milestone: unchanged recognizable hero comparison; no input lock/permanent 
 
 Extend existing tests for relevant T01–T15, T21–T22 and T25–T40, including normal/reduced/touch, fast/reverse scroll, keyboard/hash/history, resource failures and lifecycle. Record actual hardware/modes; emulation is not physical-device proof. Review all M01–M35 outcomes and update existing motion records with recordings/results. Conditional effects can remain disabled with reasons; mandatory hero/feature evidence cannot be silently waived. Full Phase 7/device/performance QA, missing reference comparisons, project proof and release approval stay separate.
 
-First action when implementation is authorized: P5-00 recording, then P5-01 lifecycle work. No further planning loop needed.
+Current handoff: review the running core on localhost:3000 and the before/after hero player. [Implementation, test results and limits](evidence/phase-5/RESULTS.md) · [M01–M35 outcomes](evidence/phase-5/motion-outcomes.md). Core review is not complete Phase 5 closure; deferred flagship acceptance remains open.
+
+Session result: core implemented and technically checked, ready for owner review. The actual localhost:3000 development issue was reproduced/fixed. No new dependencies; 3104 test server stopped, 3000 user preview retained. P5-04/05 and visual/device/performance gates remain open; see the linked results for exact verification scope.

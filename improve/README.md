@@ -45,3 +45,5 @@ Create `improve/evidence/phase-1/` when baseline checks begin. Store useful logs
 Historical results from chat are context, not saved baseline evidence. Mark unavailable tests honestly. A browser screenshot does not prove physical-device behavior, and source inspection does not prove a runtime failure.
 
 Future phases can get separate task files when their details are ready. Link them from TASKS rather than creating empty documents now.
+
+Current runtime milestone: [Phase 5 core results](evidence/phase-5/RESULTS.md), [M01–M35 outcomes](evidence/phase-5/motion-outcomes.md), [hero comparison player](evidence/phase-5/review.html). Core owner review pending; pin/3D evidence-deferred.

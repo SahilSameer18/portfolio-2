@@ -1,5 +1,7 @@
 # Signature Edition motion storyboards
 
+Current implementation: [Phase 5 core outcomes](../evidence/phase-5/motion-outcomes.md) and [before/after hero player](../evidence/phase-5/review.html). The design cards below are preserved history/specification, not a live completion tracker. Core local checks pass; owner motion review, historical reference comparisons, deferred flagship and later device/performance gates remain open.
+
 Design source: Signature V3 §5–6 and V5 §7; these are design proposals, not measured animation passes. Original hero is unchanged. Actual implementation and owner sign-off remain separate.
 
 [Rendered three-frame cards](layouts/storyboards.html) · [Machine-readable cards](motion-cards.json) · [Five-shot exhibit](layouts/flagship.html)

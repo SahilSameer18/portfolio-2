@@ -12,30 +12,30 @@ Historical corrective review at `22b42d8`: no application defect was marked reso
 
 | ID | Priority | Primary phase | Implementation state | Current evidence classification and result | Reference |
 |---|---|---|---|---|---|
-| A01 | P0 | 5 | Not started | Observed failure: Blank first desktop opening sample; later samples show finished composition. | [Evidence](evidence/phase-1/hero-desktop/frame-000.jpg) |
-| A02 | P0 | 5 | Not started | Source risk plus partial runtime: Wheel/Work ended opening; immediate Escape left intro active at observation. | [Evidence](evidence/phase-1/intro-interruption.json) |
+| A01 | P0 | 5 | Implemented; local scope checked | Pre-JS hiding removed; initialized-client staging only, SSR/no-JS/resource-failure checks pass. Owner opening review remains. | [Core results](evidence/phase-5/RESULTS.md) |
+| A02 | P0 | 5 | Implemented; local scope checked | Lenis no longer stops for intro; pending/active input settles opening. Keyboard/click checks pass; real trackpad/touch review remains. | [Core results](evidence/phase-5/RESULTS.md) |
 | A03 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A04 | P0 | 1 | Not started | Reference captured; review pending: Timestamped desktop/phone-sized JPEG sequences exist. Sampled captures are not continuous video. | [Evidence](evidence/phase-1/hero-desktop/frames.json) |
-| A05 | P0 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A06 | P0 | 5 | Not started | Observed failure: Full forward Tab cycle reached three links with zero-opacity ancestors. | [Evidence](evidence/phase-1/keyboard-traversal.json) |
-| A07 | P1 | 5 | Not started | Source risk: About parent and heading both animate. | [Evidence](../src/hooks/motion/reveals.ts) |
-| A08 | P1 | 5 | Not started | Source risk: Rise delays use global index times .09 by default. | [Evidence](../src/hooks/motion/reveals.ts) |
-| A09 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A10 | P0 | 5 | Not started | Source risk: Scoped contexts are absent around observer-created tweens. | [Evidence](../src/hooks/usePortfolioMotion.ts) |
-| A11 | P0 | 5 | Not started | Source risk: Background-only interpolation; foreground is fixed light text. Runtime contrast sampling pending. | [Evidence](../src/hooks/motion/darkMorph.ts) |
-| A12 | P1 | 5 | Not started | Source risk: Cursor creates gsap.to on each pointer move. | [Evidence](../src/hooks/motion/cursor.ts) |
-| A13 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A14 | P1 | 5 | Not started | Source risk: Magnetic handler measures geometry on each move. | [Evidence](../src/hooks/motion/magnetic.ts) |
-| A15 | P0 | 5 | Not started | Source risk: GSAP x/y applies to the actual anchor. | [Evidence](../src/hooks/motion/magnetic.ts) |
-| A16 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A17 | P0 | 5 | Not started | Source risk: Pointer/initial motion flags captured once; only section matchMedia reverts dynamically. | [Evidence](../src/hooks/usePortfolioMotion.ts) |
-| A18 | P0 | 5 | Not started | Source risk: Cleanup kills every ScrollTrigger globally. | [Evidence](../src/hooks/usePortfolioMotion.ts) |
-| A19 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A20 | P0 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A21 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A22 | P0 | 5 | Not started | Observed working, partial: 18 section navigations at three widths and Back/Forward passed; planned Experience anchor absent. | [Evidence](evidence/phase-1/section-navigation.json) |
-| A23 | P1 | 5 | Not started | Source reviewed: Progress uses Lenis; resize/end runtime checks pending. | [Evidence](../src/hooks/motion/progress.ts) |
-| A24 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
+| A04 | P0 | 1 | Reference review open | Current approved desktop/phone continuous before/after films saved; historical reference and owner normal/slow review remain open. | [Core results](evidence/phase-5/RESULTS.md) |
+| A05 | P0 | 5 | Implemented; local scope checked | Pending resource race, timeout/rAF and timeline cleanup are owned; failed-resource and StrictMode checks pass. | [Core results](evidence/phase-5/RESULTS.md) |
+| A06 | P0 | 5 | Implemented; local scope checked | Chapter body/actions stay visible; focus/anchor settles visual masks. Keyboard checks pass; manual screen-reader review remains. | [Core results](evidence/phase-5/RESULTS.md) |
+| A07 | P1 | 5 | Implemented; local scope checked | Explicit Signature registry replaces legacy nested parent/heading reveals; grouped targets distinct. | [Core results](evidence/phase-5/RESULTS.md) |
+| A08 | P1 | 5 | Implemented; local scope checked | Groups use bounded .06 stagger / .18 total spread rather than global index delay. | [Core results](evidence/phase-5/RESULTS.md) |
+| A09 | P1 | 5 | Implemented; local scope checked | Blanket blur removed; masked heading lines .65s with descender padding and split reversion. | [Core results](evidence/phase-5/RESULTS.md) |
+| A10 | P0 | 5 | Implemented; local scope checked | Owned contexts/observer/async cleanup implemented; StrictMode pending-reveal bug reproduced and fixed; deeper leak profiling remains. | [Core results](evidence/phase-5/RESULTS.md) |
+| A11 | P0 | 5 | Implemented; local scope checked | Background-only morph removed; discrete opaque chapter/dock palettes and sampled button contrast. Full release color review remains. | [Core results](evidence/phase-5/RESULTS.md) |
+| A12 | P1 | 5 | Implemented; local scope checked | Cursor quickTo tweens reused, killed on cleanup; live preference tests pass. | [Core results](evidence/phase-5/RESULTS.md) |
+| A13 | P1 | 5 | Implemented; local scope checked | relatedTarget/closest delegation preserves nested interactive hover state; targeted test passes. | [Core results](evidence/phase-5/RESULTS.md) |
+| A14 | P1 | 5 | Implemented; local scope checked | Magnet bounds cached on entry and invalidated for scroll/resize; trace-level profiling remains. | [Core results](evidence/phase-5/RESULTS.md) |
+| A15 | P0 | 5 | Implemented; local scope checked | Only decorative inner arrows move; outer link bounds tested stable and global press scaling removed. | [Core results](evidence/phase-5/RESULTS.md) |
+| A16 | P1 | 5 | Implemented; local scope checked | Lenis only in eligible full desktop; touch/reduced native without instance. Physical input tuning remains. | [Core results](evidence/phase-5/RESULTS.md) |
+| A17 | P0 | 5 | Implemented; local scope checked | Live reduced/pointer/viewport mode listeners implemented; repeated preference and resize tests pass. | [Core results](evidence/phase-5/RESULTS.md) |
+| A18 | P0 | 5 | Implemented; local scope checked | Global trigger killing removed; owned context/timer/tween/observer disposal. Route re-entry checked. | [Core results](evidence/phase-5/RESULTS.md) |
+| A19 | P1 | 5 | Implemented; local scope checked | Global a/button press scaling removed; inner-arrow-only feedback preserves actual hit regions. | [Core results](evidence/phase-5/RESULTS.md) |
+| A20 | P0 | 5 | Implemented; local scope checked | Shared JS mode policy and reduced CSS settle/remove effects; live reduced cleanup passes. | [Core results](evidence/phase-5/RESULTS.md) |
+| A21 | P1 | 5 | Implemented; local scope checked | Existing native hover/focus retained; related control contrast hardened; targeted tests pass. | [Core results](evidence/phase-5/RESULTS.md) |
+| A22 | P0 | 5 | Implemented; local scope checked | Native history/anchors retained; Phase 4 regressions pass with new motion. | [Core results](evidence/phase-5/RESULTS.md) |
+| A23 | P1 | 5 | Implemented; local scope checked | Native geometry/resize progress independent of Lenis; actual bottom and route checks pass. | [Core results](evidence/phase-5/RESULTS.md) |
+| A24 | P1 | 5 | Implemented; local scope checked | Phase 4 activeSection retained; one layout refresh coordinator added. Seven-section scans remain; profile before any further optimization. | [Core results](evidence/phase-5/RESULTS.md) |
 | A25 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A26 | P0 | 4 | Tested locally | Non-overlapping 899/900 boundaries; width and dock samples pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A27 | P0 | 4 | Tested locally | Fluid phone portrait height; approved 390 geometry preserved, 320 bounds pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
@@ -66,7 +66,7 @@ Historical corrective review at `22b42d8`: no application defect was marked reso
 | A52 | P1 | 3 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A53 | P1 | 4 | Verified | Existing focused SelectedWork/ProjectMedia reused; exhaustive typed project/case IDs; type/build pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A54 | P1 | 4 | Implemented | Navigation labels centralized; shared site year replaces fixed hero year and footer duplication; visual tokens retained. | [Current evidence](evidence/phase-4/RESULTS.md) |
-| A55 | P0 | 4 | Tested locally | Mocked exact clipboard success, denial, repeated reset and live feedback pass. Native mailto preserved. | [Current evidence](evidence/phase-4/RESULTS.md) |
+| A55 | P0 | 4 | Implemented; local scope checked | Existing truth/cleanup retained; 2s feedback timeout. Repeat/reset, denial and native mailto tests pass. | [Core results](evidence/phase-5/RESULTS.md) |
 | A56 | P0 | 7 | Verified | Verified local baseline: Lint, TypeScript and production build exited 0; CI is separate. | [Evidence](evidence/phase-1/build.log) |
 | A57 | P0 | 7 | Phase 4 coverage added | Committed Playwright/axe fixtures; 29 local checks pass. Later motion/cross-browser suite remains open. | [Current evidence](evidence/phase-4/RESULTS.md) |
 | A58 | P0 | 7 | Partial local verification | No axe violations in tagged scans; keyboard traversal passes. Manual screen reader/physical devices remain. | [Current evidence](evidence/phase-4/RESULTS.md) |
@@ -79,14 +79,14 @@ Historical corrective review at `22b42d8`: no application defect was marked reso
 | A65 | P1 | 7 | Not started | Headers recorded: Response headers saved; absence is not an exploit finding. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A66 | P0 | 1 | Not started | Partially tested: HTTP results and native anchors tested; project auth workflows not tested. | [Evidence](evidence/phase-1/endpoint-results.json) |
 | A67 | P0 | 4 | Tested locally; release scope open | No-JS text/native links/disclosures and blocked media/font fallbacks pass. Forced error-boundary retry/offline remain untested. | [Current evidence](evidence/phase-4/RESULTS.md) |
-| A68 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
-| A69 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
+| A68 | P1 | 5 | Implemented; local scope checked | Signature chapter/control/file-stage motion implemented; owner pacing and full performance review remain. | [Core results](evidence/phase-5/RESULTS.md) |
+| A69 | P1 | 5 | Implemented; local scope checked | Closing line mask and subtle 1.015→1 frame implemented; contact immediately usable; owner visual review remains. | [Core results](evidence/phase-5/RESULTS.md) |
 | A70 | P0 | 2 | Not started | Resume scope retained: No private employer records/source/screens accessed; working public-safe content authorized; no private employer access. | [Evidence](content/copy.md) |
 | A71 | P1 | 7 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A72 | P1 | 1 | Not started | Partially complete: Existing redesign branch verified; preview protection/rollback remain later release work. | [Evidence](evidence/phase-1/inventory.json) |
 | A73 | P2 | 8 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
 | A74 | P0 | 4 | Tested locally | More menu Escape, selection, outside pointer, focus return, skip link and dock focus clearance pass. | [Current evidence](evidence/phase-4/RESULTS.md) |
-| A75 | P1 | 5 | Not started | Carried forward; unverified: Recheck original finding before implementation. | [Evidence](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#11-traceable-audit-to-fix-register) |
+| A75 | P1 | 5 | Implemented; local scope checked | Full/touch/reduced/live-change modes checked locally; physical devices and complete motion matrix remain open. | [Core results](evidence/phase-5/RESULTS.md) |
 | A76 | P1 | 6 | Not started | Claim ledger prepared: Sources, review dates, limits and next checks recorded; full verification/maintenance remains. | [Evidence](content/evidence.md) |
 
 ## New implementation tasks, separate from original audit findings

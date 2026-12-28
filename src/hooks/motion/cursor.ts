@@ -1,59 +1,39 @@
 import gsap from 'gsap';
 
-/** Trailing ring that follows the pointer with event delegation (fine pointers only). */
+/** Decorative ring; native pointer, focus and selection remain intact. */
 export function initCursor(): () => void {
   const ring = document.createElement('div');
   ring.className = 'cursor-ring cursor-hidden';
   ring.setAttribute('aria-hidden', 'true');
   document.body.appendChild(ring);
-
-  let isFirstMove = true;
-
-  const onMove = (e: PointerEvent) => {
-    if (isFirstMove) {
-      ring.classList.remove('cursor-hidden');
-      gsap.set(ring, { x: e.clientX, y: e.clientY });
-      isFirstMove = false;
-      return;
-    }
-    gsap.to(ring, {
-      x: e.clientX,
-      y: e.clientY,
-      duration: 0.18,
-      ease: 'power3.out',
-      overwrite: 'auto',
-    });
+  const xTo = gsap.quickTo(ring, 'x', { duration: 0.18, ease: 'power3.out' });
+  const yTo = gsap.quickTo(ring, 'y', { duration: 0.18, ease: 'power3.out' });
+  const interactive = (target: EventTarget | null) => target instanceof Element ? target.closest('a,button,summary,[data-interactive]') : null;
+  let first = true;
+  const hide = () => { ring.classList.add('cursor-hidden'); ring.classList.remove('cursor-hover'); first = true; };
+  const onMove = (event: PointerEvent) => {
+    if (event.pointerType === 'touch' || (event.target instanceof Element && event.target.closest('input,textarea,[contenteditable="true"]')) || String(getSelection())) return hide();
+    ring.classList.remove('cursor-hidden');
+    if (first) { gsap.set(ring, { x: event.clientX, y: event.clientY }); first = false; }
+    else { xTo(event.clientX); yTo(event.clientY); }
   };
-
-  const onPointerOver = (e: PointerEvent) => {
-    const target = e.target as HTMLElement | null;
-    if (target?.closest('a, button, [role="button"], input, textarea, summary, [data-interactive]')) {
-      ring.classList.add('cursor-hover');
-    }
+  const onOver = (event: PointerEvent) => {
+    if (interactive(event.target) !== interactive(event.relatedTarget)) ring.classList.toggle('cursor-hover', !!interactive(event.target));
   };
-
-  const onPointerOut = (e: PointerEvent) => {
-    const target = e.target as HTMLElement | null;
-    if (target?.closest('a, button, [role="button"], input, textarea, summary, [data-interactive]')) {
-      ring.classList.remove('cursor-hover');
-    }
+  const onOut = (event: PointerEvent) => {
+    if (interactive(event.target) !== interactive(event.relatedTarget)) ring.classList.toggle('cursor-hover', !!interactive(event.relatedTarget));
   };
-
-  const onLeaveWindow = () => ring.classList.add('cursor-hidden');
-  const onEnterWindow = () => ring.classList.remove('cursor-hidden');
-
-  window.addEventListener('pointermove', onMove, { passive: true });
-  document.addEventListener('pointerover', onPointerOver, { passive: true });
-  document.addEventListener('pointerout', onPointerOut, { passive: true });
-  document.documentElement.addEventListener('mouseleave', onLeaveWindow);
-  document.documentElement.addEventListener('mouseenter', onEnterWindow);
-
+  const visibility = () => { if (document.hidden) hide(); };
+  addEventListener('pointermove', onMove, { passive: true });
+  addEventListener('blur', hide);
+  document.addEventListener('pointerover', onOver);
+  document.addEventListener('pointerout', onOut);
+  document.documentElement.addEventListener('pointerleave', hide);
+  document.addEventListener('visibilitychange', visibility);
   return () => {
-    window.removeEventListener('pointermove', onMove);
-    document.removeEventListener('pointerover', onPointerOver);
-    document.removeEventListener('pointerout', onPointerOut);
-    document.documentElement.removeEventListener('mouseleave', onLeaveWindow);
-    document.documentElement.removeEventListener('mouseenter', onEnterWindow);
-    ring.remove();
+    removeEventListener('pointermove', onMove); removeEventListener('blur', hide);
+    document.removeEventListener('pointerover', onOver); document.removeEventListener('pointerout', onOut);
+    document.documentElement.removeEventListener('pointerleave', hide); document.removeEventListener('visibilitychange', visibility);
+    xTo.tween.kill(); yTo.tween.kill(); ring.remove();
   };
 }

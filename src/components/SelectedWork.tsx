@@ -6,7 +6,7 @@ export function SelectedWork() {
     return <section id="work" className="signature chapter work-chapter" data-theme="dark" aria-labelledby="work-title" tabIndex={-1}>
  <div className="chapter-heading">
     <span className="eyebrow">Selected work</span>
-    <h2 id="work-title">Useful products.<br />
+    <h2 id="work-title" data-motion="heading">Useful products.<br />
     <em>Considered engineering.</em>
     </h2>
     <p>A collection of products built around real user problems, with the engineering decisions behind them.</p>
@@ -29,7 +29,7 @@ export function SelectedWork() {
     </div>
     </div>
     <ProjectMedia project={flagship} stage/>
-    <div className="proof-strip">
+    <div className="proof-strip" data-motion="group">
     <div>
     <h4>Plan logic</h4>
     <p>Application rules separate from AI assistance.</p>
@@ -45,7 +45,7 @@ export function SelectedWork() {
     </div>
     </article>
  <div className="supporting-exhibits">{supporting.map(project => <article className={`supporting-exhibit ${project.id}`} key={project.id} aria-labelledby={`${project.id}-title`}>
-        <div className="supporting-story">
+        <div className="supporting-story" data-motion="group">
         <p className="eyebrow">{project.id === 'inforge' ? 'Gmail workflows' : 'Files & recovery'}</p>
         <h3 id={`${project.id}-title`}>{project.title}</h3>
         <p className="project-promise">{project.subtitle}</p>

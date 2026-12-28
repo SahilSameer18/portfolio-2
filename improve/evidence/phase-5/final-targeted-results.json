@@ -1,0 +1,522 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=chromium",
+      "--grep",
+      "development StrictMode|live modes|headings reveal|magnetic inner|native progress|delayed or failed|keyboard interrupts|opaque theme|normal motion|native disclosures"
+    ],
+    "configFile": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\playwright.config.ts",
+    "rootDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3104",
+          "reducedMotion": "reduce",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "msedge"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "foundation.spec.ts",
+      "file": "foundation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "native disclosures and keyboard-operable file example",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3419,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:25.880Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6b60d0cacd30be8ae473-dd0c13a3fbf1cc199442",
+          "file": "foundation.spec.ts",
+          "line": 132,
+          "column": 1
+        },
+        {
+          "title": "normal motion settles into the approved readable hero",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4476,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:31.103Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6b60d0cacd30be8ae473-6e5eb0581e17f702463e",
+          "file": "foundation.spec.ts",
+          "line": 241,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "motion.spec.ts",
+      "file": "motion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "development StrictMode does not consume offscreen reveals during setup cleanup",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4277,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:35.628Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-764358fb88d858e37c3d",
+          "file": "motion.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "live modes remove pointer effects and leave no hidden/split content",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3461,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:39.917Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-f8fb5ae16c23caad850a",
+          "file": "motion.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "headings reveal once, reflow restores markup and closing keeps contact usable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3623,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:43.393Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-cd5901328a8f26778efa",
+          "file": "motion.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "magnetic inner arrows keep link bounds stable and nested cursor state does not flicker",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:47.027Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-f69ed562ef55ce2fcf4e",
+          "file": "motion.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "native progress and route re-entry clean owned motion without pin or canvas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3190,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:50.239Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-b16c445a84c2c0f9fc9e",
+          "file": "motion.spec.ts",
+          "line": 71,
+          "column": 1
+        },
+        {
+          "title": "delayed or failed hero resources never leave essential content hidden",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1199,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:53.435Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-d1ce3771014608ba8a6e",
+          "file": "motion.spec.ts",
+          "line": 87,
+          "column": 1
+        },
+        {
+          "title": "keyboard interrupts opening and visible frame timings can be recorded",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1138,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:54.642Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "frame-sample",
+                      "contentType": "application/json",
+                      "body": "eyJzYW1wbGVzTXMiOls1LjEwMDAwMDAwMDA0NjU3NzUsNi44OTk5OTk5OTk5OTk5NzcsNi45MDAwMDAwMDAwMDAwMzQsNyw3LDcsNi43OTk5OTk5OTk5OTk5NTQ1LDcuMTAwMDAwMDAwMDAwMDIzLDYuNzk5OTk5OTk5OTk5OTU0NSw2LjkwMDAwMDAwMDAwMDA5MSw3LjA5OTk5OTk5OTk5OTkwOSw2LjgwMDAwMDAwMDAwMDA2OCw3LDYuODk5OTk5OTk5OTk5OTc3LDcuMTAwMDAwMDAwMDAwMDIzLDcsNi44OTk5OTk5OTk5OTk5NzcsNi44OTk5OTk5OTk5OTk5NzcsNi44OTk5OTk5OTk5OTk5NzcsNyw2LjgwMDAwMDAwMDAwMDA2OCw3LDcsNi44OTk5OTk5OTk5OTk5NzcsNyw2Ljg5OTk5OTk5OTk5OTk3Nyw3LDcuMTAwMDAwMDAwMDAwMDIzLDYuODk5OTk5OTk5OTk5OTc3LDYuODk5OTk5OTk5OTk5OTc3XSwibm90ZSI6IkxvY2FsIGhlYWRsZXNzIHNhbXBsZSwgbm90IHJlYWwtZGV2aWNlIHBlcmZvcm1hbmNlIGNlcnRpZmljYXRpb24ifQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-a6611576c00349076782",
+          "file": "motion.spec.ts",
+          "line": 99,
+          "column": 1
+        },
+        {
+          "title": "opaque theme and hover pairs retain contrast across decorative fill samples",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2134,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T07:41:55.786Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "contrast-samples",
+                      "contentType": "application/json",
+                      "body": "W3sicGF0aCI6Ii8jY29udGFjdCIsInByb2dyZXNzIjowLCJmZyI6WzIxLDIyLDE4XSwiYmciOlsyMTYsMTczLDE0OF0sImNvbnRyYXN0Ijo4LjAxNjE0MDI5NDIxOTg1fSx7InBhdGgiOiIvI2NvbnRhY3QiLCJwcm9ncmVzcyI6MjUsImZnIjpbMjEsMjIsMThdLCJiZyI6WzIxNiwxNzMsMTQ4XSwiY29udHJhc3QiOjguMDE2MTQwMjk0MjE5ODV9LHsicGF0aCI6Ii8jY29udGFjdCIsInByb2dyZXNzIjo1MCwiZmciOlsyMSwyMiwxOF0sImJnIjpbMjE2LDE3MywxNDhdLCJjb250cmFzdCI6OC4wMTYxNDAyOTQyMTk4NX0seyJwYXRoIjoiLyNjb250YWN0IiwicHJvZ3Jlc3MiOjc1LCJmZyI6WzIxLDIyLDE4XSwiYmciOlsyMTYsMTczLDE0OF0sImNvbnRyYXN0Ijo4LjAxNjE0MDI5NDIxOTg1fSx7InBhdGgiOiIvI2NvbnRhY3QiLCJwcm9ncmVzcyI6MTAwLCJmZyI6WzIxLDIyLDE4XSwiYmciOlsyMTYsMTczLDE0OF0sImNvbnRyYXN0Ijo4LjAxNjE0MDI5NDIxOTg1fSx7InBhdGgiOiIvbWlzc2luZy1tb3Rpb24tY2hlY2siLCJwcm9ncmVzcyI6MCwiZmciOlsyMzgsMjM0LDIyNV0sImJnIjpbMTUzLDY0LDQ3XSwiY29udHJhc3QiOjQuOTk2MDA0MDc3ODU2Mzk1fSx7InBhdGgiOiIvbWlzc2luZy1tb3Rpb24tY2hlY2siLCJwcm9ncmVzcyI6MjUsImZnIjpbMjM4LDIzNCwyMjVdLCJiZyI6WzE1Myw2NCw0N10sImNvbnRyYXN0Ijo0Ljk5NjAwNDA3Nzg1NjM5NX0seyJwYXRoIjoiL21pc3NpbmctbW90aW9uLWNoZWNrIiwicHJvZ3Jlc3MiOjUwLCJmZyI6WzIzOCwyMzQsMjI1XSwiYmciOlsxNTMsNjQsNDddLCJjb250cmFzdCI6NC45OTYwMDQwNzc4NTYzOTV9LHsicGF0aCI6Ii9taXNzaW5nLW1vdGlvbi1jaGVjayIsInByb2dyZXNzIjo3NSwiZmciOlsyMzgsMjM0LDIyNV0sImJnIjpbMTUzLDY0LDQ3XSwiY29udHJhc3QiOjQuOTk2MDA0MDc3ODU2Mzk1fSx7InBhdGgiOiIvbWlzc2luZy1tb3Rpb24tY2hlY2siLCJwcm9ncmVzcyI6MTAwLCJmZyI6WzIzOCwyMzQsMjI1XSwiYmciOlsxNTMsNjQsNDddLCJjb250cmFzdCI6NC45OTYwMDQwNzc4NTYzOTV9XQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-370cd718de410bf3fd8d",
+          "file": "motion.spec.ts",
+          "line": 120,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-28T07:41:23.014Z",
+    "duration": 35366.332,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

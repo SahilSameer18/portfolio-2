@@ -18,6 +18,8 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
+Image startup / About reveal follow-up — **Verified locally (Codex)**. Hero prepaint pose/handoff, offscreen image preparation and decode-aware About blur-to-sharp implemented. Fourteen targeted/regression checks, production build, lint and types pass. [Results](evidence/phase-5/image-startup/RESULTS.md). Design/choreography retained; owner/device review and deferred flagship remain open.
+
 GSAP empty-target warning follow-up — **Verified locally (Codex)**. Reproduced in the development regression; cleanup now clears root/line styles before SplitText reversion, and empty heading/group targets settle without tween creation. Warning-capture test, lint and TypeScript pass. [Evidence](evidence/phase-5/warning-regression.json). No design/timing/dependency change.
 
 **Phase 5 core — Implemented, local checks passed; owner review pending (Codex).** [Results](evidence/phase-5/RESULTS.md), [M01–M35 outcomes](evidence/phase-5/motion-outcomes.md), D032. Integrated 36 checks plus final 10 targeted checks pass (overlap), with build/lint/types. Before/after hero films saved; localhost:3000 StrictMode issue reproduced/fixed and tab refreshed. P5-04/05 remain deferred to Phase 6 evidence. Next: owner visual/pacing/hero comparison review; no full Phase 5 or release closure.

@@ -42,3 +42,7 @@ Final handoff: diff reviewed and git diff --check passed. Local test server on 3
 ## Empty-target warning follow-up
 
 Owner reported GSAP target not found at reveal cleanup. A console-capture assertion reproduced it on localhost:3000 before the fix. SplitText.revert empties its live line array; cleanup had passed that emptied array to gsap.set. Now clear root and line styles before reverting, include the root for interrupted closing-scale cleanup, and settle empty heading/group targets without creating tweens. The updated development regression passes with no GSAP target warning; lint and TypeScript pass. [Raw result](warning-regression.json). Production build/full suite not repeated for this localized follow-up. No design, timing or dependency changes.
+
+## Image startup and About follow-up
+
+D033 supersedes the initial visible-SSR-then-client-reset handoff described above: [current implementation and verification](image-startup/RESULTS.md). Hero now has a prepaint visible opening pose with bounded fallback, project masks arm only offscreen, and About uses decode-aware blur-to-sharp instead of a blank mask. Fourteen targeted/regression checks, build/lint/types pass. Earlier core results remain historical evidence; no full Phase 5 or release closure.

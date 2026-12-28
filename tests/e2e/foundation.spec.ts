@@ -242,6 +242,7 @@ test('normal motion settles into the approved readable hero', async ({ page }) =
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await ready(page);
   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');
+  await expect(page.locator('html')).toHaveAttribute('data-hero-intro', 'settled', { timeout: 6000 });
   await expect(page.locator('html')).not.toHaveClass(/intro/, { timeout: 6000 });
   await expect(page.locator('[data-motion="hero-title"]')).toHaveCSS('opacity', '1');
   await expect(page.locator('[data-motion="hero-photo"]')).toHaveCSS('opacity', '1');

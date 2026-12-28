@@ -26,9 +26,9 @@
   --font-serif: var(--nf-signature-display), Georgia, serif;
   --font-sans: var(--nf-signature-reading), Georgia, serif;
 
-  --ease-expo: cubic-bezier(.16, 1, .3, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --tracking-label: .14em;
+  --tracking-label: 0.14em;
 }
 
 @layer base {
@@ -63,7 +63,7 @@
   a {
     color: inherit;
     text-decoration: none;
-    transition: color .2s;
+    transition: color 0.2s;
   }
 
   a:hover {
@@ -77,7 +77,9 @@
   a,
   button {
     font: inherit;
-    transition: color .2s, transform .15s var(--ease-expo);
+    transition:
+      color 0.2s,
+      transform 0.15s var(--ease-expo);
   }
 
   a:focus-visible,
@@ -112,8 +114,16 @@
 /* Soft light falloff on dark sections. Translucent white only, so the scroll colour-morph underneath stays correct. */
 @utility dark-depth {
   background-image:
-    radial-gradient(120% 70% at 85% -10%, rgb(255 255 255 / .055), transparent 60%),
-    radial-gradient(90% 60% at 0% 100%, rgb(255 255 255 / .035), transparent 70%);
+    radial-gradient(
+      120% 70% at 85% -10%,
+      rgb(255 255 255 / 0.055),
+      transparent 60%
+    ),
+    radial-gradient(
+      90% 60% at 0% 100%,
+      rgb(255 255 255 / 0.035),
+      transparent 70%
+    );
 }
 
 /* Animated underline that sweeps in from the left on hover. */
@@ -121,7 +131,7 @@
   position: relative;
 
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     left: 0;
     right: 0;
@@ -130,7 +140,7 @@
     background: currentColor;
     transform: scaleX(0);
     transform-origin: left;
-    transition: transform .35s var(--ease-expo);
+    transition: transform 0.35s var(--ease-expo);
   }
 
   &:hover::after {
@@ -141,7 +151,7 @@
 /* Arrow glyph inside a link nudges diagonally on hover. */
 @utility nudge-ne {
   & > span {
-    transition: transform .25s var(--ease-expo);
+    transition: transform 0.25s var(--ease-expo);
   }
 
   &:hover > span {
@@ -151,7 +161,7 @@
 
 @utility nudge-se {
   & > span {
-    transition: transform .25s var(--ease-expo);
+    transition: transform 0.25s var(--ease-expo);
   }
 
   &:hover > span {
@@ -160,10 +170,29 @@
 }
 
 /* --- Intro sequence (state classes are toggled on <html> by hooks/motion/intro.ts) --- */
-.intro [data-motion="hero-photo"] { will-change: clip-path; }
-.intro-lift [data-motion="hero-photo"] { z-index: 60; pointer-events:none; }
-.intro [data-motion="hero-photo"] img { will-change: transform; }
-.intro:not(.intro-go) [data-motion="hero-photo"] { opacity: 0; }
+html[data-hero-intro="prepared"] [data-motion="hero-photo"] {
+  z-index: 60;
+  pointer-events: none;
+  clip-path: var(--hero-start-clip);
+}
+html[data-hero-intro="prepared"] [data-motion="hero-photo"] img {
+  transform: translate(var(--hero-start-x), var(--hero-start-y))
+    scale(var(--hero-start-scale));
+  transform-origin: 0 0;
+}
+html[data-hero-intro="prepared"] [data-motion="hero-caption"] {
+  opacity: 0;
+}
+.intro [data-motion="hero-photo"] {
+  will-change: clip-path;
+}
+.intro-lift [data-motion="hero-photo"] {
+  z-index: 60;
+  pointer-events: none;
+}
+.intro [data-motion="hero-photo"] img {
+  will-change: transform;
+}
 .intro [data-motion="dock"],
 .intro [data-motion="hero-top"],
 .intro [data-motion="hero-title"],
@@ -171,20 +200,35 @@
 .intro [data-motion="hero-aside"],
 .intro [data-motion="hero-bottom"],
 .intro [data-motion="hero-surname"],
-.intro [data-motion="hero-caption"] { opacity: 0; }
+.intro [data-motion="hero-caption"] {
+  opacity: 0;
+}
 .intro [data-motion="hero-title"],
 .intro [data-motion="hero-intro"],
 .intro [data-motion="hero-aside"],
-.intro [data-motion="hero-surname"] { transform: translateY(20px); }
+.intro [data-motion="hero-surname"] {
+  transform: translateY(20px);
+}
 
 /* Elements created from JS (hooks/motion) */
 .intro-skip {
-  position: fixed; right: 20px; bottom: 20px; z-index: 70;
-  padding: 11px 16px; border: 1px solid #ffffff4d; background: #23231fb3; color: #eeeae1;
-  font: 500 12px/1 var(--font-sans); letter-spacing: 1.4px; cursor: pointer;
-  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 70;
+  padding: 11px 16px;
+  border: 1px solid #ffffff4d;
+  background: #23231fb3;
+  color: #eeeae1;
+  font: 500 12px/1 var(--font-sans);
+  letter-spacing: 1.4px;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
-.intro-skip:hover { background: var(--color-ink); }
+.intro-skip:hover {
+  background: var(--color-ink);
+}
 
 .cursor-ring {
   position: fixed;
@@ -201,7 +245,10 @@
   will-change: transform, opacity;
   /* GSAP moves the ring with an inline `transform`, so the hover grow uses the separate `scale` property
      (and `transform` is not transitioned, which would add a second layer of easing and make the ring lag). */
-  transition: scale 0.28s var(--ease-expo), opacity 0.2s ease, background-color 0.2s ease;
+  transition:
+    scale 0.28s var(--ease-expo),
+    opacity 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .cursor-ring.cursor-hover {
@@ -214,10 +261,16 @@
 }
 
 @media (pointer: coarse), (prefers-reduced-motion: reduce) {
-  .cursor-ring { display: none; }
+  .cursor-ring {
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  * { transition: none !important; }
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
 }

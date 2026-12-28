@@ -51,3 +51,5 @@ Extend existing tests for relevant T01–T15, T21–T22 and T25–T40, including
 Current handoff: review the running core on localhost:3000 and the before/after hero player. [Implementation, test results and limits](evidence/phase-5/RESULTS.md) · [M01–M35 outcomes](evidence/phase-5/motion-outcomes.md). Core review is not complete Phase 5 closure; deferred flagship acceptance remains open.
 
 Session result: core implemented and technically checked, ready for owner review. The actual localhost:3000 development issue was reproduced/fixed. No new dependencies; 3104 test server stopped, 3000 user preview retained. P5-04/05 and visual/device/performance gates remain open; see the linked results for exact verification scope.
+
+Image startup refinement (D033): [current image results](evidence/phase-5/image-startup/RESULTS.md). Visible original hero first pose now prepared before paint; already-visible media never rewinds into hiding. The owner-requested About-only blur reveal replaces its full-cover mask. All broader review/flagship gates above remain unchanged.

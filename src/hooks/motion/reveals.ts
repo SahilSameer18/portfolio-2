@@ -27,15 +27,21 @@ export function createReveals(mode: MotionMode) {
     let split: SplitText | undefined;
     let animated: Element[] = [element];
     const kind = element.dataset.motion;
+    const image = kind === 'media' ? element.querySelector<HTMLImageElement>('img') : null;
+    const blur = element.dataset.reveal === 'blur';
+    let finished = false;
     const finish = () => {
+      if (finished) return;
+      finished = true;
       animation?.kill();
       // SplitText.revert empties its live line array; clear styles before reverting.
       // Include the root so an interrupted closing scale also reaches its final state.
-      gsap.set([element, ...animated], { clearProps: 'transform,opacity,clipPath' });
+      gsap.set([element, ...animated], { clearProps: 'transform,opacity,clipPath,filter' });
       split?.revert();
       split = undefined;
       if (kind === 'timeline') element.style.removeProperty('--line-progress');
       element.dataset.motionSettled = 'true';
+      if (kind === 'media') element.dataset.mediaReveal = 'settled';
       delete element.dataset.motionRunning;
       observer.unobserve(element);
       entries.delete(element);
@@ -43,8 +49,21 @@ export function createReveals(mode: MotionMode) {
     const play = () => {
       if (disposed) return;
       element.dataset.motionRunning = 'true';
-      animation = gsap.timeline({ onComplete: finish });
       const light = mode === 'touch';
+      if (kind === 'media' && image) {
+        const reveal = () => {
+          if (disposed || finished) return;
+          context.add(() => {
+            element.dataset.mediaReveal = 'running';
+            animation = gsap.timeline({ onComplete: finish });
+            animation.to(image, { ...(blur ? { filter: 'blur(0px)' } : { clipPath: 'inset(0 0 0% 0)' }), duration: light ? 0.3 : motion.image, ease: 'power3.inOut' });
+          });
+        };
+        // Let the existing blur placeholder remain until real pixels can be decoded.
+        void image.decode().then(reveal, finish);
+        return;
+      }
+      animation = gsap.timeline({ onComplete: finish });
       if ((kind === 'heading' || kind === 'closing') && !element.querySelector('a,button')) {
         if (light) {
           animation.from(element, { y: 8, duration: 0.3, ease: 'power3.out' });
@@ -64,8 +83,6 @@ export function createReveals(mode: MotionMode) {
             }
           } catch { finish(); }
         }
-      } else if (kind === 'media') {
-        animation.from(element, { clipPath: 'inset(0 0 100% 0)', duration: light ? 0.3 : motion.image, ease: 'power3.inOut' });
       } else if (kind === 'timeline') {
         animation.fromTo(element, { '--line-progress': 0 }, { '--line-progress': 1, duration: light ? 0.3 : 0.55, ease: 'power2.out' });
       } else {
@@ -79,6 +96,19 @@ export function createReveals(mode: MotionMode) {
     const hash = location.hash.slice(1);
     const destination = hash ? document.getElementById(hash) : null;
     if (destination?.contains(element) || element.dataset.motionSettled === 'true') return;
+    if (kind === 'media') {
+      if (!image) return;
+      const rect = image.getBoundingClientRect();
+      // Never rewind an image that may already have painted visibly during hydration.
+      if (rect.top < innerHeight && rect.bottom > 0) {
+        element.dataset.motionSettled = 'true';
+        element.dataset.mediaReveal = 'settled';
+        return;
+      }
+      animated = [image];
+      element.dataset.mediaReveal = 'prepared';
+      context.add(() => gsap.set(image, blur ? { filter: 'blur(6px)' } : { clipPath: 'inset(0 0 100% 0)' }));
+    }
     entries.set(element, { play, finish, running: false });
     observer.observe(element);
   });
@@ -114,6 +144,7 @@ export function createReveals(mode: MotionMode) {
       disposed = true;
       // StrictMode cleanup must not consume effects that have never entered view.
       settleRunning();
+      for (const element of entries.keys()) delete element.dataset.mediaReveal;
       entries.clear();
       observer.disconnect();
       context.revert();

@@ -1,5 +1,7 @@
 # Current portfolio handoff
 
+Image startup/About follow-up: fixed visible → hidden → reveal flashes with a prepaint visible hero pose and offscreen-only media preparation. About now uses decode-aware blur-to-sharp without a blank mask. Fourteen checks plus build/lint/types pass; [details and screenshots](evidence/phase-5/image-startup/RESULTS.md). Refresh localhost:3000 for a true first-load review. No package/design/flagship expansion.
+
 GSAP warning follow-up: fixed heading cleanup order and guarded empty targets; development warning-regression test, lint and types pass. Before-fix test reproduced the reported warning. Design/timings unchanged; [evidence](evidence/phase-5/warning-regression.json).
 
 ## Current result — Phase 5 core implemented; ready for owner review

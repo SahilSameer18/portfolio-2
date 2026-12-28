@@ -18,6 +18,8 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
+GSAP empty-target warning follow-up — **Verified locally (Codex)**. Reproduced in the development regression; cleanup now clears root/line styles before SplitText reversion, and empty heading/group targets settle without tween creation. Warning-capture test, lint and TypeScript pass. [Evidence](evidence/phase-5/warning-regression.json). No design/timing/dependency change.
+
 **Phase 5 core — Implemented, local checks passed; owner review pending (Codex).** [Results](evidence/phase-5/RESULTS.md), [M01–M35 outcomes](evidence/phase-5/motion-outcomes.md), D032. Integrated 36 checks plus final 10 targeted checks pass (overlap), with build/lint/types. Before/after hero films saved; localhost:3000 StrictMode issue reproduced/fixed and tab refreshed. P5-04/05 remain deferred to Phase 6 evidence. Next: owner visual/pacing/hero comparison review; no full Phase 5 or release closure.
 
 **Phase 4 — Verified local functional acceptance (Codex).** Focused fixes and 29 browser checks complete; build/lint/types pass after owner dependency updates and approved unused-asset removal. [Task results](PHASE_4.md) · [Evidence](evidence/phase-4/RESULTS.md). Phase 5–8 and earlier missing film/reference gates are not closed by this result.

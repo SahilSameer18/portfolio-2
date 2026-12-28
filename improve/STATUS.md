@@ -1,5 +1,7 @@
 # Current portfolio handoff
 
+GSAP warning follow-up: fixed heading cleanup order and guarded empty targets; development warning-regression test, lint and types pass. Before-fix test reproduced the reported warning. Design/timings unchanged; [evidence](evidence/phase-5/warning-regression.json).
+
 ## Current result — Phase 5 core implemented; ready for owner review
 
 Core implementation completed under D031/D032; [results, evidence and limits](evidence/phase-5/RESULTS.md). The [Phase 5 plan](PHASE_5.md) retains the split: first P5-00 → 01 → 02 → 03 → 06 → 07; separately gate P5-04/05 until Phase 6 provides genuine workflow captures. Keep/fix the existing desktop cursor, wire Signature hooks, preserve Phase 4 navigation fixes, and apply explicit M11/M15 typography/timing. Core delivery is not full Phase 5 completion or public deployment. Optional-only test portions get explicit deferred/not-applicable outcomes; baseline tests still apply. Render troubleshooting stays set aside.

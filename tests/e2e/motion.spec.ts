@@ -9,6 +9,8 @@ async function full(page: Page) {
 
 test('development StrictMode does not consume offscreen reveals during setup cleanup', async ({ page }) => {
   test.skip(!process.env.PLAYWRIGHT_DEV_URL, 'Requires an explicitly selected development server');
+  const targetWarnings: string[] = [];
+  page.on('console', message => { if (message.text().includes('GSAP target')) targetWarnings.push(message.text()); });
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`${process.env.PLAYWRIGHT_DEV_URL}/#home`);
   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');
@@ -16,6 +18,7 @@ test('development StrictMode does not consume offscreen reveals during setup cle
   await expect(page.locator('#work-title')).not.toHaveAttribute('data-motion-settled', 'true');
   await page.locator('#work').evaluate(element => scrollTo(0, element.getBoundingClientRect().top + scrollY - 140));
   await expect(page.locator('#work-title')).toHaveAttribute('data-motion-settled', 'true');
+  expect(targetWarnings).toEqual([]);
 });
 
 test('live modes remove pointer effects and leave no hidden/split content', async ({ page }) => {

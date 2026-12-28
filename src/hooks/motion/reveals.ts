@@ -25,13 +25,15 @@ export function createReveals(mode: MotionMode) {
   document.querySelectorAll<HTMLElement>('main [data-motion="heading"],main [data-motion="closing"],main [data-motion="media"],main [data-motion="group"],main [data-motion="timeline"]').forEach(element => {
     let animation: gsap.core.Timeline | undefined;
     let split: SplitText | undefined;
-    let animated: gsap.DOMTarget = element;
+    let animated: Element[] = [element];
     const kind = element.dataset.motion;
     const finish = () => {
       animation?.kill();
+      // SplitText.revert empties its live line array; clear styles before reverting.
+      // Include the root so an interrupted closing scale also reaches its final state.
+      gsap.set([element, ...animated], { clearProps: 'transform,opacity,clipPath' });
       split?.revert();
       split = undefined;
-      gsap.set(animated, { clearProps: 'transform,opacity,clipPath' });
       if (kind === 'timeline') element.style.removeProperty('--line-progress');
       element.dataset.motionSettled = 'true';
       delete element.dataset.motionRunning;
@@ -55,6 +57,7 @@ export function createReveals(mode: MotionMode) {
               style.margin = '-.15em -.12em -.23em';
             });
             animated = split.lines;
+            if (!animated.length) { finish(); return; }
             animation.from(split.lines, { yPercent: 110, duration: motion.heading, stagger: motion.stagger, ease: 'power3.out' }, 0);
             if (kind === 'closing') {
               animation.from(element, { scale: 1.015, duration: motion.closing, ease: 'power2.out', clearProps: 'transform' }, 0);
@@ -68,6 +71,7 @@ export function createReveals(mode: MotionMode) {
       } else {
         // Position-only group travel never hides text or creates invisible focus targets.
         animated = [...element.children].filter(child => !child.matches('details'));
+        if (!animated.length) { finish(); return; }
         animation.from(animated, { y: light ? 8 : 12, duration: light ? 0.3 : motion.content, stagger: { each: motion.stagger, amount: 0.18 }, ease: 'power3.out', clearProps: 'transform' });
       }
     };

@@ -38,3 +38,7 @@ Still open: owner visual/pacing/normal-and-slow approval; broader lifecycle/leak
 Reproduce production: `npm run build`; start port 3104 separately if sandbox cleanup needs it; `$env:PLAYWRIGHT_EXTERNAL_SERVER='1'; npm run test:e2e`. To include the development regression set `$env:PLAYWRIGHT_DEV_URL='http://localhost:3000'` to an already-running selected dev server. Otherwise that scenario is explicitly skipped. Tests default reduced motion for static foundation checks and explicitly enable normal motion for the motion checks.
 
 Final handoff: diff reviewed and git diff --check passed. Local test server on 3104 stopped; existing user development server on 3000 left running. Source/package preservation checks passed; no further application changes after the final targeted checks.
+
+## Empty-target warning follow-up
+
+Owner reported GSAP target not found at reveal cleanup. A console-capture assertion reproduced it on localhost:3000 before the fix. SplitText.revert empties its live line array; cleanup had passed that emptied array to gsap.set. Now clear root and line styles before reverting, include the root for interrupted closing-scale cleanup, and settle empty heading/group targets without creating tweens. The updated development regression passes with no GSAP target warning; lint and TypeScript pass. [Raw result](warning-regression.json). Production build/full suite not repeated for this localized follow-up. No design, timing or dependency changes.

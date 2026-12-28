@@ -1,0 +1,50 @@
+{
+  "scope": "Actual Next development homepage http://localhost:3000/#experience with motion enabled, installed Edge; states sampled 160ms after each click/tap. Initial 130ms close sample did not settle reliably; the subsequent actual-page run at 160ms passed all four controls. Not physical-device performance certification.",
+  "timingMs": {
+    "open": 120,
+    "close": 100,
+    "icon": 80
+  },
+  "results": [
+    {
+      "mode": "desktop 1440x900",
+      "control": "How the checks fit together",
+      "openHeight": 116.984,
+      "closedHeight": 0,
+      "openIconOpacity": 0,
+      "closedIconOpacity": 1,
+      "scrollYBeforeCloseAndAfter": 3863,
+      "result": "passed"
+    },
+    {
+      "mode": "desktop 1440x900",
+      "control": "How shared validation helps",
+      "openHeight": 171.375,
+      "closedHeight": 0,
+      "openIconOpacity": 0,
+      "closedIconOpacity": 1,
+      "scrollYBeforeCloseAndAfter": 4410,
+      "result": "passed"
+    },
+    {
+      "mode": "touch emulation 390x844",
+      "control": "How the checks fit together",
+      "openHeight": 201.969,
+      "closedHeight": 0,
+      "openIconOpacity": 0,
+      "closedIconOpacity": 1,
+      "scrollYBeforeCloseAndAfter": 4750,
+      "result": "passed"
+    },
+    {
+      "mode": "touch emulation 390x844",
+      "control": "How shared validation helps",
+      "openHeight": 232.562,
+      "closedHeight": 0,
+      "openIconOpacity": 0,
+      "closedIconOpacity": 1,
+      "scrollYBeforeCloseAndAfter": 5179,
+      "result": "passed"
+    }
+  ]
+}

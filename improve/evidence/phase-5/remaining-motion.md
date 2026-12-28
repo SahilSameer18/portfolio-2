@@ -1,5 +1,7 @@
 # Phase 5 remaining motion audit
 
+**Current D038 status:** implementation through Batch 2 and the subsequent desktop/touch fixes is complete and locally checked. M19/M34 now work forward/return on normal touch and desktop, and the Batch 1 disclosure/staging/depth refinements are delivered. [Current results](batch-2/RESULTS.md). Remaining implementation: Batch 3 M29/M30, Batch 4 M21, Batch 5 M22/M23/M35, plus owner/device/performance acceptance. The older absence/off rows below are historical checkpoints.
+
 **Implementation update D036:** Batch 1 now implements M27/M24/M28/M26/M32; [local results](batch-1/RESULTS.md). The absence/optional-off rows below are historical audit findings. M19/M34 and subsequent flagship/advanced batches remain unimplemented; full Phase 5 is incomplete.
 
 **Scope update D035:** Owner subsequently requested research and implementation of every supplied entry. [Cinematic completion queue](../../PHASE_5.md#owner-requested-cinematic-completion-queue-d035) and [research/briefs](../../research/MOTION_BENCHMARK_AND_UPGRADE_RECOMMENDATIONS.md) now track all 12 rows / 13 motion IDs. Below is the historical implementation-state audit: “off” means absent at that checkpoint, not excluded from the requested future work. Genuine assets, original hero protection and performance/fallback gates remain.

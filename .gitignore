@@ -38,6 +38,8 @@ next-env.d.ts
 # Legacy vanilla dist
 /dist/
 work/
+!/src/app/work/
+!/src/app/work/**
 outputs/
 .sites-runtime/
 

@@ -47,8 +47,8 @@ for (const id of ['inforge', 'vaultdrive', 'about']) {
     await page.waitForTimeout(450);
     const second = await pose(layer);
     expect(Math.abs(first.y - second.y)).toBeGreaterThan(3);
-    expect(Math.abs(second.y)).toBeLessThanOrEqual(18.1);
-    expect(second.scale).toBeCloseTo(1.06, 2);
+    expect(Math.abs(second.y)).toBeLessThanOrEqual(24.1);
+    expect(second.scale).toBeCloseTo(id === 'about' ? 1.06 : 1.1, 2);
     expect((await frame.boundingBox())!.width).toBeCloseTo(width, 1);
     await page.evaluate(y => scrollTo(0, y), top - 700);
     await expect.poll(async () => Math.abs((await pose(layer)).y - first.y)).toBeLessThan(0.2);
@@ -76,7 +76,7 @@ test('Work curtain runs once without hiding the chapter or its controls', async 
   await full(page);
   const curtain = page.locator('[data-work-curtain]');
   await expect(curtain).toHaveAttribute('data-curtain-state', 'prepared');
-  await page.locator('#work').evaluate(element => scrollTo(0, element.getBoundingClientRect().top + scrollY - innerHeight * 0.8));
+  await page.locator('.flagship-gallery .product-image-link').evaluate(element => scrollTo(0, element.getBoundingClientRect().top + scrollY - innerHeight * 0.8));
   await expect(curtain).toHaveAttribute('data-curtain-state', 'running');
   await expect(curtain).toHaveCSS('pointer-events', 'none');
   await expect(curtain).toHaveAttribute('data-curtain-state', 'settled');
@@ -122,7 +122,7 @@ test('Experience expansion is native, gradual, reversible and immediate for keyb
   expect(await height()).toBeCloseTo(final, 0);
 });
 
-test('mode changes and phone layout remove desktop depth and tilt without hiding imagery', async ({ page }) => {
+test('mode changes keep reduced static and give phones smaller depth without pointer tilt', async ({ page }) => {
   await full(page);
   const depth = page.locator('[data-media-depth="inforge"]');
   for (let index = 0; index < 2; index++) {
@@ -131,12 +131,12 @@ test('mode changes and phone layout remove desktop depth and tilt without hiding
     await expect(page.locator('[data-media-tilt]').first()).toHaveCSS('transform', 'none');
     await expect(page.locator('[data-work-curtain]')).toHaveCSS('display', 'none');
     await page.emulateMedia({ reducedMotion: 'no-preference' });
-    await expect.poll(async () => (await pose(depth)).scale).toBeCloseTo(1.06, 2);
+    await expect.poll(async () => (await pose(depth)).scale).toBeCloseTo(1.1, 2);
   }
   await page.setViewportSize({ width: 390, height: 844 });
   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'touch');
-  await expect(depth).toHaveCSS('transform', 'none');
-  await expect(page.locator('[data-hero-depth]')).toHaveCSS('transform', 'none');
+  await expect.poll(async () => (await pose(depth)).scale).toBeCloseTo(1.035, 3);
+  await expect(page.locator('[data-media-tilt]').first()).toHaveCSS('transform', 'none');
   await depth.scrollIntoViewIfNeeded();
   await expect(depth.locator('img')).toHaveCSS('opacity', '1');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(391);

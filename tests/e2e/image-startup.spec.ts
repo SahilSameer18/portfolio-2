@@ -56,12 +56,12 @@ test('hero control interaction settles the opening before native navigation', as
   await expect(page.locator('html')).toHaveAttribute('data-hero-intro', 'settled');
 });
 
-test('project wipe is prepared offscreen and never masks its caption or link wrapper', async ({ page }) => {
+test('flagship base remains visible while its single stage curtain is prepared', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('/#home');
   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');
   const media = page.locator('.flagship-gallery');
-  await expect(media).toHaveAttribute('data-media-reveal', 'prepared');
+  await expect(media).toHaveAttribute('data-media-reveal', 'settled');
   await expect(media).toHaveCSS('clip-path', 'none');
   // A loaded product must remain readable even before the entrance starts.
   expect(await media.locator('img').evaluate(image => getComputedStyle(image).clipPath)).not.toContain('100%');

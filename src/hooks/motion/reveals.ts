@@ -65,9 +65,6 @@ export function createReveals(mode: MotionMode) {
       }
       animation = gsap.timeline({ onComplete: finish });
       if ((kind === 'heading' || kind === 'closing') && !element.querySelector('a,button')) {
-        if (light) {
-          animation.from(element, { y: 8, duration: 0.3, ease: 'power3.out' });
-        } else {
           try {
             split = new SplitText(element, { type: 'lines', mask: 'lines', aria: 'none', linesClass: 'motion-line' });
             split.masks.forEach(mask => {
@@ -77,19 +74,18 @@ export function createReveals(mode: MotionMode) {
             });
             animated = split.lines;
             if (!animated.length) { finish(); return; }
-            animation.from(split.lines, { yPercent: 110, duration: motion.heading, stagger: motion.stagger, ease: 'power3.out' }, 0);
+            animation.from(split.lines, { yPercent: 110, duration: light ? 0.55 : motion.heading, stagger: motion.stagger, ease: 'power3.out' }, 0);
             if (kind === 'closing') {
               animation.from(element, { scale: 1.015, duration: motion.closing, ease: 'power2.out', clearProps: 'transform' }, 0);
             }
           } catch { finish(); }
-        }
       } else if (kind === 'timeline') {
         animation.fromTo(element, { '--line-progress': 0 }, { '--line-progress': 1, duration: light ? 0.3 : 0.55, ease: 'power2.out' });
       } else {
         // Position-only group travel never hides text or creates invisible focus targets.
         animated = [...element.children].filter(child => !child.matches('details'));
         if (!animated.length) { finish(); return; }
-        animation.from(animated, { y: light ? 8 : 12, duration: light ? 0.3 : motion.content, stagger: { each: motion.stagger, amount: 0.18 }, ease: 'power3.out', clearProps: 'transform' });
+        animation.from(animated, { y: light ? 16 : 20, duration: light ? 0.5 : motion.content, stagger: { each: motion.stagger, amount: 0.18 }, ease: 'power3.out', clearProps: 'transform' });
       }
     };
     // A direct hash is a reading destination, not an invitation to delay its heading.
@@ -98,6 +94,12 @@ export function createReveals(mode: MotionMode) {
     if (destination?.contains(element) || element.dataset.motionSettled === 'true') return;
     if (kind === 'media') {
       if (!image) return;
+      if (element.classList.contains('flagship-gallery')) {
+        // One stage curtain owns this entry; the authentic base image is never hidden.
+        element.dataset.motionSettled = 'true';
+        element.dataset.mediaReveal = 'settled';
+        return;
+      }
       const rect = image.getBoundingClientRect();
       // Never rewind an image that may already have painted visibly during hydration.
       if (rect.top < innerHeight && rect.bottom > 0) {

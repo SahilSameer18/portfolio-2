@@ -1,6 +1,12 @@
 # Phase 5 — Motion implementation plan
 
+**Latest timing refinements (D039/D040):** Expertise/nested flow opens in 180ms / closes in 140ms with 120ms +/− stroke fade/shrink. Experience has a faster 120ms open / 100ms close / 80ms icon override, checked on the actual desktop/touch homepage. Focused actual-stylesheet desktop/touch fixtures pass; full application checks were not repeated for this CSS-only edit. Earlier 280ms references describe the prior revision.
+
+**Current completion checkpoint (D038):** implementation through Batch 2, including the subsequent desktop/touch audit corrections, is complete and locally verified: one focused 33-case pass, build/TypeScript/lint/diff pass. [Current results](evidence/phase-5/batch-2/RESULTS.md) and [actual desktop/touch recordings](evidence/phase-5/batch-2/review.html). Latest owner visual review and physical-device/performance gates stay separate. Batch 3 M29/M30 and later 3D/shader batches have not started. V5/V3/eight phases, original opening and genuine evidence requirements remain. Earlier milestone/open-correction statements below are historical, not current implementation status.
+
 **Batch 1 implementation result (D036):** M27/M24/M28/M26/M32 implemented and locally checked. [Results](evidence/phase-5/batch-1/RESULTS.md) and [desktop/phone motion review](evidence/phase-5/batch-1/review.html). Production 53 checks plus the separately run development check pass; build/lint/types pass. Owner visual/device review remains open. Batch 2 onward have not started; no package installation, pin or 3D in this delivery. Historical core/unfinished-M27 statements below are superseded for these five effects, not erased.
+
+Latest playback follow-up fixes the outgoing-case flash on browser Back; current results record the pre-departure history policy, latest touch return clip and two passing affected checks after the original focused pass. Build/types/lint pass for the final source.
 
 ## Owner-requested cinematic completion queue (D035)
 

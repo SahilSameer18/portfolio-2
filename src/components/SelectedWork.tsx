@@ -1,10 +1,9 @@
-import Link from 'next/link';
+import { CaseLink } from './CaseLink';
 import { portfolioData } from '@/data/portfolioData';
 import { ProjectMedia } from './ProjectMedia';
 export function SelectedWork() {
     const [flagship, ...supporting] = portfolioData.projects;
     return <section id="work" className="signature chapter work-chapter" data-theme="dark" aria-labelledby="work-title" tabIndex={-1}>
- <svg className="work-curtain" data-work-curtain viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H1000V64Q500 8 0 64Z" /></svg>
  <div className="chapter-heading">
     <span className="eyebrow">Selected work</span>
     <h2 id="work-title" data-motion="heading">Useful products.<br />
@@ -22,8 +21,8 @@ export function SelectedWork() {
     <div className="project-introduction">
     <p>Bring study material and a plan together, so you can organize the time you have.</p>
     <div className="editorial-actions">
-    <Link className="signature-button" href="/work/prepstack">Read case study <span aria-hidden="true">↗</span>
-    </Link>
+    <CaseLink project={flagship.id} className="signature-button" href="/work/prepstack">Read case study <span aria-hidden="true">↗</span>
+    </CaseLink>
     <a className="editorial-link" href={flagship.link} target="_blank" rel="noopener noreferrer">Public demo ↗<span className="sr-only"> (opens in new tab)</span>
     </a>
     </div>
@@ -52,7 +51,7 @@ export function SelectedWork() {
         <p className="project-promise">{project.subtitle}</p>
         <p>{project.id === 'inforge' ? 'A focused look at AI-assisted email workflows, with the evidence behind the product story.' : 'A direct-upload flow separates transferring file bytes from confirming the stored asset.'}</p>
         <div className="editorial-actions">
-        <Link className="editorial-link" href={`/work/${project.id}`}>Explore the case ↗</Link>
+        <CaseLink project={project.id} className="editorial-link" href={`/work/${project.id}`}>Explore the case ↗</CaseLink>
         <a className="editorial-link" href={project.link} target="_blank" rel="noopener noreferrer">Public demo ↗<span className="sr-only"> (opens in new tab)</span>
         </a>
         </div>

@@ -1,0 +1,36 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "touch": false,
+    "heightOpen": 560.734375,
+    "warnings": [],
+    "ready": [
+      "/work/inforge",
+      "/"
+    ],
+    "overflow": 0,
+    "names": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "touch": true,
+    "heightOpen": 671.015625,
+    "warnings": [],
+    "ready": [
+      "/work/inforge",
+      "/"
+    ],
+    "overflow": 0,
+    "names": [
+      "",
+      "",
+      ""
+    ]
+  }
+]

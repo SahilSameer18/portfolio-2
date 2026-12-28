@@ -18,16 +18,23 @@ declare global {
 }
 
 /** Head-only guard: no-JS/reduced/deep-link pages keep their visible static HTML. */
-export function armHeroIntro() {
+export function armHeroIntro(prepare: () => void) {
   if (location.pathname !== '/' || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const root = document.documentElement;
   root.dataset.heroIntro = 'pending';
+  const observer = new MutationObserver(() => {
+    if (!document.querySelector('[data-hero-ready]')) return;
+    observer.disconnect();
+    prepare();
+  });
+  observer.observe(root, { childList: true, subtree: true });
   window.__portfolioHeroPending = window.setTimeout(() => {
+    observer.disconnect();
     if (root.dataset.heroIntro === 'pending') root.dataset.heroIntro = 'settled';
   }, 3000);
 }
 
-/** Self-contained: serialized immediately after the hero, before its first paint.
+/** Self-contained: passed to the head observer; Hero contains no client-rendered script.
  * Stages the visible portrait, never a global hidden page. No runtime => bounded static fallback.
  */
 export function prepareHeroIntro() {

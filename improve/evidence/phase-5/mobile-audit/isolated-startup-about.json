@@ -1,0 +1,28 @@
+{
+  "startup": {
+    "phase": "settled",
+    "mode": "touch",
+    "heroScripts": 0,
+    "title": "1",
+    "portrait": "none"
+  },
+  "errors": [],
+  "aboutStarts": {
+    "t": 5,
+    "state": "prepared",
+    "filter": "blur(6px)",
+    "clip": "inset(0px 0px 100%)"
+  },
+  "aboutIntermediate": {
+    "t": 352,
+    "state": "running",
+    "filter": "blur(5.1456px)",
+    "clip": "inset(0px 0px 85.7599%)"
+  },
+  "aboutFinal": {
+    "t": 1206,
+    "state": "settled",
+    "filter": "none",
+    "clip": "none"
+  }
+}

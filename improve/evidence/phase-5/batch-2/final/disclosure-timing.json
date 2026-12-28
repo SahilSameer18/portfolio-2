@@ -1,0 +1,30 @@
+{
+  "scope": "Actual signature.css in isolated native-details fixtures, not full Next application",
+  "browser": "installed Microsoft Edge",
+  "results": [
+    {
+      "mode": "desktop 1440x900",
+      "result": "passed",
+      "checks": [
+        "180ms opening, 140ms closing",
+        "120ms icon fade/shrink",
+        "open/close final geometry",
+        "rapid reversal",
+        "reduced motion immediate",
+        "keyboard content/icon immediate"
+      ]
+    },
+    {
+      "mode": "touch 390x844",
+      "result": "passed",
+      "checks": [
+        "180ms opening, 140ms closing",
+        "120ms icon fade/shrink",
+        "open/close final geometry",
+        "rapid reversal",
+        "reduced motion immediate",
+        "keyboard content/icon immediate"
+      ]
+    }
+  ]
+}

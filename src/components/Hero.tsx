@@ -2,7 +2,6 @@ import React from "react";
 import Image from "next/image";
 import { portfolioData } from "../data/portfolioData";
 import { site } from "../config/site";
-import { prepareHeroIntro } from "../hooks/motion/heroBootstrap";
 
 const meta = "text-[12px] font-medium tracking-label";
 
@@ -164,11 +163,7 @@ export const Hero: React.FC = () => {
           </a>
         </div>
       </section>
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `(${prepareHeroIntro.toString()})();`,
-        }}
-      />
+      <span hidden data-hero-ready />
     </>
   );
 };

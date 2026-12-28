@@ -1,5 +1,33 @@
 # Current portfolio handoff
 
+## Latest follow-up — Experience controls checked on the actual page
+
+D040: owner confirms Expertise feels fixed but asks for faster internship controls. Experience now overrides the shared timing: 120ms open / 100ms close / 80ms icon; Expertise retains D039 timing. Both leave-rule and shared-file controls checked on the running Next homepage in desktop and touch emulation: open/close content and icon states pass, sampled scroll position stays stable. [Actual-page results](evidence/phase-5/batch-2/final/experience-timing.json). No new JavaScript or full-suite/build rerun for this CSS-only adjustment.
+
+## Previous refinement — shared disclosure timings
+
+D039: 180ms opening, 140ms closing, ordinary ease-out and 120ms vertical-stroke fade/shrink replace the sluggish shared 280ms/rotating treatment. Native state, rapid reversal and immediate keyboard/reduced behavior preserved. [Focused desktop/touch CSS checks passed](evidence/phase-5/batch-2/final/disclosure-timing.json); isolated real-stylesheet fixtures, not a full application retest. Previous Batch 2 application results remain historical evidence. All uncommitted work reviewed; no commit made.
+
+## Current result — desktop/touch corrections complete through Batch 2
+
+Owner-authorized Batch 1 refinement and Batch 2 implementation are complete and locally verified. Normal touch now has forward/return shared-image transitions, smaller scroll depth and masked heading entries; fine-pointer tilt remains desktop-specific. All flow disclosures and the mobile More panel animate both ways; the file example is shorter with clear step selection. The Work curtain now runs against its product image and leaves the real base visible. Hero script warning removed without changing the opening timeline; image clicks open product websites with a separate enlargement link. Native/modified/keyboard links, history/Back position, no-JS/reduced and failure paths remain usable. The formerly ignored case routes are exposed by a narrow Git-ignore exception.
+
+**One final focused pass: 33 checks passed; build (including TypeScript), lint and diff checks pass.** [Exact results/limits](evidence/phase-5/batch-2/RESULTS.md), [desktop/touch review player](evidence/phase-5/batch-2/review.html), D038. No package, experimental Next flag, later-batch feature, commit/push/deploy or claimed physical-device performance. Owner review of the latest visual refinement remains open; full Phase 5 is not complete. Next: Batch 3 M29/M30 using genuine PrepStack workflow captures under D031. Localhost:3000 retained; temporary 3104 stopped.
+
+Playback follow-up: corrected browser Back's outgoing-case scroll flash by marking the home history entry before departure; hidden cached route elements cannot settle a transition. Latest touch return clip and two passing affected checks are linked in the current results; these overlap the original 33. Final-source build/types/lint pass. Complete walkthroughs are retained as earlier evidence.
+
+## Superseded research/correction checkpoints
+
+## Latest owner steering — report touch/motion defects before more changes
+
+Owner confirms Batch 1 approval, then reopens motion strength/mobile completeness and missing file-journey transitions. Batch 2 remains **in progress**, not accepted/complete. Latest request is to research phone behavior and report first; further animation/design edits paused for that report. [Touch audit and correction order](research/MOBILE_MOTION_AUDIT.md), [observations](evidence/phase-5/mobile-audit/observations.json).
+
+Confirmed in touch-enabled 390×844 / 320×568 / 844×390 emulation: reduced motion off and native transition API available, but zero forward/return transition calls due to desktop-only gates; outer/nested file disclosures and More menu have 0s transitions; opened example is ~884/913/601px tall. No horizontal overflow in these samples. Isolated About wipe-plus-blur works and should be preserved. Latest Hero script was moved into a persistent head bootstrap; the project picture now targets its website with separate enlargement. Reverse/history follow-up source is staged, but the 18 earlier production checks predate those latest edits. Do not reuse them as final acceptance. Narrow Git-ignore exception now exposes existing case page/error route files for version control.
+
+Next: finish latest correctness checks, then the whole disclosure family and a coherent normal-touch motion treatment per the audit. No Batch 3/3D, package install, commit, push or deploy. Owner's localhost:3000 server retained; temporary production server stopped.
+
+**Owner checkpoint:** Batch 1 approved in chat. Batch 2 (M19/M34) is now authorized and in progress: project-to-case continuity while preserving native link behavior, current router, focus/history and static fallbacks. See TASKS for current work. Full Phase 5/device/performance gates remain open.
+
 ## Latest implementation — Motion Batch 1
 
 M27/M24/M28/M26/M32 implemented: reversible InForge/VaultDrive/About depth; hero photo exit after the protected opening; restrained product tilt with fixed links; one small decorative Work boundary curtain; native Experience disclosures with 240ms intrinsic-size transition where supported. Separate depth/tilt/reveal layers avoid transform conflicts. Pointer depth is desktop-only; phone retains a finite Work entry and existing image reveals; reduced/no-JS content remains usable. Existing hero choreography, typography, content and rounded dock preserved.

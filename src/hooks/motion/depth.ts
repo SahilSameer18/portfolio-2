@@ -9,15 +9,16 @@ export function initDepthMotion(mode: MotionMode): () => void {
   const root = document.documentElement;
 
   context.add(() => {
-    if (mode === 'full') {
+    if (mode !== 'reduced') {
       document.querySelectorAll<HTMLElement>('[data-media-depth]').forEach(layer => {
         const frame = layer.closest<HTMLElement>('.product-image-link,.portrait-depth-frame');
         if (!frame) return;
         const direction = layer.dataset.mediaDepth === 'vaultdrive' ? -1 : 1;
-        const distance = () => Math.min(layer.dataset.mediaDepth === 'about' ? 12 : 18, layer.offsetHeight * 0.025);
+        const distance = () => Math.min(mode === 'touch' ? 8 : layer.dataset.mediaDepth === 'about' ? 12 : 24, layer.offsetHeight * (mode === 'touch' ? 0.015 : layer.dataset.mediaDepth === 'about' ? 0.025 : 0.04));
+        const scale = mode === 'touch' ? 1.035 : layer.dataset.mediaDepth === 'about' ? 1.06 : 1.1;
         // Overscan covers the entire travel; the link/frame and image aspect ratio stay fixed.
-        const travel = gsap.fromTo(layer, { scale: 1.06, y: () => -direction * distance() }, {
-          scale: 1.06, y: () => direction * distance(), ease: 'none',
+        const travel = gsap.fromTo(layer, { scale, y: () => -direction * distance() }, {
+          scale, y: () => direction * distance(), ease: 'none',
           scrollTrigger: { trigger: frame, start: 'top bottom', end: 'bottom top', scrub: motion.depthScrub, invalidateOnRefresh: true },
         });
         const onError = () => { travel.scrollTrigger?.kill(); travel.kill(); gsap.set(layer, { clearProps: 'transform' }); };
@@ -26,7 +27,7 @@ export function initDepthMotion(mode: MotionMode): () => void {
         cleanups.push(() => image?.removeEventListener('error', onError));
       });
 
-      document.querySelectorAll<HTMLElement>('[data-media-tilt]').forEach(layer => {
+      if (mode === 'full') document.querySelectorAll<HTMLElement>('[data-media-tilt]').forEach(layer => {
         const frame = layer.closest<HTMLAnchorElement>('.product-image-link');
         if (!frame) return;
         let bounds: DOMRect | undefined;
@@ -64,7 +65,7 @@ export function initDepthMotion(mode: MotionMode): () => void {
           started = true;
           observer.disconnect();
           context.add(() => gsap.to(layer, {
-            y: -18, scale: 1.015, ease: 'none',
+            y: mode === 'touch' ? -10 : -20, scale: mode === 'touch' ? 1.008 : 1.015, ease: 'none',
             scrollTrigger: { trigger: hero, start: 'top top', end: () => `+=${Math.min(innerHeight, hero.offsetHeight) * 0.35}`, scrub: motion.depthScrub, invalidateOnRefresh: true },
           }));
         };
@@ -76,22 +77,25 @@ export function initDepthMotion(mode: MotionMode): () => void {
     }
 
     const work = document.getElementById('work');
+    const stage = work?.querySelector<HTMLElement>('.flagship-gallery .product-image-link');
     const curtain = work?.querySelector<SVGSVGElement>('[data-work-curtain]');
     // Never add an overlay after the reader has already reached this chapter.
-    if (work && curtain && work.getBoundingClientRect().top >= innerHeight && location.hash !== '#work') {
+    if (work && stage && curtain && stage.getBoundingClientRect().top >= innerHeight) {
       let entry: gsap.core.Tween | undefined;
       const settle = () => {
         entry?.kill(); trigger?.kill();
         curtain.dataset.curtainState = 'settled';
         gsap.set(curtain, { display: 'none' });
       };
-      gsap.set(curtain, { display: 'block', scaleY: 1, transformOrigin: 'top' });
+      gsap.set(curtain, { display: 'block', xPercent: 0 });
       curtain.dataset.curtainState = 'prepared';
-      const trigger = ScrollTrigger.create({ trigger: work, start: 'top 90%', once: true, onEnter: () => {
+      const trigger = ScrollTrigger.create({ trigger: stage, start: 'top 85%', once: true, onEnter: () => {
         curtain.dataset.curtainState = 'running';
-        context.add(() => { entry = gsap.to(curtain, { scaleY: 0, duration: mode === 'touch' ? motion.heading : motion.image, ease: 'power3.inOut', onComplete: settle }); });
+        context.add(() => { entry = gsap.to(curtain, { xPercent: 105, duration: mode === 'touch' ? 0.75 : 0.9, ease: 'power3.inOut', onComplete: settle }); });
       } });
-      const onFocus = (event: FocusEvent) => { if (event.target instanceof Node && work.contains(event.target)) settle(); };
+      const onFocus = (event: FocusEvent) => {
+        if (event.target instanceof Element && work.contains(event.target) && (stage.contains(event.target) || event.target.closest('a[href^="/work/"]'))) settle();
+      };
       const onVisibility = () => { if (document.hidden) settle(); };
       document.addEventListener('focusin', onFocus);
       document.addEventListener('visibilitychange', onVisibility);

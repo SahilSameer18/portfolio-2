@@ -1,0 +1,109 @@
+{
+  "url": "http://localhost:3000",
+  "browser": "159.0.4402.78",
+  "conditions": "touch-enabled mobile Chromium emulation; no-preference; current uncommitted follow-up code",
+  "observations": [
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "touch",
+      "reduced": false,
+      "coarse": true,
+      "hover": false,
+      "nativeTransition": true,
+      "horizontalOverflow": 0,
+      "journey": {
+        "open": true,
+        "height": 883.96875,
+        "duration": "0s",
+        "contentVisibility": "visible"
+      },
+      "nestedFlow": {
+        "open": true,
+        "duration": "0s"
+      },
+      "menu": {
+        "open": true,
+        "duration": "0s",
+        "panelDuration": "0s"
+      },
+      "aboutMid": {
+        "filter": "none",
+        "clip": "none"
+      },
+      "depth": "none",
+      "imageDestination": "https://inforge-s.vercel.app/",
+      "forwardTransitionCalls": 0,
+      "returnTransitionCalls": 0,
+      "warnings": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "mode": "touch",
+      "reduced": false,
+      "coarse": true,
+      "hover": false,
+      "nativeTransition": true,
+      "horizontalOverflow": 0,
+      "journey": {
+        "open": true,
+        "height": 912.859375,
+        "duration": "0s",
+        "contentVisibility": "visible"
+      },
+      "nestedFlow": {
+        "open": true,
+        "duration": "0s"
+      },
+      "menu": {
+        "open": true,
+        "duration": "0s",
+        "panelDuration": "0s"
+      },
+      "aboutMid": {
+        "filter": "blur(5.9038px)",
+        "clip": "inset(0px 0px 98.3968%)"
+      },
+      "depth": "none",
+      "imageDestination": "https://inforge-s.vercel.app/",
+      "forwardTransitionCalls": 0,
+      "returnTransitionCalls": 0,
+      "warnings": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "mode": "touch",
+      "reduced": false,
+      "coarse": true,
+      "hover": false,
+      "nativeTransition": true,
+      "horizontalOverflow": 0,
+      "journey": {
+        "open": true,
+        "height": 600.734375,
+        "duration": "0s",
+        "contentVisibility": "visible"
+      },
+      "nestedFlow": {
+        "open": true,
+        "duration": "0s"
+      },
+      "menu": {
+        "open": true,
+        "duration": "0s",
+        "panelDuration": "0s"
+      },
+      "aboutMid": {
+        "filter": "blur(5.9038px)",
+        "clip": "inset(0px 0px 98.3968%)"
+      },
+      "depth": "none",
+      "imageDestination": "https://inforge-s.vercel.app/",
+      "forwardTransitionCalls": 0,
+      "returnTransitionCalls": 0,
+      "warnings": []
+    }
+  ]
+}

@@ -4,7 +4,8 @@ import './globals.css';
 import './signature.css';
 import { IS_PRODUCTION, SITE_URL, site } from '../config/site';
 import { JsonLd } from '../components/JsonLd';
-import { armHeroIntro } from '../hooks/motion/heroBootstrap';
+import { armHeroIntro, prepareHeroIntro } from '../hooks/motion/heroBootstrap';
+import { CaseTransitionController } from '../components/CaseTransitionController';
 
 const heroName = localFont({
   src: '../../public/fonts/barlow/barlow-condensed-800-latin.woff2',
@@ -107,9 +108,10 @@ export default function RootLayout({
       className={`${heroName.variable} ${bodoniModa.variable} ${newsreader.variable} ${courierPrime.variable}`}
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: `(${armHeroIntro.toString()})();` }} />
+        <script dangerouslySetInnerHTML={{ __html: `(${armHeroIntro.toString()})(${prepareHeroIntro.toString()});` }} />
       </head>
       <body>
+        <CaseTransitionController />
         <JsonLd />
         {children}
       </body>

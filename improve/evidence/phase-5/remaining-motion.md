@@ -1,5 +1,7 @@
 # Phase 5 remaining motion audit
 
+**Scope update D035:** Owner subsequently requested research and implementation of every supplied entry. [Cinematic completion queue](../../PHASE_5.md#owner-requested-cinematic-completion-queue-d035) and [research/briefs](../../research/MOTION_BENCHMARK_AND_UPGRADE_RECOMMENDATIONS.md) now track all 12 rows / 13 motion IDs. Below is the historical implementation-state audit: “off” means absent at that checkpoint, not excluded from the requested future work. Genuine assets, original hero protection and performance/fallback gates remain.
+
 Authority: V5 §7.7/§7.10, [Phase 5 plan](../../PHASE_5.md), owner-approved core/flagship sequencing D031. This is a source/plan comparison, not a visual acceptance certificate. The earlier core register used “optional” too broadly for M27. Full Phase 5 is not complete.
 
 ## Unfinished required or evidence-gated work

@@ -1,5 +1,11 @@
 # Current portfolio handoff
 
+## Latest research — cinematic motion gap and complete requested queue
+
+Owner requested award-level portfolio/studio/product-motion research and asked whether every supplied effect will be implemented. [Benchmark and recommendations](research/MOTION_BENCHMARK_AND_UPGRADE_RECOMMENDATIONS.md) compares the current running desktop/phone chapters with V5 and primary creator/studio sources. [Reference notes](research/award-motion-reference-notes.md) distinguish verified award records from maker descriptions and untested live performance. Current source/visual inspection supports the owner's concern: repeated short entrances, static product scenes, weak chapter continuity and missing planned depth/storytelling. This is not an independently measured percentile rating.
+
+All 12 supplied table rows / 13 motion IDs are explicit implementation goals (D035), including previously conditional 3D/shader experiments; none may silently disappear behind an optional label. Proposed execution: unblocked depth/reveal/disclosure craft → case continuity → qualified PrepStack DOM story → 3D pilot → technical/closing/shader prototypes. D031's genuine-capture sequence, original hero protection, eight phases and performance/fallback gates remain. No application/dependency changes or new acceptance-suite pass in this research session. Next: implement the unblocked motion batch against the existing storyboards, recording actual moving results; genuine E01–E03 collection remains necessary for the full flagship.
+
 ## Current correction — hero/media and hybrid sidebar
 
 Reproduced the hero text flash and empty PrepStack frame. Startup now arms in the head before streamed hero markup, with a local bounded/no-JS/reduced/hash fallback; prepared text is staged with the portrait. Product images keep readable pixels and no longer wait for decode before their finishing wipe. Compared About directly with local `main` (`07f98b8`): its original reveal is a 0.95s top-to-bottom wipe, not a blur animation. Restored that wipe; the owner's subsequent request adds 6px → 0 blur over the same 0.95s. Current approved About layout/photo remain.

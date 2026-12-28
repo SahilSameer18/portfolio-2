@@ -1,0 +1,281 @@
+{
+  "url": "http://localhost:3000",
+  "browser": "159.0.4402.78",
+  "conditions": "normal motion; section jumps and 1.1s settles, not continuous pacing or physical-device measurement",
+  "observations": [
+    {
+      "id": "home",
+      "width": 1440,
+      "height": 983,
+      "headings": [
+        "Backend-first full-stack developer.APIs, data, and AI that behave."
+      ],
+      "media": [
+        {
+          "rect": {
+            "x": 535.828125,
+            "y": 293.234375,
+            "width": 509.765625,
+            "height": 570,
+            "top": 293.234375,
+            "right": 1045.59375,
+            "bottom": 863.234375,
+            "left": 535.828125
+          }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "width": 1440,
+      "height": 2819,
+      "headings": [
+        "Useful products.Considered engineering.",
+        "PrepStack",
+        "InForge",
+        "VaultDrive"
+      ],
+      "media": [
+        {
+          "state": "settled",
+          "rect": {
+            "x": 104,
+            "y": 739.4375,
+            "width": 1260,
+            "height": 804.484375,
+            "top": 739.4375,
+            "right": 1364,
+            "bottom": 1543.921875,
+            "left": 104
+          }
+        },
+        {
+          "state": "prepared",
+          "rect": {
+            "x": 666.328125,
+            "y": 1761.40625,
+            "width": 697.65625,
+            "height": 473.265625,
+            "top": 1761.40625,
+            "right": 1363.984375,
+            "bottom": 2234.671875,
+            "left": 666.328125
+          }
+        },
+        {
+          "state": "prepared",
+          "rect": {
+            "x": 104,
+            "y": 2314.671875,
+            "width": 697.65625,
+            "height": 473.03125,
+            "top": 2314.671875,
+            "right": 801.65625,
+            "bottom": 2787.703125,
+            "left": 104
+          }
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "width": 1440,
+      "height": 1106,
+      "headings": [
+        "The rules behindeveryday work.",
+        "Full Stack Intern",
+        "Leave approval rules",
+        "Shared file handling"
+      ],
+      "media": []
+    },
+    {
+      "id": "skills",
+      "width": 1440,
+      "height": 1097,
+      "headings": [
+        "The system behindthe screen.",
+        "Languages",
+        "Backend & APIs",
+        "Databases & Caching",
+        "Auth & Security",
+        "Queues & Real-time",
+        "AI Features",
+        "Frontend",
+        "Tools & Deployment",
+        "A file’s journey"
+      ],
+      "media": []
+    },
+    {
+      "id": "about",
+      "width": 1440,
+      "height": 1436,
+      "headings": [
+        "Thoughtful systems.Human purpose.",
+        "Education"
+      ],
+      "media": [
+        {
+          "state": "settled",
+          "rect": {
+            "x": 731.703125,
+            "y": 196.65625,
+            "width": 632.296875,
+            "height": 808.09375,
+            "top": 196.65625,
+            "right": 1364,
+            "bottom": 1004.75,
+            "left": 731.703125
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "width": 1440,
+      "height": 884,
+      "headings": [
+        "Let’s buildsomething useful."
+      ],
+      "media": []
+    },
+    {
+      "id": "home",
+      "width": 390,
+      "height": 1230,
+      "headings": [
+        "Backend-first full-stack developer.APIs, data, and AI that behave."
+      ],
+      "media": [
+        {
+          "rect": {
+            "x": 78.3125,
+            "y": 186.203125,
+            "width": 288.296875,
+            "height": 460,
+            "top": 186.203125,
+            "right": 366.609375,
+            "bottom": 646.203125,
+            "left": 78.3125
+          }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "width": 390,
+      "height": 2833,
+      "headings": [
+        "Useful products.Considered engineering.",
+        "PrepStack",
+        "InForge",
+        "VaultDrive"
+      ],
+      "media": [
+        {
+          "state": "prepared",
+          "rect": {
+            "x": 20,
+            "y": 812.734375,
+            "width": 350,
+            "height": 293.4375,
+            "top": 812.734375,
+            "right": 370,
+            "bottom": 1106.171875,
+            "left": 20
+          }
+        },
+        {
+          "state": "prepared",
+          "rect": {
+            "x": 20,
+            "y": 1900.546875,
+            "width": 350,
+            "height": 255.75,
+            "top": 1900.546875,
+            "right": 370,
+            "bottom": 2156.296875,
+            "left": 20
+          }
+        },
+        {
+          "state": "prepared",
+          "rect": {
+            "x": 20,
+            "y": 2548.390625,
+            "width": 350,
+            "height": 284.75,
+            "top": 2548.390625,
+            "right": 370,
+            "bottom": 2833.140625,
+            "left": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "width": 390,
+      "height": 1487,
+      "headings": [
+        "The rules behindeveryday work.",
+        "Full Stack Intern",
+        "Leave approval rules",
+        "Shared file handling"
+      ],
+      "media": []
+    },
+    {
+      "id": "skills",
+      "width": 390,
+      "height": 1662,
+      "headings": [
+        "The system behindthe screen.",
+        "Languages",
+        "Backend & APIs",
+        "Databases & Caching",
+        "Auth & Security",
+        "Queues & Real-time",
+        "AI Features",
+        "Frontend",
+        "Tools & Deployment",
+        "A file’s journey"
+      ],
+      "media": []
+    },
+    {
+      "id": "about",
+      "width": 390,
+      "height": 1969,
+      "headings": [
+        "Thoughtful systems.Human purpose.",
+        "Education"
+      ],
+      "media": [
+        {
+          "state": "settled",
+          "rect": {
+            "x": 0,
+            "y": 316.078125,
+            "width": 390,
+            "height": 513.09375,
+            "top": 316.078125,
+            "right": 390,
+            "bottom": 829.171875,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "width": 390,
+      "height": 848,
+      "headings": [
+        "Let’s buildsomething useful."
+      ],
+      "media": []
+    }
+  ]
+}

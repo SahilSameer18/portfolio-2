@@ -1,5 +1,19 @@
 # Phase 5 — Motion implementation plan
 
+## Owner-requested cinematic completion queue (D035)
+
+[Researched comparison and implementation briefs](research/MOTION_BENCHMARK_AND_UPGRADE_RECOMMENDATIONS.md) supplements V5/V3. Owner requests every entry in the supplied remaining-effects table: all 12 rows / 13 IDs stay tracked for implementation, including previously conditional experiments. Current visual ambition has not been met by the core milestone. No new creative direction, master-plan replacement, application work or dependency installation occurred in this research pass.
+
+| Batch | IDs and intended output | Existing constraints |
+|---|---|---|
+| Unblocked craft | M27 media parallax, M24 post-intro hero exit, M28 controlled tilt, M26 one boundary motif, M32 smooth disclosures; coordinate existing heading/group choreography. | Reuse installed tools; preserve original hero entrance, fixed targets, readable UI and current approved type/layout. Record actual moving sequences, not only settled screenshots. |
+| Case continuity | M19/M34 image-to-case transition. | Prototype within current router; preserve URLs/history/focus and immediate static alternatives. No router/library replacement inferred. |
+| Flagship DOM story | M29/M30 bounded PrepStack pin/scrub and genuine workflow sequence. | D031/E01–E03 gate still applies. Collect qualified assets through the existing Phase 6 evidence queue; no fabricated success screens or stale public poster presented as a workflow. |
+| Flagship 3D | M21 same story with restrained screen/camera depth. | Follow DOM acceptance; explain/verify packages before installation, preserve V5 budgets and fallback gates. |
+| Advanced prototypes | M22 technical cutaway, M23 coherent closing atmosphere, M35 restrained decorative velocity shader. | All remain explicit work, not silently omitted. Preserve eight skills/compact example; one active Canvas, semantic alternatives, no shader on readable product/text. Revise failed effects transparently; implementation does not imply universal device enablement. |
+
+Implementation/prototype status is separate from production enablement and owner/device acceptance. The following older conditional-off/core status statements are historical where superseded by this newly requested completion queue. V5 and the eight-phase roadmap remain authoritative; this supplement does not claim the new work is complete.
+
 **Current correction to the earlier status:** visual defects reopened after owner review; [focused correction results](evidence/phase-5/reveal-corrections/RESULTS.md) supersede the earlier blur-only About claim. Owner now requests original main wipe plus blur and a blended rounded sidebar. [Remaining-effects audit](evidence/phase-5/remaining-motion.md) records mandatory M27 as unfinished despite its earlier optional label. Core implementation exists, but full Phase 5 is incomplete; P5-04/05 and owner/device/performance gates remain open. Preserve the historical milestone below rather than treating it as final acceptance.
 
 Status: **Core implemented; local checks passed; owner review pending**. Owner: Codex. Checkpoint: `4958179`, clean `redesign` branch. Authority: [V5 Phase 5 / §7](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#phase-5--cinematic-motion-scroll-storytelling-and-interactive-experience-system), V3 detailed specification, [existing M01–M35 cards](design/motion-storyboard.md), owner refinements D028–D032.

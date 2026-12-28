@@ -18,7 +18,7 @@ export function createReveals(mode: MotionMode) {
       if (record.isIntersecting && !entry.running) {
         entry.running = true;
         context.add(entry.play);
-      } else if (!record.isIntersecting && entry.running) entry.finish();
+      } else if (!record.isIntersecting && entry.running && (record.boundingClientRect.bottom <= 0 || record.boundingClientRect.top >= innerHeight)) entry.finish();
     }
   }, { threshold: 0.05, rootMargin: '0px 0px -6% 0px' });
 
@@ -28,7 +28,7 @@ export function createReveals(mode: MotionMode) {
     let animated: Element[] = [element];
     const kind = element.dataset.motion;
     const image = kind === 'media' ? element.querySelector<HTMLImageElement>('img') : null;
-    const blur = element.dataset.reveal === 'blur';
+    const portrait = element.dataset.reveal === 'portrait-wipe';
     let finished = false;
     const finish = () => {
       if (finished) return;
@@ -56,11 +56,11 @@ export function createReveals(mode: MotionMode) {
           context.add(() => {
             element.dataset.mediaReveal = 'running';
             animation = gsap.timeline({ onComplete: finish });
-            animation.to(image, { ...(blur ? { filter: 'blur(0px)' } : { clipPath: 'inset(0 0 0% 0)' }), duration: light ? 0.3 : motion.image, ease: 'power3.inOut' });
+            animation.to(image, { clipPath: 'inset(0 0 0% 0)', ...(portrait ? { filter: 'blur(0px)' } : {}), duration: portrait ? 0.95 : motion.image, ease: 'power3.inOut' });
           });
         };
-        // Let the existing blur placeholder remain until real pixels can be decoded.
-        void image.decode().then(reveal, finish);
+        // Match main's viewport-triggered wipe; next/image owns its loading placeholder.
+        reveal();
         return;
       }
       animation = gsap.timeline({ onComplete: finish });
@@ -107,7 +107,8 @@ export function createReveals(mode: MotionMode) {
       }
       animated = [image];
       element.dataset.mediaReveal = 'prepared';
-      context.add(() => gsap.set(image, blur ? { filter: 'blur(6px)' } : { clipPath: 'inset(0 0 100% 0)' }));
+      // About preserves main's full wipe; product captures keep readable initial pixels.
+      context.add(() => gsap.set(image, { clipPath: portrait ? 'inset(0 0 100% 0)' : 'inset(0 0 12% 0)', ...(portrait ? { filter: 'blur(6px)' } : {}) }));
     }
     entries.set(element, { play, finish, running: false });
     observer.observe(element);

@@ -13,7 +13,18 @@ export interface HeroBootstrap {
 declare global {
   interface Window {
     __portfolioHeroIntro?: HeroBootstrap;
+    __portfolioHeroPending?: number;
   }
+}
+
+/** Head-only guard: no-JS/reduced/deep-link pages keep their visible static HTML. */
+export function armHeroIntro() {
+  if (location.pathname !== '/' || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const root = document.documentElement;
+  root.dataset.heroIntro = 'pending';
+  window.__portfolioHeroPending = window.setTimeout(() => {
+    if (root.dataset.heroIntro === 'pending') root.dataset.heroIntro = 'settled';
+  }, 3000);
 }
 
 /** Self-contained: serialized immediately after the hero, before its first paint.
@@ -28,11 +39,14 @@ export function prepareHeroIntro() {
     !fig ||
     !image ||
     window.__portfolioHeroIntro ||
+    root.dataset.heroIntro === 'settled' ||
     location.hash ||
     scrollY > 0 ||
     reduced.matches
-  )
+  ) {
+    if (root.dataset.heroIntro === 'pending') root.dataset.heroIntro = 'settled';
     return;
+  }
   const properties = [
     "--hero-start-x",
     "--hero-start-y",
@@ -72,6 +86,7 @@ export function prepareHeroIntro() {
   root.style.setProperty(properties[2], String(frame.k));
   root.style.setProperty(properties[3], frame.open);
   root.dataset.heroIntro = "prepared";
+  clearTimeout(window.__portfolioHeroPending);
   const events = ["wheel", "touchmove", "keydown", "pointerdown", "focusin"];
   const release = () => {
     clearTimeout(deadline);

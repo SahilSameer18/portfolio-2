@@ -1,0 +1,1040 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/image-startup.spec.ts",
+      "tests/e2e/motion.spec.ts",
+      "--project=chromium"
+    ],
+    "configFile": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\playwright.config.ts",
+    "rootDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/sahilsameer/Desktop/portfolio-2/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/sahilsameer/Desktop/portfolio-2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3104",
+          "reducedMotion": "reduce",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "msedge"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "image-startup.spec.ts",
+      "file": "image-startup.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "hero first paint does not rewind or disappear at 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3850,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:15.214Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "startup-frames",
+                      "contentType": "application/json",
+                      "body": "W3sicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS45NTk4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuOTM4OH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjkwNDF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS45MDQxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuODgxNX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjg2Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjg1MzF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS44NDM4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuODI2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuODAzNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjc4MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjc1NX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjczODF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS43MTgzfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNjk3NX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjY4NTV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS42NTA1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNjMyMX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjYwNDh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS41ODV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS41NjQ0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNTM0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNDk2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNDY1MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjM4NTR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4zODU0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMzU5M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjM0Njd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4zMjQ4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMzEwN30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjI5NDh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4yODE2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMjY0Nn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjI1MjR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4yMzY2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMjIzM30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjIxMDZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4xOTY2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMTg4Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjE3Mzd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4xNjE1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMTQ0Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjEzMjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4xMjA2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMTEyMn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjEwMn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjA5NDV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wODczfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDc5Nn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjA3NTF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wNjczfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDU5M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjA1NDF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wNDcyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDQxNX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAzNjN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMzA1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDI3Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAyMzN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMTk0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDE2N30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAxMTl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMTE5fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDA5NX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwNjN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDU1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDA0NX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwMzd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDI4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAyM30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwMTZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDEyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAwOH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwMDZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAwMn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwMDF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDAxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfV0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-3e7d60da662b744da136",
+          "file": "image-startup.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "hero first paint does not rewind or disappear at 390px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3385,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:19.729Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "startup-frames",
+                      "contentType": "application/json",
+                      "body": "W3sicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJwcmVwYXJlZCIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNDN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjA0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjYwNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY2MDN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NjAyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NTk3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjU5M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY1ODh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NTcyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjU3Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY1NjV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NTUzfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjU0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjUyNX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY1MDd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NDg3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjQ2NH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjY0Mzh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42NDA5fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjM3M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjYzMzh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42MzA1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNjI2M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjYyMDN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42MTZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42MDl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi42MDl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi41OTk0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNTkyN30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjU4NTZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi41NzU3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNTY5OH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjU0NjV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi41NDY1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNTMyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNTIyN30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjUwNjN9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi40OTU4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNDg2N30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjQ3MzV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi40NTk1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuNDQ0OX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjQyOTd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi40MTM3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMzk3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMzgyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMzY0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMzQ1MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjMyNTR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi4zMDV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi4yODM3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMjYxNn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjIzMn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjIwNDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi4xNzU3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMTQ5Nn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjEzMDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi4xMDI3fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjIuMDc4M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoyLjA1MzF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6Mi4wMjI4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuOTk2fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuOTYzOX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjkzMDd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS44OTY1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuODYxM30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjgxOTh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS43ODl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS43NTR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS43MjAxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNjg3M30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjY1NTR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS42MjQ1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNTk0N30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjU2NTh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS41Mzc4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNTEwOH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjQ4NDd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS40NTk1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuNDM1Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjQxNTF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4zNzk4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMzc5OH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjM0OTV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4zMjkzfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMzA5OX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjI5MTJ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4yNzM0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMjU2Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjIzOTh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4yMjQxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMjA5Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjE5NDl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4xODEyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMTY4Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjE1NTl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4xNDU4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMTM0Nn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjEyNH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjExMzl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4xMDQ0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDk1NX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjA4NzF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wNzkyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDcxN30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjA2NDh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wNTgzfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDUyM30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjA0Njd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wNDE1fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDM3NH0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAzMjl9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMjg4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDI1MX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAyMTd9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMTgyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDE1OX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAxMzR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMTEyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDA5Mn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwNzV9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDZ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDQ4fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAzN30seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwMjh9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDJ9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDE0fSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAwNn0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxLjAwMDR9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MS4wMDAyfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjEuMDAwMX0seyJwaGFzZSI6InJ1bm5pbmciLCJvcGFjaXR5IjoiMSIsInNjYWxlIjoxfSx7InBoYXNlIjoicnVubmluZyIsIm9wYWNpdHkiOiIxIiwic2NhbGUiOjF9LHsicGhhc2UiOiJydW5uaW5nIiwib3BhY2l0eSI6IjEiLCJzY2FsZSI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-24cd3775c3069190546a",
+          "file": "image-startup.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "missing application JavaScript releases the prepared photo to static content",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3683,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:23.120Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-b6a5b71461c7082b3cdc",
+          "file": "image-startup.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "hero control interaction settles the opening before native navigation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1459,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:26.808Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-b9587653a9e4737a071d",
+          "file": "image-startup.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "project wipe is prepared offscreen and never masks its caption or link wrapper",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2426,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:28.272Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-0f5a3f6e48656d625b0b",
+          "file": "image-startup.spec.ts",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "About photo stays visible during loading and returns from blur to sharp",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3191,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:30.703Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-22c8f9aab69a5c2d4e4f",
+          "file": "image-startup.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "direct About entry never hides an image already on screen",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1248,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:33.899Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-684126af003df367c972",
+          "file": "image-startup.spec.ts",
+          "line": 95,
+          "column": 1
+        },
+        {
+          "title": "hero background name cannot flash while the runtime is loading",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5122,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:35.154Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-8bc03aa355f7d1221da0",
+          "file": "image-startup.spec.ts",
+          "line": 105,
+          "column": 1
+        },
+        {
+          "title": "phone About blur stays gradual rather than snapping sharp",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1969,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:40.280Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "840374fa9416c1563dc2-56ce6479c4ed20585c60",
+          "file": "image-startup.spec.ts",
+          "line": 119,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "motion.spec.ts",
+      "file": "motion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "development StrictMode does not consume offscreen reveals during setup cleanup",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1924,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:42.277Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-764358fb88d858e37c3d",
+          "file": "motion.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "live modes remove pointer effects and leave no hidden/split content",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 354,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:25:3",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 14,
+                      "line": 5
+                    },
+                    "snippet": " \u001b[90m 3 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m full(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m) {\n \u001b[90m 4 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'no-preference'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/#home'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'html'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-motion-mode'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'full'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 14,
+                        "line": 5
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n\n  3 | async function full(page: Page) {\n  4 |   await page.emulateMedia({ reducedMotion: 'no-preference' });\n> 5 |   await page.goto('/#home');\n    |              ^\n  6 |   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');\n  7 |   await page.evaluate(() => document.fonts.ready);\n  8 | }\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:25:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:44.207Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-live-modes-remove-p-3f52f-ave-no-hidden-split-content-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-live-modes-remove-p-3f52f-ave-no-hidden-split-content-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-live-modes-remove-p-3f52f-ave-no-hidden-split-content-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 14,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-f8fb5ae16c23caad850a",
+          "file": "motion.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "headings reveal once, reflow restores markup and closing keeps contact usable",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 568,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:43:3",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 14,
+                      "line": 5
+                    },
+                    "snippet": " \u001b[90m 3 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m full(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m) {\n \u001b[90m 4 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'no-preference'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/#home'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'html'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-motion-mode'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'full'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 14,
+                        "line": 5
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n\n  3 | async function full(page: Page) {\n  4 |   await page.emulateMedia({ reducedMotion: 'no-preference' });\n> 5 |   await page.goto('/#home');\n    |              ^\n  6 |   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');\n  7 |   await page.evaluate(() => document.fonts.ready);\n  8 | }\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:43:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:45.427Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-headings-reveal-onc-bb1c5-losing-keeps-contact-usable-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-headings-reveal-onc-bb1c5-losing-keeps-contact-usable-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-headings-reveal-onc-bb1c5-losing-keeps-contact-usable-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 14,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-cd5901328a8f26778efa",
+          "file": "motion.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "magnetic inner arrows keep link bounds stable and nested cursor state does not flicker",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 597,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:59:3",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 14,
+                      "line": 5
+                    },
+                    "snippet": " \u001b[90m 3 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m full(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m) {\n \u001b[90m 4 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'no-preference'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/#home'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'html'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-motion-mode'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'full'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 14,
+                        "line": 5
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n\n  3 | async function full(page: Page) {\n  4 |   await page.emulateMedia({ reducedMotion: 'no-preference' });\n> 5 |   await page.goto('/#home');\n    |              ^\n  6 |   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');\n  7 |   await page.evaluate(() => document.fonts.ready);\n  8 | }\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:59:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:47.793Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-magnetic-inner-arro-dae60-rsor-state-does-not-flicker-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-magnetic-inner-arro-dae60-rsor-state-does-not-flicker-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-magnetic-inner-arro-dae60-rsor-state-does-not-flicker-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 14,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-f69ed562ef55ce2fcf4e",
+          "file": "motion.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "native progress and route re-entry clean owned motion without pin or canvas",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1330,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:75:3",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 14,
+                      "line": 5
+                    },
+                    "snippet": " \u001b[90m 3 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m full(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m) {\n \u001b[90m 4 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'no-preference'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/#home'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'html'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-motion-mode'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'full'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 14,
+                        "line": 5
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#home\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#home\", waiting until \"load\"\u001b[22m\n\n\n  3 | async function full(page: Page) {\n  4 |   await page.emulateMedia({ reducedMotion: 'no-preference' });\n> 5 |   await page.goto('/#home');\n    |              ^\n  6 |   await expect(page.locator('html')).toHaveAttribute('data-motion-mode', 'full');\n  7 |   await page.evaluate(() => document.fonts.ready);\n  8 | }\n    at full (C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:5:14)\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:75:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:49.878Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-native-progress-and-583c8-otion-without-pin-or-canvas-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-native-progress-and-583c8-otion-without-pin-or-canvas-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-native-progress-and-583c8-otion-without-pin-or-canvas-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 14,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-b16c445a84c2c0f9fc9e",
+          "file": "motion.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "delayed or failed hero resources never leave essential content hidden",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1353,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/\", waiting until \"load\"\u001b[22m\n\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:93:14",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 14,
+                      "line": 93
+                    },
+                    "snippet": " \u001b[90m 91 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ reducedMotion\u001b[33m:\u001b[39m \u001b[32m'no-preference'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 92 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mroute(\u001b[32m'**/*'\u001b[39m\u001b[33m,\u001b[39m route \u001b[33m=>\u001b[39m [\u001b[32m'image'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'font'\u001b[39m]\u001b[33m.\u001b[39mincludes(route\u001b[33m.\u001b[39mrequest()\u001b[33m.\u001b[39mresourceType()) \u001b[33m?\u001b[39m route\u001b[33m.\u001b[39mabort() \u001b[33m:\u001b[39m route\u001b[33m.\u001b[39mcontinue())\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 93 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 94 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'html'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveClass(\u001b[35m/intro/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 95 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'View work'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'opacity'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 96 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'opacity'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 14,
+                        "line": 93
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/\", waiting until \"load\"\u001b[22m\n\n\n  91 |   await page.emulateMedia({ reducedMotion: 'no-preference' });\n  92 |   await page.route('**/*', route => ['image','font'].includes(route.request().resourceType()) ? route.abort() : route.continue());\n> 93 |   await page.goto('/');\n     |              ^\n  94 |   await expect(page.locator('html')).not.toHaveClass(/intro/, { timeout: 5000 });\n  95 |   await expect(page.getByRole('link', { name: 'View work', exact: true })).toHaveCSS('opacity', '1');\n  96 |   await expect(page.locator('h1')).toHaveCSS('opacity', '1');\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:93:14"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:53.175Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-delayed-or-failed-h-e4952-ve-essential-content-hidden-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-delayed-or-failed-h-e4952-ve-essential-content-hidden-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-delayed-or-failed-h-e4952-ve-essential-content-hidden-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 14,
+                    "line": 93
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-d1ce3771014608ba8a6e",
+          "file": "motion.spec.ts",
+          "line": 90,
+          "column": 1
+        },
+        {
+          "title": "keyboard interrupts opening and visible frame timings can be recorded",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1191,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/\", waiting until \"load\"\u001b[22m\n\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:106:14",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 14,
+                      "line": 106
+                    },
+                    "snippet": " \u001b[90m 104 |\u001b[39m   \u001b[36mconst\u001b[39m errors\u001b[33m:\u001b[39m string[] \u001b[33m=\u001b[39m []\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m   page\u001b[33m.\u001b[39mon(\u001b[32m'pageerror'\u001b[39m\u001b[33m,\u001b[39m error \u001b[33m=>\u001b[39m errors\u001b[33m.\u001b[39mpush(error\u001b[33m.\u001b[39mmessage))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 106 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 107 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 108 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'html'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveClass(\u001b[35m/intro/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 109 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'opacity'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 14,
+                        "line": 106
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/\", waiting until \"load\"\u001b[22m\n\n\n  104 |   const errors: string[] = [];\n  105 |   page.on('pageerror', error => errors.push(error.message));\n> 106 |   await page.goto('/');\n      |              ^\n  107 |   await page.keyboard.press('Escape');\n  108 |   await expect(page.locator('html')).not.toHaveClass(/intro/);\n  109 |   await expect(page.locator('h1')).toHaveCSS('opacity', '1');\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:106:14"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:08:57.125Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-keyboard-interrupts-46c2d-ame-timings-can-be-recorded-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-keyboard-interrupts-46c2d-ame-timings-can-be-recorded-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-keyboard-interrupts-46c2d-ame-timings-can-be-recorded-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 14,
+                    "line": 106
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-a6611576c00349076782",
+          "file": "motion.spec.ts",
+          "line": 102,
+          "column": 1
+        },
+        {
+          "title": "opaque theme and hover pairs retain contrast across decorative fill samples",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 929,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#contact\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#contact\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#contact\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#contact\", waiting until \"load\"\u001b[22m\n\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:127:16",
+                    "location": {
+                      "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                      "column": 16,
+                      "line": 127
+                    },
+                    "snippet": " \u001b[90m 125 |\u001b[39m   \u001b[36mconst\u001b[39m measurements\u001b[33m:\u001b[39m unknown[] \u001b[33m=\u001b[39m []\u001b[33m;\u001b[39m\n \u001b[90m 126 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m path \u001b[36mof\u001b[39m [\u001b[32m'/#contact'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'/missing-motion-check'\u001b[39m]) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 127 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(path)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 128 |\u001b[39m     \u001b[36mconst\u001b[39m button \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.signature-button'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m     \u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mhover()\u001b[33m;\u001b[39m\n \u001b[90m 130 |\u001b[39m     \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m progress \u001b[36mof\u001b[39m [\u001b[35m0\u001b[39m\u001b[33m,\u001b[39m\u001b[35m25\u001b[39m\u001b[33m,\u001b[39m\u001b[35m50\u001b[39m\u001b[33m,\u001b[39m\u001b[35m75\u001b[39m\u001b[33m,\u001b[39m\u001b[35m100\u001b[39m]) {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                        "column": 16,
+                        "line": 127
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3104/#contact\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3104/#contact\", waiting until \"load\"\u001b[22m\n\n\n  125 |   const measurements: unknown[] = [];\n  126 |   for (const path of ['/#contact', '/missing-motion-check']) {\n> 127 |     await page.goto(path);\n      |                ^\n  128 |     const button = page.locator('.signature-button').first();\n  129 |     await button.hover();\n  130 |     for (const progress of [0,25,50,75,100]) {\n    at C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts:127:16"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T09:09:00.652Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-opaque-theme-and-ho-fbb41-oss-decorative-fill-samples-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-opaque-theme-and-ho-fbb41-oss-decorative-fill-samples-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\test-results\\artifacts\\motion-opaque-theme-and-ho-fbb41-oss-decorative-fill-samples-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sahilsameer\\Desktop\\portfolio-2\\tests\\e2e\\motion.spec.ts",
+                    "column": 16,
+                    "line": 127
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "472f259022e25a651642-370cd718de410bf3fd8d",
+          "file": "motion.spec.ts",
+          "line": 123,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-28T09:08:14.776Z",
+    "duration": 47964.668,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

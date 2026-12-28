@@ -1,5 +1,7 @@
 # Phase 5 — Motion implementation plan
 
+**Current correction to the earlier status:** visual defects reopened after owner review; [focused correction results](evidence/phase-5/reveal-corrections/RESULTS.md) supersede the earlier blur-only About claim. Owner now requests original main wipe plus blur and a blended rounded sidebar. [Remaining-effects audit](evidence/phase-5/remaining-motion.md) records mandatory M27 as unfinished despite its earlier optional label. Core implementation exists, but full Phase 5 is incomplete; P5-04/05 and owner/device/performance gates remain open. Preserve the historical milestone below rather than treating it as final acceptance.
+
 Status: **Core implemented; local checks passed; owner review pending**. Owner: Codex. Checkpoint: `4958179`, clean `redesign` branch. Authority: [V5 Phase 5 / §7](PORTFOLIO_3_0_ENGINEERING_ATELIER_SIGNATURE_EDITION_MASTER_PLAN_V5.md#phase-5--cinematic-motion-scroll-storytelling-and-interactive-experience-system), V3 detailed specification, [existing M01–M35 cards](design/motion-storyboard.md), owner refinements D028–D032.
 
 ## Goal

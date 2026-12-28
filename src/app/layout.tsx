@@ -4,6 +4,7 @@ import './globals.css';
 import './signature.css';
 import { IS_PRODUCTION, SITE_URL, site } from '../config/site';
 import { JsonLd } from '../components/JsonLd';
+import { armHeroIntro } from '../hooks/motion/heroBootstrap';
 
 const heroName = localFont({
   src: '../../public/fonts/barlow/barlow-condensed-800-latin.woff2',
@@ -105,6 +106,9 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${heroName.variable} ${bodoniModa.variable} ${newsreader.variable} ${courierPrime.variable}`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `(${armHeroIntro.toString()})();` }} />
+      </head>
       <body>
         <JsonLd />
         {children}

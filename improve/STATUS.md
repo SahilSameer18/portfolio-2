@@ -1,5 +1,15 @@
 # Current portfolio handoff
 
+## Current correction — hero/media and hybrid sidebar
+
+Reproduced the hero text flash and empty PrepStack frame. Startup now arms in the head before streamed hero markup, with a local bounded/no-JS/reduced/hash fallback; prepared text is staged with the portrait. Product images keep readable pixels and no longer wait for decode before their finishing wipe. Compared About directly with local `main` (`07f98b8`): its original reveal is a 0.95s top-to-bottom wipe, not a blur animation. Restored that wipe; the owner's subsequent request adds 6px → 0 blur over the same 0.95s. Current approved About layout/photo remain.
+
+Sidebar is an owner-requested blend, not a restoration: soft 16px corners/subtle border, Signature typography/SS/copper active tile and thin marker, compact spacing, current chapter links and native behavior. Ten viewport/height checks, 44px targets, active section and Escape pass. Relevant source/build/lint/types and browser results/limits: [correction results](evidence/phase-5/reveal-corrections/RESULTS.md).
+
+**Phase 5 remains incomplete.** [Full omitted/conditional animation audit](evidence/phase-5/remaining-motion.md): M27 is unfinished under V5, not silently optional. M29/M30 and M21 pilot remain evidence-gated under D031. Owner visual acceptance/device/performance gates stay open. The earlier follow-ups below are historical results and are superseded where they claimed the About blur alone restored the original behavior.
+
+## Previous local results (historical)
+
 Image startup/About follow-up: fixed visible → hidden → reveal flashes with a prepaint visible hero pose and offscreen-only media preparation. About now uses decode-aware blur-to-sharp without a blank mask. Fourteen checks plus build/lint/types pass; [details and screenshots](evidence/phase-5/image-startup/RESULTS.md). Refresh localhost:3000 for a true first-load review. No package/design/flagship expansion.
 
 GSAP warning follow-up: fixed heading cleanup order and guarded empty targets; development warning-regression test, lint and types pass. Before-fix test reproduced the reported warning. Design/timings unchanged; [evidence](evidence/phase-5/warning-regression.json).

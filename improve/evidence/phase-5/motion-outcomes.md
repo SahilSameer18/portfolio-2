@@ -13,7 +13,7 @@ V5/V3 card IDs retained. This register records the core implementation, not full
 | M07 | Kept/fixed: reusable quickTo and relatedTarget delegation; leave/blur/selection/mode cleanup, native cursor retained. |
 | M08 | Native document progress, owned scroll/resize/rAF/ResizeObserver, no Lenis dependency. |
 | M09 | Fine-pointer inner screenshot zoom 1.025 / .3s; no touch/reduced zoom, frame geometry stable. |
-| M10 | Signature media hooks; finite .8s desktop / .3s touch mask; focus, offscreen interruption, failure and cleanup settle. |
+| M10 | Corrected after owner review: project finishing wipe .8s with readable prepared pixels; About restores main's .95s top-to-bottom wipe plus subsequently requested blur-to-sharp. Direct/visible/reduced entries stay static; owned cleanup clears mask/filter. [Revision-specific results](reveal-corrections/RESULTS.md). |
 | M11 | Bodoni masked lines .65s / .06s stagger, descender/italic mask padding; one semantic heading, no links/body splitting; revert on completion/reflow. |
 | M12 | Position-only bounded group travel .45s desktop/.3s touch; no opacity-zero body/action targets, no nested parent/child entry. |
 | M13 | Existing skills stay semantic/non-clickable; intentional file-stage controls/selected state retained. |
@@ -30,7 +30,7 @@ V5/V3 card IDs retained. This register records the core implementation, not full
 | M24 | Optional off; no new hero exit depth. |
 | M25 | Stable control geometry, decorative inner arrow/press/fill; foreground/background switch together for contrast. |
 | M26 | Selective image masks via M10; no extra chapter curtain/overlay. |
-| M27 | Additional decorative parallax off pending measured need/budget; portrait mask retained. No unmeasured depth advertised. |
+| M27 | Not implemented. V5 calls for measured low-distance media parallax; earlier tracking called it conditional. V5 takes precedence: unfinished work, not waived by an optional label. [Audit](remaining-motion.md). |
 | M28 | Optional tilt off. |
 | M29 | Evidence-deferred P5-04; no pin/spacer or artificial mobile scroll distance. |
 | M30 | Evidence-deferred until Phase 6 supplies E01–E03 qualified captures; existing authentic public poster retained. |

@@ -18,6 +18,8 @@ D028: restored eight existing skills categories with responsive lists; removed r
 
 ## Current authorized action
 
+Hero/media correction and hybrid sidebar — **Implemented; local checks passed; owner visual review open (Codex)**. Head/startup text guard, readable product finishing wipe and original main About 0.95s wipe restored, with owner-requested blur added to that wipe. Rounded hybrid dock keeps Signature SS/active state and current responsive/native behavior. [Results and limitations](evidence/phase-5/reveal-corrections/RESULTS.md). [Missing-effects audit](evidence/phase-5/remaining-motion.md) identifies unfinished M27; P5-04/05 remain gated. Earlier image follow-up passes below did not establish visual acceptance and its blur-only About behavior is superseded.
+
 Image startup / About reveal follow-up — **Verified locally (Codex)**. Hero prepaint pose/handoff, offscreen image preparation and decode-aware About blur-to-sharp implemented. Fourteen targeted/regression checks, production build, lint and types pass. [Results](evidence/phase-5/image-startup/RESULTS.md). Design/choreography retained; owner/device review and deferred flagship remain open.
 
 GSAP empty-target warning follow-up — **Verified locally (Codex)**. Reproduced in the development regression; cleanup now clears root/line styles before SplitText reversion, and empty heading/group targets settle without tween creation. Warning-capture test, lint and TypeScript pass. [Evidence](evidence/phase-5/warning-regression.json). No design/timing/dependency change.

@@ -18,7 +18,7 @@ export function About() {
           <br />
           <em>Human purpose.</em>
         </h2>
-        <figure data-motion="media" data-reveal="blur">
+        <figure data-motion="media" data-reveal="portrait-wipe">
           <Image
             src={personal.aboutPhoto}
             alt="Sahil Sameer, outdoors"

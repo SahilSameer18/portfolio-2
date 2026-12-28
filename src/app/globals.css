@@ -170,6 +170,11 @@
 }
 
 /* --- Intro sequence (state classes are toggled on <html> by hooks/motion/intro.ts) --- */
+/* Only the opening waits for its inline geometry setup, never the rest of the page.
+   The head guard releases this within 3s if that setup fails; no JS sets no guard. */
+html[data-hero-intro="pending"] #home {
+  visibility: hidden;
+}
 html[data-hero-intro="prepared"] [data-motion="hero-photo"] {
   z-index: 60;
   pointer-events: none;
@@ -180,7 +185,16 @@ html[data-hero-intro="prepared"] [data-motion="hero-photo"] img {
     scale(var(--hero-start-scale));
   transform-origin: 0 0;
 }
-html[data-hero-intro="prepared"] [data-motion="hero-caption"] {
+html[data-hero-intro="prepared"] :is(
+  [data-motion="dock"],
+  [data-motion="hero-top"],
+  [data-motion="hero-title"],
+  [data-motion="hero-intro"],
+  [data-motion="hero-aside"],
+  [data-motion="hero-bottom"],
+  [data-motion="hero-surname"],
+  [data-motion="hero-caption"]
+) {
   opacity: 0;
 }
 .intro [data-motion="hero-photo"] {

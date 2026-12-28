@@ -1,0 +1,128 @@
+{
+  "browser": "159.0.4402.78",
+  "url": "http://localhost:3000",
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "side": false,
+      "box": {
+        "x": 12,
+        "y": 498,
+        "width": 296,
+        "height": 58
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "side": false,
+      "box": {
+        "x": 12,
+        "y": 774,
+        "width": 366,
+        "height": 58
+      },
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "side": false,
+      "box": {
+        "x": 12,
+        "y": 954,
+        "width": 744,
+        "height": 58
+      },
+      "pass": true
+    },
+    {
+      "width": 899,
+      "height": 900,
+      "side": false,
+      "box": {
+        "x": 12,
+        "y": 830,
+        "width": 875,
+        "height": 58
+      },
+      "pass": true
+    },
+    {
+      "width": 900,
+      "height": 720,
+      "side": true,
+      "box": {
+        "x": 16,
+        "y": 116.8984375,
+        "width": 58,
+        "height": 486.203125
+      },
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "side": true,
+      "box": {
+        "x": 16,
+        "y": 140.8984375,
+        "width": 58,
+        "height": 486.203125
+      },
+      "pass": true
+    },
+    {
+      "width": 1199,
+      "height": 719,
+      "side": true,
+      "box": {
+        "x": 16,
+        "y": 116.3984375,
+        "width": 58,
+        "height": 486.203125
+      },
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "height": 519,
+      "side": false,
+      "box": {
+        "x": 12,
+        "y": 449,
+        "width": 1342,
+        "height": 58
+      },
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "height": 520,
+      "side": true,
+      "box": {
+        "x": 16,
+        "y": 16.8984375,
+        "width": 58,
+        "height": 486.203125
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "side": true,
+      "box": {
+        "x": 16,
+        "y": 206.8984375,
+        "width": 58,
+        "height": 486.203125
+      },
+      "pass": true
+    }
+  ],
+  "activeSection": true,
+  "escape": true
+}
